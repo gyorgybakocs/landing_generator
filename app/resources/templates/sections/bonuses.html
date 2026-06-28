@@ -5,14 +5,20 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="bonuses">
+<section class="bonuses py-24">
     <div class="bonuses-inner section-inner">
         <div class="section-header">
             {% if data.eyebrow %}<div class="section-eyebrow">{{ render_badge(data.eyebrow) }}</div>{% endif %}
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
-        {% if data.entries %}<div class="bonuses-list">{% for item in data.entries %}{{ render_bonus_item(item, loop.index) }}{% endfor %}</div>{% endif %}
+        {% if data.entries %}
+        <div class="bonuses-list">
+            {% for item in data.entries %}
+            {{ render_bonus_item(item, loop.index) }}
+            {% endfor %}
+        </div>
+        {% endif %}
         {% if data.total %}
         <div class="bonuses-total">
             <span class="bonuses-total-label">{{ data.total.label | default('Total') }}</span>
