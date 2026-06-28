@@ -1,193 +1,148 @@
-/* COMPONENTS: CARDS */
+/* THEME COMPONENT: CARDS */
 
-/* --- FEATURE CARD --- */
-
-.feature-card {
-    display: flex;
-    flex-direction: column;
-    padding: var(--space-32);
-    background-color: var(--color-surface);
+.card,
+.feature-card,
+.stat-card,
+.testimonial-card,
+.pricing-card,
+.team-card,
+.bonus-item {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border-light, var(--color-border));
     border-radius: var(--radius-2xl);
-    box-shadow: var(--shadow-level-1);
+    box-shadow: var(--shadow-level-1, var(--shadow-card));
 }
 
-.feature-card .icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.feature-card,
+.stat-card,
+.testimonial-card,
+.pricing-card,
+.team-card,
+.bonus-item {
+    display: grid;
+    gap: var(--space-20, 20px);
+    padding: var(--space-32, 32px);
+}
+
+.feature-icon,
+.card-icon {
+    display: inline-grid;
+    place-items: center;
     width: 48px;
     height: 48px;
-    background-color: var(--color-focus-ring);
     border-radius: var(--radius-lg);
-    margin-bottom: var(--space-20);
-    flex-shrink: 0;
+    background: var(--color-focus-ring, var(--color-surface-muted));
+    color: var(--color-text-brand, var(--color-brand));
 }
 
-.feature-card .icon svg {
-    width: 24px;
-    height: 24px;
-    fill: var(--color-text-brand);
+.feature-eyebrow,
+.stat-value,
+.bonus-number,
+.bonus-value,
+.pricing-amount {
+    color: var(--color-brand);
+    font-weight: var(--fw-bold, 700);
 }
 
-.feature-card h3 {
-    margin-bottom: var(--space-8);
+.feature-title,
+.testimonial-name,
+.pricing-title,
+.team-name,
+.bonus-title {
+    color: var(--color-text-primary, var(--color-text));
 }
 
-/* --- TESTIMONIAL CARD --- */
-
-.testimonial-card {
-    display: flex;
-    flex-direction: column;
-    padding: var(--space-32);
-    background-color: var(--color-surface);
-    border-radius: var(--radius-2xl);
-    box-shadow: var(--shadow-level-2);
+.feature-text,
+.feature-list,
+.testimonial-position,
+.testimonial-company,
+.pricing-period,
+.pricing-note,
+.pricing-features,
+.team-role,
+.bonus-description,
+.stat-label,
+.stat-sublabel {
+    color: var(--color-text-muted, var(--color-muted));
 }
 
-.testimonial-card blockquote {
-    flex: 1;
-    margin-bottom: var(--space-24);
+.feature-list,
+.pricing-features,
+.team-social {
+    display: grid;
+    gap: var(--space-10, 10px);
+    padding: 0;
+    list-style: none;
 }
 
-.testimonial-card blockquote p {
-    font-size: var(--fs-body-lg);
-    font-style: italic;
-    color: var(--color-text-primary);
-    line-height: var(--lh-body-lg);
+.feature-link a {
+    color: var(--color-link, var(--color-brand));
+    font-weight: var(--fw-semibold, 600);
 }
 
-.testimonial-card__author {
+.stat-card {
+    place-items: center;
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    font-size: var(--fs-h1, 3rem);
+    line-height: 1;
+}
+
+.testimonial-card.is-featured,
+.pricing-card.is-featured {
+    background: var(--color-surface-brand, var(--color-brand));
+    color: var(--color-text-inverse);
+    border-color: transparent;
+}
+
+.testimonial-rating,
+.rating {
+    color: var(--color-accent);
+    letter-spacing: 0.08em;
+}
+
+.testimonial-quote,
+.testimonial-quote p {
+    color: inherit;
+}
+
+.testimonial-author,
+.bonus-header,
+.pricing-header-row {
     display: flex;
     align-items: center;
-    gap: var(--space-16);
+    justify-content: space-between;
+    gap: var(--space-16, 16px);
 }
 
-.testimonial-card__author img {
+.testimonial-avatar img,
+.team-avatar img {
     width: 48px;
     height: 48px;
     border-radius: var(--radius-full);
     object-fit: cover;
-    flex-shrink: 0;
 }
 
-.testimonial-card__meta h4 {
-    font-size: var(--fs-body-md);
-    font-weight: var(--fw-semibold);
-    color: var(--color-text-primary);
+.testimonial-meta,
+.pricing-price,
+.team-info,
+.bonus-content {
+    display: grid;
+    gap: var(--space-4, 4px);
 }
-
-.testimonial-card__position {
-    font-size: var(--fs-body-sm);
-    color: var(--color-text-muted);
-}
-
-/* --- PRICING CARD --- */
 
 .pricing-card {
     display: flex;
     flex-direction: column;
-    padding: var(--space-32);
-    background-color: var(--color-app-bg);
-    border-radius: var(--radius-2xl);
-    border: 1px solid var(--color-border-light);
-    transition: box-shadow 0.2s ease;
 }
 
-.pricing-card:hover {
-    box-shadow: var(--shadow-level-3);
+.pricing-action {
+    margin-top: auto;
 }
 
-.pricing-card--featured {
-    background-color: var(--color-surface-brand);
-    border-color: transparent;
-    box-shadow: var(--shadow-level-4);
-}
-
-.pricing-card--featured h3,
-.pricing-card--featured .pricing-card__amount {
-    color: var(--color-text-inverse);
-}
-
-.pricing-card__header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: var(--space-20);
-}
-
-.pricing-card__price {
-    margin-bottom: var(--space-24);
-}
-
-.pricing-card__amount {
-    font-size: var(--fs-h1);
-    font-weight: var(--fw-bold);
-    color: var(--color-text-primary);
-    line-height: 1.1;
-}
-
-.pricing-card__period {
-    font-size: var(--fs-body-sm);
-    color: var(--color-text-muted);
-    margin-left: var(--space-4);
-}
-
-.pricing-card--featured .pricing-card__period {
-    color: var(--color-warm-neutral-300);
-}
-
-.pricing-card__features {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 var(--space-32);
-    flex: 1;
-}
-
-.pricing-card__features li {
-    padding: var(--space-10) 0;
-    font-size: var(--fs-body-md);
-    color: var(--color-text-secondary);
-    border-bottom: 1px solid var(--color-border-light);
-}
-
-.pricing-card--featured .pricing-card__features li {
-    color: var(--color-warm-neutral-300);
-    border-color: rgba(255, 255, 255, 0.1);
-}
-
-.pricing-card__action .btn {
+.pricing-action .btn {
     width: 100%;
-}
-
-/* --- TEAM CARD --- */
-
-.team-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: var(--space-16);
-}
-
-.team-card img {
-    width: 96px;
-    height: 96px;
-    border-radius: var(--radius-full);
-    object-fit: cover;
-}
-
-.team-card__role {
-    font-size: var(--fs-body-sm);
-    color: var(--color-text-muted);
-    display: block;
-    margin-top: var(--space-4);
-}
-
-.team-card__social {
-    list-style: none;
-    padding: 0;
-    margin: var(--space-8) 0 0;
-    display: flex;
-    justify-content: center;
-    gap: var(--space-10);
 }
