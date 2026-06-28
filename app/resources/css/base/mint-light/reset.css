@@ -1,12 +1,16 @@
-/* BASE: RESET
-   Standard production-grade modern reset to eliminate default browser inconsistencies.
-*/
+/* BASE RESET: MINT LIGHT */
 
 *, *::before, *::after {
     box-sizing: border-box;
 }
 
-body, h1, h2, h3, h4, p, figure, blockquote, dl, dd {
+html {
+    min-width: 320px;
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+}
+
+body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd, ul, ol {
     margin: 0;
     padding: 0;
 }
@@ -15,11 +19,28 @@ ul[class], ol[class] {
     list-style: none;
 }
 
-img, picture {
-    max-width: 100%;
-    display: block;
+body {
+    min-height: 100vh;
 }
 
-input, button, textarea, select {
+img, picture, svg, video, canvas, iframe {
+    display: block;
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+button, input, textarea, select {
     font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
 }
