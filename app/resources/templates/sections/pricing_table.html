@@ -4,20 +4,26 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="pricing">
-    <div class="pricing-inner">
+<section class="pricing py-24">
+    <div class="pricing-inner max-w-7xl mx-auto px-8 text-center">
         <div class="section-header">
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
         {% if data.toggle %}
-        <div class="pricing-toggle" data-pricing-toggle>
+        <div class="pricing-toggle inline-flex items-center gap-4 my-8" data-pricing-toggle>
             <span>{{ data.toggle.monthly_label | default('Havi') }}</span>
             <button class="toggle-switch" role="switch" aria-checked="false"></button>
             <span>{{ data.toggle.annual_label | default('Eves') }}</span>
         </div>
         {% endif %}
-        {% if data.entries %}<div class="pricing-grid">{% for item in data.entries %}{{ render_pricing_card(item) }}{% endfor %}</div>{% endif %}
+        {% if data.entries %}
+        <div class="pricing-grid grid grid-cols-3 gap-6 mt-8 text-left">
+            {% for item in data.entries %}
+            {{ render_pricing_card(item) }}
+            {% endfor %}
+        </div>
+        {% endif %}
     </div>
 </section>
 {% endif %}
