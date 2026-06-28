@@ -5,7 +5,7 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="instructor-profiles py-24">
+<section class="instructor-profiles">
     <div class="instructor-profiles-inner section-inner">
         <div class="section-header">
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
@@ -23,9 +23,7 @@
                     {% if instructor.bio %}{{ render_paragraph(instructor.bio, 'instructor-bio') }}{% endif %}
                     {% if instructor.credentials %}
                     <ul class="instructor-credentials">
-                        {% for item in instructor.credentials %}
-                        <li>{{ item }}</li>
-                        {% endfor %}
+                        {% for item in instructor.credentials %}<li>{{ item }}</li>{% endfor %}
                     </ul>
                     {% endif %}
                 </div>
