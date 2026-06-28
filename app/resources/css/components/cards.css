@@ -56,7 +56,8 @@
 }
 
 .feature-list,
-.pricing-features {
+.pricing-features,
+.team-social {
     display: grid;
     gap: var(--space-3);
     padding: 0;
@@ -95,9 +96,11 @@
     color: inherit;
 }
 
-.testimonial-author {
+.testimonial-author,
+.bonus-header {
     display: flex;
     align-items: center;
+    justify-content: space-between;
     gap: var(--space-4);
 }
 
@@ -110,9 +113,17 @@
 }
 
 .testimonial-meta,
-.pricing-price {
+.pricing-price,
+.team-info,
+.bonus-content {
     display: grid;
     gap: var(--space-1);
+}
+
+.bonus-number,
+.bonus-value {
+    color: var(--color-brand);
+    font-weight: var(--font-weight-bold);
 }
 
 .pricing-card {
