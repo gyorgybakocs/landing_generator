@@ -9,7 +9,7 @@
     justify-content: space-between;
     gap: var(--space-21);
     padding: var(--space-16) var(--space-144);
-    background-color: var(--sys-bg-surface);
+    background-color: var(--color-surface);
 }
 
 .menu {
@@ -25,7 +25,7 @@
     align-items: center;
     gap: var(--space-10);
     padding: var(--space-10);
-    color: var(--sys-text-secondary);
+    color: var(--color-text-secondary);
 }
 
 .right-menu {
@@ -41,7 +41,7 @@
     align-items: center;
     gap: var(--space-72);
     padding: var(--space-66) var(--space-100);
-    background-color: var(--clr-neutral-100);
+    background-color: var(--color-section-bg);
 }
 
 .footer-layout {
@@ -49,6 +49,6 @@
     flex-direction: row;
     gap: var(--space-87);
     padding: var(--space-44) var(--space-114);
-    background-color: var(--sys-brand-dark);
-    color: var(--clr-neutral-000);
+    background-color: var(--color-surface-brand);
+    color: var(--color-text-inverse);
 }

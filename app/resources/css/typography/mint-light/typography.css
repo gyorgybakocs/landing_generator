@@ -2,6 +2,14 @@
    System font definitions and scale tiers compiled from Typography.pdf.
 */
 
+@font-face {
+    font-family: 'Inter';
+    src: url('../../../fonts/Inter/InterVariable.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     /* Font Family Baseline */
     --ff-primary: 'Inter', sans-serif;

@@ -14,7 +14,7 @@
     align-items: center;
     gap: var(--space-8);
     padding: var(--space-24) var(--space-32);
-    background-color: var(--sys-bg-surface);
+    background-color: var(--color-surface);
     border-radius: var(--radius-2xl);
     box-shadow: var(--shadow-level-1);
     text-align: center;
@@ -25,7 +25,7 @@
     flex-direction: column;
     gap: var(--space-8);
     padding: var(--space-16) var(--space-22);
-    background-color: var(--sys-bg-surface);
+    background-color: var(--color-surface);
     border-radius: var(--radius-xl);
     box-shadow: var(--shadow-level-2);
 }
