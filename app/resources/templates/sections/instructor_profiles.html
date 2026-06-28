@@ -5,28 +5,26 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="instructor-profiles">
-    <div class="instructor-profiles__inner">
-        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
-        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+<section class="instructor-profiles py-24">
+    <div class="instructor-profiles-inner section-inner">
+        <div class="section-header">
+            {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
+            {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
+        </div>
         {% if data.entries %}
-        <div class="instructor-profiles__grid">
+        <div class="instructor-profiles-grid">
             {% for instructor in data.entries %}
             <div class="instructor-card">
-                {% if instructor.photo %}
-                <div class="instructor-card__photo">
-                    {{ render_image(instructor.photo) }}
-                </div>
-                {% endif %}
-                <div class="instructor-card__info">
+                {% if instructor.photo %}<div class="instructor-photo">{{ render_image(instructor.photo) }}</div>{% endif %}
+                <div class="instructor-info">
                     {% if instructor.badge %}{{ render_badge(instructor.badge) }}{% endif %}
-                    {% if instructor.name %}<h3 class="instructor-card__name">{{ instructor.name }}</h3>{% endif %}
-                    {% if instructor.title %}<p class="instructor-card__title">{{ instructor.title }}</p>{% endif %}
-                    {% if instructor.bio %}{{ render_paragraph(instructor.bio) }}{% endif %}
+                    {% if instructor.name %}<h3 class="instructor-name">{{ instructor.name }}</h3>{% endif %}
+                    {% if instructor.title %}<p class="instructor-title">{{ instructor.title }}</p>{% endif %}
+                    {% if instructor.bio %}{{ render_paragraph(instructor.bio, 'instructor-bio') }}{% endif %}
                     {% if instructor.credentials %}
-                    <ul class="instructor-card__credentials">
-                        {% for cred in instructor.credentials %}
-                        <li>{{ cred }}</li>
+                    <ul class="instructor-credentials">
+                        {% for item in instructor.credentials %}
+                        <li>{{ item }}</li>
                         {% endfor %}
                     </ul>
                     {% endif %}
