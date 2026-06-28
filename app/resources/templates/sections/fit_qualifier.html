@@ -3,31 +3,29 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="fit-qualifier">
-    <div class="fit-qualifier__inner">
-        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
-        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
-        <div class="fit-qualifier__grid">
+<section class="fit-qualifier py-24">
+    <div class="fit-qualifier-inner section-inner">
+        <div class="section-header">
+            {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
+            {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
+        </div>
+        <div class="fit-qualifier-grid">
             {% if data.yes %}
-            <div class="fit-qualifier__col fit-qualifier__col--yes">
-                {% if data.yes.heading %}
-                <h3 class="fit-qualifier__col-title">{{ data.yes.heading }}</h3>
-                {% endif %}
-                <ul class="fit-qualifier__list">
+            <div class="fit-qualifier-column is-positive">
+                {% if data.yes.heading %}<h3 class="fit-qualifier-title">{{ data.yes.heading }}</h3>{% endif %}
+                <ul class="fit-qualifier-list">
                     {% for item in data.yes.entries %}
-                    <li class="fit-qualifier__item">{{ item }}</li>
+                    <li class="fit-qualifier-item">{{ item }}</li>
                     {% endfor %}
                 </ul>
             </div>
             {% endif %}
             {% if data.no %}
-            <div class="fit-qualifier__col fit-qualifier__col--no">
-                {% if data.no.heading %}
-                <h3 class="fit-qualifier__col-title">{{ data.no.heading }}</h3>
-                {% endif %}
-                <ul class="fit-qualifier__list">
+            <div class="fit-qualifier-column is-negative">
+                {% if data.no.heading %}<h3 class="fit-qualifier-title">{{ data.no.heading }}</h3>{% endif %}
+                <ul class="fit-qualifier-list">
                     {% for item in data.no.entries %}
-                    <li class="fit-qualifier__item">{{ item }}</li>
+                    <li class="fit-qualifier-item">{{ item }}</li>
                     {% endfor %}
                 </ul>
             </div>

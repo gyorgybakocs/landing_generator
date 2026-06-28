@@ -3,13 +3,17 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="gallery">
-    <div class="gallery__inner">
-        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+<section class="gallery py-24">
+    <div class="gallery-inner max-w-7xl mx-auto px-8">
+        {% if data.heading %}
+        <div class="section-header text-center mb-12">
+            {{ render_heading(data.heading, 'section-title') }}
+        </div>
+        {% endif %}
         {% if data.entries %}
-        <div class="gallery__{{ data.layout | default('grid') }}" data-gallery>
+        <div class="gallery-grid" data-gallery>
             {% for item in data.entries %}
-            <div class="gallery__item">{{ render_image(item) }}</div>
+            <div class="gallery-item">{{ render_image(item) }}</div>
             {% endfor %}
         </div>
         {% endif %}

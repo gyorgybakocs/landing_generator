@@ -5,22 +5,24 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="bonuses">
-    <div class="bonuses__inner">
-        {% if data.eyebrow %}{{ render_badge(data.eyebrow) }}{% endif %}
-        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
-        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+<section class="bonuses py-24">
+    <div class="bonuses-inner section-inner">
+        <div class="section-header">
+            {% if data.eyebrow %}<div class="section-eyebrow">{{ render_badge(data.eyebrow) }}</div>{% endif %}
+            {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
+            {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
+        </div>
         {% if data.entries %}
-        <div class="bonuses__list">
-            {% for bonus in data.entries %}
-            {{ render_bonus_item(bonus, loop.index) }}
+        <div class="bonuses-list">
+            {% for item in data.entries %}
+            {{ render_bonus_item(item, loop.index) }}
             {% endfor %}
         </div>
         {% endif %}
         {% if data.total %}
-        <div class="bonuses__total">
-            <span class="bonuses__total-label">{{ data.total.label | default('Összesen') }}</span>
-            <span class="bonuses__total-value">{{ data.total.value }}</span>
+        <div class="bonuses-total">
+            <span class="bonuses-total-label">{{ data.total.label | default('Total') }}</span>
+            <span class="bonuses-total-value">{{ data.total.value }}</span>
         </div>
         {% endif %}
     </div>

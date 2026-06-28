@@ -1,0 +1,2814 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Készíts profi eBook-ot 2 perc alatt AI segítségével. Írás és dizájn nélkül. Egyszeri fizetés, élethosszig.">
+    <title>KönyvSztar AI — eBook írva és tervezve €27-ért</title>
+    <style>/*! tailwindcss v4.3.1 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+    'Noto Color Emoji';
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+    --color-blue-200: oklch(88.2% 0.059 254.128);
+    --color-blue-500: oklch(62.3% 0.214 259.815);
+    --color-blue-900: oklch(37.9% 0.146 265.522);
+    --color-neutral-50: oklch(98.5% 0 0);
+    --color-neutral-100: oklch(97% 0 0);
+    --color-neutral-200: oklch(92.2% 0 0);
+    --color-neutral-300: oklch(87% 0 0);
+    --color-neutral-500: oklch(55.6% 0 0);
+    --color-neutral-600: oklch(43.9% 0 0);
+    --color-neutral-800: oklch(26.9% 0 0);
+    --color-neutral-900: oklch(20.5% 0 0);
+    --color-black: #000;
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --container-2xl: 42rem;
+    --container-3xl: 48rem;
+    --container-7xl: 80rem;
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --tracking-tight: -0.025em;
+    --radius-xs: 0.125rem;
+    --radius-sm: 0.25rem;
+    --radius-md: 0.375rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji');
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type='button'], [type='reset'], [type='submit']), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden='until-found'])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .mx-auto {
+    margin-inline: auto;
+  }
+  .my-8 {
+    margin-block: calc(var(--spacing) * 8);
+  }
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
+  }
+  .mt-4 {
+    margin-top: calc(var(--spacing) * 4);
+  }
+  .mt-8 {
+    margin-top: calc(var(--spacing) * 8);
+  }
+  .mt-10 {
+    margin-top: calc(var(--spacing) * 10);
+  }
+  .mt-12 {
+    margin-top: calc(var(--spacing) * 12);
+  }
+  .mt-16 {
+    margin-top: calc(var(--spacing) * 16);
+  }
+  .mb-6 {
+    margin-bottom: calc(var(--spacing) * 6);
+  }
+  .mb-12 {
+    margin-bottom: calc(var(--spacing) * 12);
+  }
+  .mb-16 {
+    margin-bottom: calc(var(--spacing) * 16);
+  }
+  .flex {
+    display: flex;
+  }
+  .grid {
+    display: grid;
+  }
+  .hidden {
+    display: none;
+  }
+  .inline-flex {
+    display: inline-flex;
+  }
+  .h-11 {
+    height: calc(var(--spacing) * 11);
+  }
+  .h-16 {
+    height: calc(var(--spacing) * 16);
+  }
+  .w-11 {
+    width: calc(var(--spacing) * 11);
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-2xl {
+    max-width: var(--container-2xl);
+  }
+  .max-w-3xl {
+    max-width: var(--container-3xl);
+  }
+  .max-w-7xl {
+    max-width: var(--container-7xl);
+  }
+  .shrink-0 {
+    flex-shrink: 0;
+  }
+  .list-none {
+    list-style-type: none;
+  }
+  .grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .grid-cols-\[auto_1fr_auto\] {
+    grid-template-columns: auto 1fr auto;
+  }
+  .flex-col {
+    flex-direction: column;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .items-start {
+    align-items: flex-start;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .justify-center {
+    justify-content: center;
+  }
+  .gap-1 {
+    gap: var(--spacing);
+  }
+  .gap-1\.5 {
+    gap: calc(var(--spacing) * 1.5);
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
+  }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
+  .gap-5 {
+    gap: calc(var(--spacing) * 5);
+  }
+  .gap-6 {
+    gap: calc(var(--spacing) * 6);
+  }
+  .gap-8 {
+    gap: calc(var(--spacing) * 8);
+  }
+  .gap-12 {
+    gap: calc(var(--spacing) * 12);
+  }
+  .gap-16 {
+    gap: calc(var(--spacing) * 16);
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
+  }
+  .p-0 {
+    padding: 0;
+  }
+  .p-2 {
+    padding: calc(var(--spacing) * 2);
+  }
+  .px-8 {
+    padding-inline: calc(var(--spacing) * 8);
+  }
+  .py-12 {
+    padding-block: calc(var(--spacing) * 12);
+  }
+  .py-16 {
+    padding-block: calc(var(--spacing) * 16);
+  }
+  .py-24 {
+    padding-block: calc(var(--spacing) * 24);
+  }
+  .text-center {
+    text-align: center;
+  }
+  .text-left {
+    text-align: left;
+  }
+  .text-sm {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+html {
+  min-width: 320px;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd, ul, ol {
+  margin: 0;
+  padding: 0;
+}
+ul[class], ol[class] {
+  list-style: none;
+}
+body {
+  min-height: 100vh;
+}
+img, picture, svg, video, canvas, iframe {
+  display: block;
+  max-width: 100%;
+}
+img {
+  height: auto;
+}
+button, input, textarea, select {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+:root {
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f8fafc;
+  --color-neutral-100: #eef2f7;
+  --color-neutral-300: #cbd5e1;
+  --color-neutral-500: #64748b;
+  --color-neutral-700: #334155;
+  --color-neutral-900: #0f172a;
+  --color-brand-500: #2563eb;
+  --color-brand-600: #1d4ed8;
+  --color-accent-500: #f59e0b;
+  --color-success-500: #16a34a;
+  --color-danger-500: #dc2626;
+  --color-bg: var(--color-neutral-50);
+  --color-surface: var(--color-neutral-0);
+  --color-surface-muted: var(--color-neutral-100);
+  --color-surface-inverse: var(--color-neutral-900);
+  --color-text: var(--color-neutral-900);
+  --color-text-muted: var(--color-neutral-500);
+  --color-text-subtle: var(--color-neutral-300);
+  --color-text-inverse: var(--color-neutral-0);
+  --color-brand: var(--color-brand-500);
+  --color-brand-hover: var(--color-brand-600);
+  --color-accent: var(--color-accent-500);
+  --color-success: var(--color-success-500);
+  --color-danger: var(--color-danger-500);
+  --color-border: var(--color-neutral-300);
+  --color-border-muted: var(--color-neutral-100);
+  --color-link: var(--color-brand);
+  --color-link-hover: var(--color-brand-hover);
+  --color-focus-ring: rgb(37 99 235 / 0.25);
+  --color-button-primary-bg: var(--color-brand);
+  --color-button-primary-bg-hover: var(--color-brand-hover);
+  --color-button-primary-text: var(--color-text-inverse);
+  --color-button-secondary-bg: var(--color-surface);
+  --color-button-secondary-bg-hover: var(--color-surface-muted);
+  --color-button-secondary-text: var(--color-brand);
+  --color-button-secondary-border: var(--color-brand);
+  --color-card-bg: var(--color-surface);
+  --color-card-border: var(--color-border-muted);
+  --color-card-featured-bg: var(--color-surface-inverse);
+  --color-card-featured-text: var(--color-text-inverse);
+  --color-hero-bg: var(--color-bg);
+  --color-hero-title: var(--color-text);
+  --color-hero-subtitle: var(--color-text-muted);
+  --color-footer-bg: var(--color-surface-inverse);
+  --color-footer-text: var(--color-text-inverse);
+}
+:root {
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: var(--font-sans);
+  --font-body: var(--font-sans);
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --text-display: clamp(3rem, 6vw, 5.5rem);
+  --text-h1: clamp(2.5rem, 5vw, 4.5rem);
+  --text-h2: clamp(2rem, 3.5vw, 3.5rem);
+  --text-h3: clamp(1.5rem, 2.4vw, 2rem);
+  --text-h4: 1.25rem;
+  --text-body-lg: 1.25rem;
+  --text-body: 1rem;
+  --text-body-sm: 0.875rem;
+  --text-body-xs: 0.75rem;
+  --text-button: 1rem;
+  --text-nav: 0.9375rem;
+  --leading-display: 1.04;
+  --leading-heading: 1.12;
+  --leading-title: 1.22;
+  --leading-body: 1.6;
+  --leading-compact: 1.35;
+  --tracking-tight: -0.035em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+}
+:root {
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --container-max: 80rem;
+  --container-narrow: 64rem;
+  --container-padding: clamp(1.25rem, 5vw, 3.5rem);
+  --section-padding-y: clamp(4.5rem, 8vw, 7.5rem);
+  --grid-gap: clamp(1.25rem, 3vw, 2.5rem);
+}
+:root {
+  --radius-none: 0;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+  --radius-full: 9999px;
+  --radius-button: var(--radius-full);
+  --radius-card: var(--radius-xl);
+  --radius-field: var(--radius-lg);
+  --radius-media: var(--radius-2xl);
+  --shadow-soft: 0 0.5rem 1.5rem rgb(15 23 42 / 0.06);
+  --shadow-card: 0 1rem 2.5rem rgb(15 23 42 / 0.08);
+  --shadow-card-strong: 0 1.5rem 4rem rgb(15 23 42 / 0.14);
+  --shadow-button: 0 0.5rem 1rem rgb(37 99 235 / 0.22);
+  --shadow-media: 0 1.5rem 4rem rgb(15 23 42 / 0.18);
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+main {
+  overflow: hidden;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-tight);
+}
+h1 {
+  font-size: var(--text-h1);
+  line-height: var(--leading-display);
+}
+h2 {
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
+}
+h3 {
+  font-size: var(--text-h3);
+  line-height: var(--leading-title);
+}
+h4 {
+  font-size: var(--text-h4);
+  line-height: var(--leading-title);
+}
+p {
+  color: var(--color-text-muted);
+}
+strong {
+  font-weight: var(--font-weight-bold);
+}
+::selection {
+  background: var(--color-accent);
+  color: var(--color-text);
+}
+:focus-visible {
+  outline: 3px solid var(--color-focus-ring);
+  outline-offset: 3px;
+}
+.container, .section-inner, .navbar-inner, .hero-inner, .features-inner, .how-it-works-inner, .stats-inner, .logos-inner, .gallery-inner, .testimonials-inner, .pricing-inner, .faq-inner, .lead-form-inner, .countdown-inner, .footer-inner {
+  width: min(100% - (var(--container-padding) * 2), var(--container-max));
+  margin-inline: auto;
+}
+.section-header {
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+  text-align: center;
+}
+.section-title {
+  color: var(--color-text);
+}
+.section-subtitle {
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--text-body-lg);
+}
+.section-actions {
+  margin-top: var(--space-8);
+}
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: currentColor;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 3rem;
+  padding: 0 var(--space-6);
+  border: 1px solid transparent;
+  border-radius: var(--radius-button);
+  font-size: var(--text-button);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+.btn:hover {
+  transform: translateY(-1px);
+}
+.btn-primary {
+  background: var(--color-button-primary-bg);
+  color: var(--color-button-primary-text);
+  box-shadow: var(--shadow-button);
+}
+.btn-primary:hover {
+  background: var(--color-button-primary-bg-hover);
+}
+.btn-secondary {
+  background: var(--color-button-secondary-bg);
+  color: var(--color-button-secondary-text);
+  border-color: var(--color-button-secondary-border);
+}
+.btn-secondary:hover {
+  background: var(--color-button-secondary-bg-hover);
+}
+.btn-ghost {
+  min-height: auto;
+  padding: 0;
+  border-color: transparent;
+  background: transparent;
+  color: var(--color-link);
+  box-shadow: none;
+}
+.btn-ghost:hover {
+  color: var(--color-link-hover);
+  transform: none;
+}
+.btn-sm {
+  min-height: 2.375rem;
+  padding-inline: var(--space-4);
+  font-size: var(--text-body-sm);
+}
+.btn-lg {
+  min-height: 3.625rem;
+  padding-inline: var(--space-8);
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: 1.75rem;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--text-body-xs);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1;
+  white-space: nowrap;
+  background: var(--color-surface-muted);
+  color: var(--color-text-muted);
+}
+.badge-primary {
+  background: var(--color-brand);
+  color: var(--color-text-inverse);
+}
+.badge-secondary {
+  background: var(--color-accent);
+  color: var(--color-text);
+}
+.badge-muted {
+  background: var(--color-surface-muted);
+  color: var(--color-text-muted);
+}
+.badge-success {
+  background: rgb(22 163 74 / 0.12);
+  color: var(--color-success);
+}
+.badge-danger {
+  background: rgb(220 38 38 / 0.12);
+  color: var(--color-danger);
+}
+.navbar {
+  position: relative;
+  z-index: 100;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-border-muted);
+}
+.navbar-inner {
+  min-height: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+.navbar-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text);
+  font-weight: var(--font-weight-bold);
+}
+.navbar-logo img {
+  width: auto;
+  max-height: 2.25rem;
+}
+.navbar-nav, .navbar-list {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+}
+.navbar-list {
+  padding: 0;
+  list-style: none;
+}
+.nav-item a, .navbar-link {
+  color: var(--color-text);
+  font-size: var(--text-nav);
+  font-weight: var(--font-weight-medium);
+  transition: color 0.18s ease;
+}
+.nav-item a:hover, .navbar-link:hover {
+  color: var(--color-link-hover);
+}
+.navbar-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.navbar-burger {
+  display: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--radius-button);
+  background: var(--color-surface-muted);
+  color: var(--color-text);
+}
+@media (max-width: 900px) {
+  .navbar-burger {
+    display: inline-flex;
+  }
+  .navbar-nav {
+    display: none;
+  }
+  .navbar[data-open] .navbar-nav {
+    display: block;
+    position: absolute;
+    left: var(--container-padding);
+    right: var(--container-padding);
+    top: 100%;
+    padding: var(--space-6);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-card);
+  }
+  .navbar[data-open] .navbar-list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.card, .feature-card, .stat-card, .testimonial-card, .pricing-card, .team-card, .bonus-item {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+.feature-card, .stat-card, .testimonial-card, .pricing-card, .team-card, .bonus-item {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-8);
+}
+.feature-icon, .card-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-muted);
+  color: var(--color-brand);
+}
+.feature-title, .testimonial-name, .pricing-title, .team-name, .bonus-title {
+  color: var(--color-text);
+}
+.feature-text, .feature-list, .testimonial-position, .testimonial-company, .pricing-period, .pricing-note, .pricing-features, .team-role, .bonus-description {
+  color: var(--color-text-muted);
+}
+.feature-list, .pricing-features, .team-social {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+.stat-card {
+  place-items: center;
+  text-align: center;
+}
+.stat-value {
+  display: block;
+  color: var(--color-brand);
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+}
+.stat-label, .stat-sublabel {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-sm);
+}
+.testimonial-card.is-featured, .pricing-card.is-featured {
+  background: var(--color-card-featured-bg);
+  color: var(--color-card-featured-text);
+  border-color: var(--color-card-featured-bg);
+  box-shadow: var(--shadow-card-strong);
+}
+.testimonial-quote, .testimonial-quote p {
+  color: inherit;
+}
+.testimonial-author, .bonus-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.testimonial-avatar img, .team-avatar img {
+  width: 4rem;
+  height: 4rem;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+}
+.testimonial-meta, .pricing-price, .team-info, .bonus-content {
+  display: grid;
+  gap: var(--space-1);
+}
+.bonus-number, .bonus-value {
+  color: var(--color-brand);
+  font-weight: var(--font-weight-bold);
+}
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+}
+.pricing-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.pricing-amount {
+  color: var(--color-brand);
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+}
+.pricing-card.is-featured .pricing-amount {
+  color: inherit;
+}
+.pricing-action {
+  margin-top: auto;
+}
+.pricing-action .btn {
+  width: 100%;
+}
+.form, .lead-form-form, .subscribe-form {
+  display: grid;
+  gap: var(--space-4);
+}
+.form-field {
+  display: grid;
+  gap: var(--space-2);
+}
+.form-field label {
+  color: var(--color-text);
+  font-size: var(--text-body-sm);
+  font-weight: var(--font-weight-medium);
+}
+.input, .form-field input, .form-field textarea, .form-field select {
+  width: 100%;
+  min-height: 3.375rem;
+  padding: 0 var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-field);
+  background: var(--color-surface);
+  color: var(--color-text);
+  outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+textarea.input, .form-field textarea {
+  min-height: 9rem;
+  padding-block: var(--space-4);
+  resize: vertical;
+}
+.input:focus, .form-field input:focus, .form-field textarea:focus, .form-field select:focus {
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 4px var(--color-focus-ring);
+}
+.form-field-error {
+  min-height: 1.125rem;
+  color: var(--color-danger);
+  font-size: var(--text-body-xs);
+}
+.lead-form-fields, .form-grid {
+  display: grid;
+  gap: var(--space-4);
+}
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+@media (max-width: 700px) {
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+.accordion, .faq-list {
+  display: grid;
+  gap: var(--space-4);
+}
+.accordion-item {
+  border: 1px solid var(--color-border-muted);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+.accordion-trigger {
+  width: 100%;
+  min-height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--space-6);
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  font-weight: var(--font-weight-semibold);
+  text-align: left;
+}
+.accordion-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: 0 0 1.25rem;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-muted);
+}
+.accordion-body {
+  padding: 0 var(--space-6) var(--space-6);
+  color: var(--color-text-muted);
+}
+.section, section {
+  position: relative;
+}
+.hero {
+  min-height: 42rem;
+  background: var(--color-hero-bg);
+  color: var(--color-text);
+  overflow: hidden;
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+.hero-title {
+  color: var(--color-hero-title);
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
+}
+.hero-subtitle {
+  color: var(--color-hero-subtitle);
+  font-size: var(--text-body-lg);
+}
+.hero-social-proof {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-sm);
+}
+.hero-media {
+  position: relative;
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  box-shadow: var(--shadow-media);
+}
+.hero-media img, .hero-media iframe, .hero-media .video-embed {
+  width: 100%;
+}
+.features, .how-it-works, .stats, .logos, .gallery, .testimonials, .pricing, .faq, .lead-form, .bonuses, .guarantee, .fit-qualifier, .instructor-profiles {
+  background: var(--color-bg);
+}
+.features-grid, .stats-grid, .testimonials-grid, .pricing-grid, .gallery-grid, .bonuses-list, .fit-qualifier-grid, .instructor-profiles-grid {
+  display: grid;
+  gap: var(--grid-gap);
+}
+.features-grid, .pricing-grid, .how-it-works-steps, .fit-qualifier-grid, .instructor-profiles-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.testimonials-grid, .bonuses-list, .guarantee-inner {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.stats-grid, .logos-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--grid-gap);
+}
+.how-it-works-steps {
+  display: grid;
+  gap: var(--grid-gap);
+  padding: 0;
+  list-style: none;
+}
+.how-it-works-step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+.how-it-works-number {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 2.75rem;
+  border-radius: var(--radius-full);
+  background: var(--color-brand);
+  color: var(--color-text-inverse);
+  font-weight: var(--font-weight-bold);
+}
+.guarantee-inner, .fit-qualifier-grid, .instructor-card {
+  display: grid;
+  gap: var(--grid-gap);
+  align-items: center;
+}
+.fit-qualifier-column, .instructor-card, .guarantee-seal, .guarantee-badge, .bonuses-total {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-8);
+}
+.fit-qualifier-list, .instructor-credentials, .footer-links, .footer-social {
+  padding: 0;
+  list-style: none;
+}
+.countdown-banner, .footer {
+  background: var(--color-footer-bg);
+  color: var(--color-footer-text);
+}
+.countdown-inner, .countdown-timer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+}
+.footer a, .footer p {
+  color: inherit;
+}
+.footer-inner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: var(--space-12);
+  align-items: start;
+}
+.footer-social, .footer-links {
+  display: flex;
+  gap: var(--space-3);
+}
+@media (max-width: 900px) {
+  .features-grid, .testimonials-grid, .pricing-grid, .how-it-works-steps, .bonuses-list, .guarantee-inner, .fit-qualifier-grid, .instructor-profiles-grid, .footer-inner {
+    grid-template-columns: 1fr;
+  }
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-font-weight: initial;
+    }
+  }
+}
+</style>
+</head>
+<body>
+    <main>
+    
+        
+        
+        
+
+<section class="hero py-24">
+    <div class="hero-inner max-w-7xl mx-auto px-8 grid grid-cols-2 gap-16 items-center">
+        <div class="hero-content flex flex-col gap-6">
+            <div class="hero-eyebrow">
+
+<span class="badge badge-brand">Lifetime ajánlat — csak korlátozott ideig!</span>
+
+</div>
+            
+
+
+
+<h1 class="hero-title">Profi eBook-od megírva és megtervezve 2 perc alatt — anélkül, hogy egyetlen szót le kellene írnod</h1>
+
+
+            
+
+
+<p class="hero-subtitle">Válaszolj néhány kérdésre. A beépített AI (SzóMester™) megírja a vázlatot pontosan a te hangodban — aztán 100+ sablon megtervezi. Írástudás nem kell. Dizájn nem kell. Havi előfizetés nem kell.</p>
+
+
+            <p class="hero-social-proof text-sm">A világ vezető eBook-készítő platformja — 450 000+ szerzőnek segítettünk már</p>
+            
+            <div class="hero-actions flex gap-4 flex-wrap mt-2">
+                
+
+
+
+<a href="#offer"
+   class="btn btn-primary"
+   >
+    Élethosszig szóló hozzáférés — €27
+</a>
+
+
+
+                
+
+
+
+<a href="#how"
+   class="btn btn-secondary"
+   >
+    Megnézem hogyan működik
+</a>
+
+
+
+            </div>
+            
+        </div>
+        
+        <div class="hero-media">
+            
+
+<div class="video-embed">
+    <iframe
+        src="https://www.youtube.com/embed/dYuWqNMtQaY"
+        title="KönyvSztar AI bemutató"
+        allowfullscreen
+        loading="lazy"
+        
+        
+    ></iframe>
+</div>
+
+
+        </div>
+        
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="stats py-24">
+    <div class="stats-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
+            
+            
+        </div>
+        
+        <div class="stats-grid">
+            
+            
+
+<div class="stat-card">
+    <span class="stat-value">
+        450 000+
+    </span>
+    <span class="stat-label">elégedett szerző</span>
+    <span class="stat-sublabel">világszerte</span>
+</div>
+
+
+            
+            
+
+<div class="stat-card">
+    <span class="stat-value">
+        1,9M+
+    </span>
+    <span class="stat-label">kiadott eBook</span>
+    <span class="stat-sublabel">platformunkon</span>
+</div>
+
+
+            
+            
+
+<div class="stat-card">
+    <span class="stat-value">
+        83
+    </span>
+    <span class="stat-label">ország</span>
+    <span class="stat-sublabel">ahol használják</span>
+</div>
+
+
+            
+            
+
+<div class="stat-card">
+    <span class="stat-value">
+        40 000+
+    </span>
+    <span class="stat-label">tagú közösség</span>
+    <span class="stat-sublabel">privát csoportban</span>
+</div>
+
+
+            
+        </div>
+        
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="logos py-12">
+    <div class="logos-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
+            
+
+
+
+<h3 class="section-title">Megbíznak bennünk</h3>
+
+
+            
+        </div>
+        
+        <ul class="logos-list flex flex-wrap items-center justify-center gap-12 mt-8 list-none p-0">
+            
+            <li class="logos-item">
+
+<img
+    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgNDAiIHdpZHRoPSIxMjAiIGhlaWdodD0iNDAiPgogIDxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iNDAiIGZpbGw9Im5vbmUiLz4KICA8cG9seWdvbiBwb2ludHM9IjIwLDMyIDMwLDggNDAsMzIiIGZpbGw9IiMyNjMyMzgiLz4KICA8dGV4dCB4PSI0OCIgeT0iMjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjYzMjM4Ij5BQ01FPC90ZXh0Pgo8L3N2Zz4K"
+    alt="Acme Corp"
+    
+    
+    loading="lazy"
+    
+/>
+
+</li>
+            
+            <li class="logos-item">
+
+<img
+    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzAgNDAiIHdpZHRoPSIxMzAiIGhlaWdodD0iNDAiPgogIDxyZWN0IHdpZHRoPSIxMzAiIGhlaWdodD0iNDAiIGZpbGw9Im5vbmUiLz4KICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjIwIiByPSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjYzMjM4IiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDxsaW5lIHgxPSIyMCIgeTE9IjgiIHgyPSIyMCIgeTI9IjMyIiBzdHJva2U9IiMyNjMyMzgiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGxpbmUgeDE9IjgiIHkxPSIyMCIgeDI9IjMyIiB5Mj0iMjAiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSI0MCIgeT0iMjYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjYzMjM4Ij5HTE9CRVg8L3RleHQ+Cjwvc3ZnPgo="
+    alt="Globex"
+    
+    
+    loading="lazy"
+    
+/>
+
+</li>
+            
+            <li class="logos-item">
+
+<img
+    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzAgNDAiIHdpZHRoPSIxMzAiIGhlaWdodD0iNDAiPgogIDxyZWN0IHdpZHRoPSIxMzAiIGhlaWdodD0iNDAiIGZpbGw9Im5vbmUiLz4KICA8cmVjdCB4PSI4IiB5PSIxMCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMjYzMjM4IiByeD0iMyIvPgogIDx0ZXh0IHg9IjgiIHk9IjI0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiPklOPC90ZXh0PgogIDx0ZXh0IHg9IjM2IiB5PSIyNiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyNjMyMzgiPklOSVRFQ0g8L3RleHQ+Cjwvc3ZnPgo="
+    alt="Initech"
+    
+    
+    loading="lazy"
+    
+/>
+
+</li>
+            
+            <li class="logos-item">
+
+<img
+    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgNDAiIHdpZHRoPSIxNTAiIGhlaWdodD0iNDAiPgogIDxyZWN0IHdpZHRoPSIxNTAiIGhlaWdodD0iNDAiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMTAsMjIgUTIwLDggMzAsMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8bGluZSB4MT0iMjAiIHkxPSIyMiIgeDI9IjIwIiB5Mj0iMzIiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iNDAiIHk9IjI2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzI2MzIzOCI+VU1CUkVMTEE8L3RleHQ+Cjwvc3ZnPgo="
+    alt="Umbrella"
+    
+    
+    loading="lazy"
+    
+/>
+
+</li>
+            
+        </ul>
+        
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="fit-qualifier py-24">
+    <div class="fit-qualifier-inner section-inner">
+        <div class="section-header">
+            
+
+
+
+<h2 class="section-title">Két dolog akadályoz meg szinte mindenkit abban, hogy eBook-ot készítsen.</h2>
+
+
+            
+
+
+<p class="section-subtitle">Megoldjuk mindkettőt.</p>
+
+
+        </div>
+        <div class="fit-qualifier-grid">
+            
+            <div class="fit-qualifier-column is-positive">
+                <h3 class="fit-qualifier-title">Neked való, ha...</h3>
+                <ul class="fit-qualifier-list">
+                    
+                    <li class="fit-qualifier-item">Van tudásod amit meg akarsz osztani, de nem tudod hogyan kezdj neki</li>
+                    
+                    <li class="fit-qualifier-item">Volt már vázlatod, de sosem lett belőle kész könyv</li>
+                    
+                    <li class="fit-qualifier-item">Szeretnél lead magnetet, de nincs időd megírni</li>
+                    
+                    <li class="fit-qualifier-item">Coach, tanácsadó vagy szakértő vagy aki passzív bevételt akar</li>
+                    
+                    <li class="fit-qualifier-item">Egyszer akarsz fizetni és örökre használni</li>
+                    
+                </ul>
+            </div>
+            
+            
+            <div class="fit-qualifier-column is-negative">
+                <h3 class="fit-qualifier-title">Nem neked való, ha...</h3>
+                <ul class="fit-qualifier-list">
+                    
+                    <li class="fit-qualifier-item">Kész bestsellert vársz azonnali Amazon-sikerrel</li>
+                    
+                    <li class="fit-qualifier-item">Nem vagy hajlandó 10 percet szánni a beállításra</li>
+                    
+                    <li class="fit-qualifier-item">Teljesen egyedi, manuálisan szerkesztett dizájnt keresel</li>
+                    
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="features py-24">
+    <div class="features-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-16">
+            <div class="section-eyebrow">
+
+<span class="badge badge-default">Minden egyben</span>
+
+</div>
+            
+
+
+
+<h2 class="section-title">Minden amit egy profi eBook-hoz kell — egyetlen platformon</h2>
+
+
+            
+
+
+<p class="section-subtitle">Beállítás nélkül, azonnal.</p>
+
+
+        </div>
+        
+        <div class="features-grid grid grid-cols-3 gap-8">
+            
+            
+
+<div class="feature-card">
+    <div class="feature-icon">
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>
+</span>
+
+</div>
+    <span class="feature-eyebrow">AI szövegírás</span>
+    
+
+
+
+<h3 class="feature-title">SzóMester™ AI — a te hangodban ír</h3>
+
+
+    
+
+
+<p class="feature-text">Válaszolj néhány kérdésre, és az AI megírja a teljes fejezetet pontosan úgy, ahogy te fogalmaznád.</p>
+
+
+    
+    <div class="feature-link">
+
+<a href="#">Tudj meg többet →</a>
+
+</div>
+</div>
+
+
+            
+            
+
+<div class="feature-card">
+    <div class="feature-icon">
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><rect x='3' y='3' width='18' height='18' rx='2'/><path d='M3 9h18M9 21V9'/></svg>
+</span>
+
+</div>
+    <span class="feature-eyebrow">100+ sablon</span>
+    
+
+
+
+<h3 class="feature-title">Professzionális sablonok minden témához</h3>
+
+
+    
+
+
+<p class="feature-text">Drag-and-drop szerkesztővel személyre szabható, majd egy kattintással PDF, flipbook vagy webes verzióba exportálható.</p>
+
+
+    
+    
+</div>
+
+
+            
+            
+
+<div class="feature-card">
+    <div class="feature-icon">
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><path d='M8 12h8M12 8v8'/></svg>
+</span>
+
+</div>
+    <span class="feature-eyebrow">Képek milliói</span>
+    
+
+
+
+<h3 class="feature-title">Beépített jogdíjmentes képtár</h3>
+
+
+    
+
+
+<p class="feature-text">Unsplash és Pixabay keresés közvetlenül az appból, saját média könyvtárral — Photoshop nem kell.</p>
+
+
+    
+    
+</div>
+
+
+            
+            
+
+<div class="feature-card">
+    <div class="feature-icon">
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polyline points='23 6 13.5 15.5 8.5 10.5 1 18'/><polyline points='17 6 23 6 23 12'/></svg>
+</span>
+
+</div>
+    <span class="feature-eyebrow">Animált flipbook</span>
+    
+
+
+
+<h3 class="feature-title">Interaktív flipbook egy kattintással</h3>
+
+
+    
+
+
+<p class="feature-text">Változtasd PDF-edet interaktív, mobilbarát flipbookká. Védett letöltés ellen, könnyen megosztható.</p>
+
+
+    
+    
+</div>
+
+
+            
+            
+
+<div class="feature-card">
+    <div class="feature-icon">
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/><polyline points='14 2 14 8 20 8'/></svg>
+</span>
+
+</div>
+    <span class="feature-eyebrow">Import</span>
+    
+
+
+
+<h3 class="feature-title">Importálj meglévő tartalmakat</h3>
+
+
+    
+
+
+<p class="feature-text">Word, Google Docs, PDF, vagy bármely weboldal URL-je — a KönyvSztar mindenből eBook-ot csinál.</p>
+
+
+    
+    
+</div>
+
+
+            
+            
+
+<div class="feature-card">
+    <div class="feature-icon">
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7'/><path d='M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z'/></svg>
+</span>
+
+</div>
+    <span class="feature-eyebrow">Élethosszig szerkeszthető</span>
+    
+
+
+
+<h3 class="feature-title">Szerkeszd és publikáld újra bármikor</h3>
+
+
+    
+
+
+<p class="feature-text">A tartalmad teljesen szerkeszthető marad. Frissíts egy fejezetet, exportáld újra — korlátlan alkalommal, örökre.</p>
+
+
+    
+    <ul class="feature-list">
+        
+        <li>Korlátlan PDF projekt</li>
+        
+        <li>Automatikus tartalomjegyzék</li>
+        
+        <li>900 Google font</li>
+        
+    </ul>
+    
+    
+</div>
+
+
+            
+        </div>
+        
+        
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="how-it-works py-24">
+    <div class="how-it-works-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
+            
+
+
+
+<h2 class="section-title">4 lépés a kész eBook-ig</h2>
+
+
+            
+
+
+<p class="section-subtitle">Az egész folyamat kevesebb mint 2 perc.</p>
+
+
+        </div>
+        
+        <ol class="how-it-works-steps grid grid-cols-3 gap-12 mt-16 list-none p-0">
+            
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">1</span>
+                <div class="how-it-works-content">
+                    <strong>Válaszolj néhány kérdésre</strong>
+                    <p>Add meg a témát, a célközönséget, a hangnemet. Nincs üres lap, nincs prompt engineering. Van már meglévő tartalmad? Importáld Word-ből, Google Docs-ból, PDF-ből vagy URL-ről.</p>
+                </div>
+            </li>
+            
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">2</span>
+                <div class="how-it-works-content">
+                    <strong>Hagyd jóvá a vázlatot és a címet</strong>
+                    <p>A SzóMester™ a te erősségeid köré szervezi a könyvet, majd az erős cím-formulák alapján javaslatokat ad — mert a cím akár 80%-ban meghatározza a sikerét. Bármit módosíthatsz másodpercek alatt.</p>
+                </div>
+            </li>
+            
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">3</span>
+                <div class="how-it-works-content">
+                    <strong>Megkapod a teljes kéziratatot azonnal</strong>
+                    <p>Minden fejezet, a te hangodban megírva. Adj hozzá saját sztorikat, generáld újra amit nem szeretsz, szúrj be képeket a beépített könyvtárból.</p>
+                </div>
+            </li>
+            
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">4</span>
+                <div class="how-it-works-content">
+                    <strong>Tervezd meg és publikáld egy kattintással</strong>
+                    <p>Válassz 100+ profi sablon közül, szabj testre drag-and-drop-pal, majd exportáld PDF-ként, flipbookként vagy ágyazd be a weboldaladba. Értékesítsd, oszd meg, vagy gyűjts vele feliratkozókat.</p>
+                </div>
+            </li>
+            
+        </ol>
+        
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="gallery py-24">
+    <div class="gallery-inner max-w-7xl mx-auto px-8">
+        
+        <div class="section-header text-center mb-12">
+            
+
+
+
+<h2 class="section-title">100+ profi sablon — minden témához</h2>
+
+
+        </div>
+        
+        
+        <div class="gallery-grid" data-gallery>
+            
+            <div class="gallery-item">
+
+<img
+    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiMyNjMyMzgiIHJ4PSIxMCIvPgogIDxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjcyMCIgaGVpZ2h0PSI0MCIgZmlsbD0iIzM3NDc0ZiIgcng9IjYiLz4KICA8Y2lyY2xlIGN4PSI2OCIgY3k9IjYwIiByPSI4IiBmaWxsPSIjZTUzODM1Ii8+CiAgPGNpcmNsZSBjeD0iOTIiIGN5PSI2MCIgcj0iOCIgZmlsbD0iI2ZiYzAyZCIvPgogIDxjaXJjbGUgY3g9IjExNiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjMmU3ZDMxIi8+CiAgPHJlY3QgeD0iNDAiIHk9IjEwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzNjAiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iNTYiIHk9IjEyMCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMiIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMTQ0IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjU2IiB5PSIxNjQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAiIGZpbGw9IiMyZDNlNDciIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjE4NCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjIwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMjhjYjhiIiByeD0iMyIgb3BhY2l0eT0iMC4zIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjI0MCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjYwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjI2MCIgeT0iMTAwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE2MCIgZmlsbD0iIzFjMjgzMCIgcng9IjYiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjExNiIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjUwIiBmaWxsPSIjMjhjYjhiIiByeD0iNCIgb3BhY2l0eT0iMC44Ii8+CiAgPHJlY3QgeD0iMzQ4IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIzNSIgZmlsbD0iIzIxOTRmMyIgcng9IjQiIG9wYWNpdHk9IjAuOCIvPgogIDxyZWN0IHg9IjQyMCIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjUiLz4KICA8cmVjdCB4PSI0OTIiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMjE5NGYzIiByeD0iNCIgb3BhY2l0eT0iMC42Ii8+CiAgPHJlY3QgeD0iNTY0IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI3MCIgZmlsbD0iIzI4Y2I4YiIgcng9IjQiIG9wYWNpdHk9IjAuOSIvPgogIDxyZWN0IHg9IjYzNiIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iMzAiIGZpbGw9IiMyMTk0ZjMiIHJ4PSI0IiBvcGFjaXR5PSIwLjQiLz4KICA8cmVjdCB4PSIyNjAiIHk9IjI3NiIgd2lkdGg9IjI0MCIgaGVpZ2h0PSIxODQiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iMjc2IiB5PSIyOTIiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPGNpcmNsZSBjeD0iMzYwIiBjeT0iMzgwIiByPSI2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjhjYjhiIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtZGFzaGFycmF5PSIyNTAgMTI1IiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSIzNjAiIGN5PSIzODAiIHI9IjYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMTk0ZjMiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1kYXNoYXJyYXk9IjEyNSAyNTAiIG9wYWNpdHk9IjAuNiIvPgogIDxyZWN0IHg9IjUxNiIgeT0iMjc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg4IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMjkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSIzMTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSIzMzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzI4Y2I4YiI+KzI0LjUlPC90ZXh0PgogIDxyZWN0IHg9IjUxNiIgeT0iMzc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMzkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSI0MTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiNlNTM4MzUiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSI0MzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2U1MzgzNSI+LTMuMiU8L3RleHQ+Cjwvc3ZnPgo="
+    alt="Business sablon"
+    
+    
+    loading="lazy"
+    
+/>
+
+</div>
+            
+            <div class="gallery-item">
+
+<img
+    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiMyNjMyMzgiIHJ4PSIxMCIvPgogIDxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjcyMCIgaGVpZ2h0PSI0MCIgZmlsbD0iIzM3NDc0ZiIgcng9IjYiLz4KICA8Y2lyY2xlIGN4PSI2OCIgY3k9IjYwIiByPSI4IiBmaWxsPSIjZTUzODM1Ii8+CiAgPGNpcmNsZSBjeD0iOTIiIGN5PSI2MCIgcj0iOCIgZmlsbD0iI2ZiYzAyZCIvPgogIDxjaXJjbGUgY3g9IjExNiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjMmU3ZDMxIi8+CiAgPHJlY3QgeD0iNDAiIHk9IjEwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzNjAiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iNTYiIHk9IjEyMCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMiIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMTQ0IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjU2IiB5PSIxNjQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAiIGZpbGw9IiMyZDNlNDciIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjE4NCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjIwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMjhjYjhiIiByeD0iMyIgb3BhY2l0eT0iMC4zIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjI0MCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjYwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjI2MCIgeT0iMTAwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE2MCIgZmlsbD0iIzFjMjgzMCIgcng9IjYiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjExNiIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjUwIiBmaWxsPSIjMjhjYjhiIiByeD0iNCIgb3BhY2l0eT0iMC44Ii8+CiAgPHJlY3QgeD0iMzQ4IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIzNSIgZmlsbD0iIzIxOTRmMyIgcng9IjQiIG9wYWNpdHk9IjAuOCIvPgogIDxyZWN0IHg9IjQyMCIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjUiLz4KICA8cmVjdCB4PSI0OTIiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMjE5NGYzIiByeD0iNCIgb3BhY2l0eT0iMC42Ii8+CiAgPHJlY3QgeD0iNTY0IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI3MCIgZmlsbD0iIzI4Y2I4YiIgcng9IjQiIG9wYWNpdHk9IjAuOSIvPgogIDxyZWN0IHg9IjYzNiIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iMzAiIGZpbGw9IiMyMTk0ZjMiIHJ4PSI0IiBvcGFjaXR5PSIwLjQiLz4KICA8cmVjdCB4PSIyNjAiIHk9IjI3NiIgd2lkdGg9IjI0MCIgaGVpZ2h0PSIxODQiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iMjc2IiB5PSIyOTIiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPGNpcmNsZSBjeD0iMzYwIiBjeT0iMzgwIiByPSI2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjhjYjhiIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtZGFzaGFycmF5PSIyNTAgMTI1IiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSIzNjAiIGN5PSIzODAiIHI9IjYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMTk0ZjMiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1kYXNoYXJyYXk9IjEyNSAyNTAiIG9wYWNpdHk9IjAuNiIvPgogIDxyZWN0IHg9IjUxNiIgeT0iMjc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg4IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMjkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSIzMTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSIzMzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzI4Y2I4YiI+KzI0LjUlPC90ZXh0PgogIDxyZWN0IHg9IjUxNiIgeT0iMzc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMzkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSI0MTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiNlNTM4MzUiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSI0MzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2U1MzgzNSI+LTMuMiU8L3RleHQ+Cjwvc3ZnPgo="
+    alt="Coach sablon"
+    
+    
+    loading="lazy"
+    
+/>
+
+</div>
+            
+            <div class="gallery-item">
+
+<img
+    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiMyNjMyMzgiIHJ4PSIxMCIvPgogIDxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjcyMCIgaGVpZ2h0PSI0MCIgZmlsbD0iIzM3NDc0ZiIgcng9IjYiLz4KICA8Y2lyY2xlIGN4PSI2OCIgY3k9IjYwIiByPSI4IiBmaWxsPSIjZTUzODM1Ii8+CiAgPGNpcmNsZSBjeD0iOTIiIGN5PSI2MCIgcj0iOCIgZmlsbD0iI2ZiYzAyZCIvPgogIDxjaXJjbGUgY3g9IjExNiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjMmU3ZDMxIi8+CiAgPHJlY3QgeD0iNDAiIHk9IjEwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzNjAiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iNTYiIHk9IjEyMCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMiIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMTQ0IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjU2IiB5PSIxNjQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAiIGZpbGw9IiMyZDNlNDciIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjE4NCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjIwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMjhjYjhiIiByeD0iMyIgb3BhY2l0eT0iMC4zIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjI0MCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjYwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjI2MCIgeT0iMTAwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE2MCIgZmlsbD0iIzFjMjgzMCIgcng9IjYiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjExNiIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjUwIiBmaWxsPSIjMjhjYjhiIiByeD0iNCIgb3BhY2l0eT0iMC44Ii8+CiAgPHJlY3QgeD0iMzQ4IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIzNSIgZmlsbD0iIzIxOTRmMyIgcng9IjQiIG9wYWNpdHk9IjAuOCIvPgogIDxyZWN0IHg9IjQyMCIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjUiLz4KICA8cmVjdCB4PSI0OTIiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMjE5NGYzIiByeD0iNCIgb3BhY2l0eT0iMC42Ii8+CiAgPHJlY3QgeD0iNTY0IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI3MCIgZmlsbD0iIzI4Y2I4YiIgcng9IjQiIG9wYWNpdHk9IjAuOSIvPgogIDxyZWN0IHg9IjYzNiIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iMzAiIGZpbGw9IiMyMTk0ZjMiIHJ4PSI0IiBvcGFjaXR5PSIwLjQiLz4KICA8cmVjdCB4PSIyNjAiIHk9IjI3NiIgd2lkdGg9IjI0MCIgaGVpZ2h0PSIxODQiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iMjc2IiB5PSIyOTIiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPGNpcmNsZSBjeD0iMzYwIiBjeT0iMzgwIiByPSI2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjhjYjhiIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtZGFzaGFycmF5PSIyNTAgMTI1IiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSIzNjAiIGN5PSIzODAiIHI9IjYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMTk0ZjMiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1kYXNoYXJyYXk9IjEyNSAyNTAiIG9wYWNpdHk9IjAuNiIvPgogIDxyZWN0IHg9IjUxNiIgeT0iMjc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg4IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMjkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSIzMTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSIzMzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzI4Y2I4YiI+KzI0LjUlPC90ZXh0PgogIDxyZWN0IHg9IjUxNiIgeT0iMzc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMzkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSI0MTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiNlNTM4MzUiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSI0MzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2U1MzgzNSI+LTMuMiU8L3RleHQ+Cjwvc3ZnPgo="
+    alt="Recept sablon"
+    
+    
+    loading="lazy"
+    
+/>
+
+</div>
+            
+        </div>
+        
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="testimonials py-24">
+    <div class="testimonials-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-16">
+            
+
+
+
+<h2 class="section-title">Ők már elkészítették az eBook-jukat</h2>
+
+
+            
+
+
+<p class="section-subtitle">Valódi vásárlók, valódi eredmények.</p>
+
+
+        </div>
+        
+        <div class="testimonials-grid grid grid-cols-2 gap-8">
+            
+            
+
+<div class="testimonial-card">
+    <div class="testimonial-rating">
+
+
+<span class="rating" aria-label="5 / 5 csillag"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></span>
+
+</div>
+    <blockquote class="testimonial-quote">
+        
+
+
+<p>Fizettem a €27-et, választottam egy témát, 2 óra alatt elkészítettem az eBook-ot, és feltöltöttem Amazonra. Egyszerű folyamat — nagyon elégedett vagyok!</p>
+
+
+    </blockquote>
+    <div class="testimonial-author">
+        <div class="testimonial-avatar">
+
+<img
+    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiIgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2Ij4KICA8Y2lyY2xlIGN4PSI0OCIgY3k9IjQ4IiByPSI0OCIgZmlsbD0iIzI2MzIzOCIvPgogIDx0ZXh0IHg9IjQ4IiB5PSI1NyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5LUDwvdGV4dD4KPC9zdmc+Cg=="
+    alt="Kovács Péter"
+    
+    
+    loading="lazy"
+    
+/>
+
+</div>
+        <div class="testimonial-meta">
+            
+
+
+
+<h4 class="testimonial-name">Kovács Péter</h4>
+
+
+            <span class="testimonial-position">Kindle kiadó</span>
+            <span class="testimonial-company">Hitelesített vásárló</span>
+        </div>
+    </div>
+</div>
+
+
+            
+            
+
+<div class="testimonial-card">
+    <div class="testimonial-rating">
+
+
+<span class="rating" aria-label="5 / 5 csillag"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></span>
+
+</div>
+    <blockquote class="testimonial-quote">
+        
+
+
+<p>Néhány napja vettem a €27-es csomagot és az értéke exponenciálisan meghaladja az árat. Már 3 PDF eBook-ot készítettem — nagyon intuitív, és a közösség is fantasztikusan támogató.</p>
+
+
+    </blockquote>
+    <div class="testimonial-author">
+        <div class="testimonial-avatar">
+
+<img
+    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiIgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2Ij4KICA8Y2lyY2xlIGN4PSI0OCIgY3k9IjQ4IiByPSI0OCIgZmlsbD0iIzI4Y2I4YiIvPgogIDx0ZXh0IHg9IjQ4IiB5PSI1NyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5OQTwvdGV4dD4KPC9zdmc+Cg=="
+    alt="Nagy Anna"
+    
+    
+    loading="lazy"
+    
+/>
+
+</div>
+        <div class="testimonial-meta">
+            
+
+
+
+<h4 class="testimonial-name">Nagy Anna</h4>
+
+
+            <span class="testimonial-position">Első könyves szerző</span>
+            <span class="testimonial-company">Hitelesített vásárló</span>
+        </div>
+    </div>
+</div>
+
+
+            
+            
+
+<div class="testimonial-card">
+    <div class="testimonial-rating">
+
+
+<span class="rating" aria-label="5 / 5 csillag"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></span>
+
+</div>
+    <blockquote class="testimonial-quote">
+        
+
+
+<p>4 nap alatt elkészítettem az első könyvemet. 50+ éves holistikus életvezetési tanácsadóként csodálatos élmény volt — az eBook gyönyörű és azonnal publikálható!</p>
+
+
+    </blockquote>
+    <div class="testimonial-author">
+        
+        <div class="testimonial-meta">
+            
+
+
+
+<h4 class="testimonial-name">Dr. Molnár Éva</h4>
+
+
+            <span class="testimonial-position">Holistikus életvezetési tanácsadó</span>
+            <span class="testimonial-company">Hitelesített vásárló</span>
+        </div>
+    </div>
+</div>
+
+
+            
+        </div>
+        
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="bonuses py-24">
+    <div class="bonuses-inner section-inner">
+        <div class="section-header">
+            <div class="section-eyebrow">
+
+<span class="badge badge-brand">Csak ehhez az ajánlathoz</span>
+
+</div>
+            
+
+
+
+<h2 class="section-title">5 exkluzív bónusz — ingyen jár hozzá</h2>
+
+
+            
+
+
+<p class="section-subtitle">Az ajánlat értéke önmagában több mint €1 000 — te €27-et fizetsz érte.</p>
+
+
+        </div>
+        
+        <div class="bonuses-list">
+            
+            
+
+<div class="bonus-item">
+    <div class="bonus-number">1</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Kereskedelmi licenc</strong>
+            <span class="bonus-value">€497 értékű</span>
+        </div>
+        <p class="bonus-description">Készíts eBook-okat ügyfeleid számára és értékesítsd őket — teljes joggal.</p>
+    </div>
+</div>
+
+
+            
+            
+
+<div class="bonus-item">
+    <div class="bonus-number">2</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Heti élő coaching hívások</strong>
+            <span class="bonus-value">€197/hó értékű</span>
+        </div>
+        <p class="bonus-description">Élő Q&A a csapattal minden héten — kérdezz, tanulj, fejlődj.</p>
+    </div>
+</div>
+
+
+            
+            
+
+<div class="bonus-item">
+    <div class="bonus-number">3</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Szerző weboldal útmutató</strong>
+            <span class="bonus-value">€250 értékű</span>
+        </div>
+        <p class="bonus-description">Lépésről lépésre: hogyan építs profi szerzői weboldalt és szerezz olvasókat.</p>
+    </div>
+</div>
+
+
+            
+            
+
+<div class="bonus-item">
+    <div class="bonus-number">4</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Tartalom marketing eBook</strong>
+            <span class="bonus-value">€47 értékű</span>
+        </div>
+        <p class="bonus-description">Hogyan forgasd a tartalmadat vásárlókká — bevált rendszer.</p>
+    </div>
+</div>
+
+
+            
+            
+
+<div class="bonus-item">
+    <div class="bonus-number">5</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Privát közösség — 40 000+ tag</strong>
+            <span class="bonus-value">€97/hó értékű</span>
+        </div>
+        <p class="bonus-description">Csatlakozz a világ legnagyobb eBook-írói közösségéhez. Tippek, visszajelzések, inspiráció.</p>
+    </div>
+</div>
+
+
+            
+        </div>
+        
+        
+        <div class="bonuses-total">
+            <span class="bonuses-total-label">Összesen €1 088+ értékű bónusz — mind ingyenes</span>
+            <span class="bonuses-total-value">€0</span>
+        </div>
+        
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="pricing py-24">
+    <div class="pricing-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
+            
+
+
+
+<h2 class="section-title">KönyvSztar AI — élethosszig szóló hozzáférés</h2>
+
+
+            
+
+
+<p class="section-subtitle">Fizess egyszer. Használd örökre. Nincs előfizetés.</p>
+
+
+        </div>
+        
+        
+        <div class="pricing-grid grid grid-cols-3 gap-6 mt-8 text-left">
+            
+            
+
+<div class="pricing-card">
+    <div class="pricing-header-row">
+        
+
+
+
+<h3 class="pricing-title">Starter</h3>
+
+
+        
+    </div>
+    <div class="pricing-price">
+        
+        <span class="pricing-amount">Ingyenes</span>
+        
+        
+    </div>
+    
+    <ul class="pricing-features">
+        
+        <li>3 eBook projekt</li>
+        
+        <li>5 AI generálás/hó</li>
+        
+        <li>10 sablon</li>
+        
+    </ul>
+    
+    <div class="pricing-action">
+        
+
+
+
+<a href="/register"
+   class="btn btn-secondary"
+   >
+    Kipróbálom ingyen
+</a>
+
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="pricing-card is-featured">
+    <div class="pricing-header-row">
+        
+
+
+
+<h3 class="pricing-title">Lifetime Deal</h3>
+
+
+        
+
+<span class="badge badge-brand">Legjobb érték</span>
+
+
+    </div>
+    <div class="pricing-price">
+        <span class="pricing-original">€324/év</span>
+        <span class="pricing-amount">€27</span>
+        
+        <span class="pricing-note">egyszeri fizetés, örökre</span>
+    </div>
+    
+    <ul class="pricing-features">
+        
+        <li>Korlátlan PDF projekt és eBook</li>
+        
+        <li>SzóMester™ AI (kreditek benne)</li>
+        
+        <li>100+ profi sablon</li>
+        
+        <li>Import: Word, PDF, URL, Google Docs</li>
+        
+        <li>Animált flipbook (10 egyszerre)</li>
+        
+        <li>Beépített képszerkesztő</li>
+        
+        <li>900 Google font</li>
+        
+        <li>Mind az 5 bónusz (€1 088+ értékű)</li>
+        
+        <li>Örökös frissítések</li>
+        
+        <li>24/7 chat support</li>
+        
+    </ul>
+    
+    <div class="pricing-action">
+        
+
+
+
+<a href="#offer"
+   class="btn btn-primary"
+   >
+    Élethosszig szóló hozzáférés — €27
+</a>
+
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="pricing-card">
+    <div class="pricing-header-row">
+        
+
+
+
+<h3 class="pricing-title">Csapat</h3>
+
+
+        
+    </div>
+    <div class="pricing-price">
+        
+        <span class="pricing-amount">Egyedi</span>
+        
+        
+    </div>
+    
+    <ul class="pricing-features">
+        
+        <li>Minden ami Lifetime-ban</li>
+        
+        <li>5-20 felhasználó</li>
+        
+        <li>Dedikált support</li>
+        
+    </ul>
+    
+    <div class="pricing-action">
+        
+
+
+
+<a href="/contact"
+   class="btn btn-secondary"
+   >
+    Kapcsolatfelvétel
+</a>
+
+
+
+    </div>
+</div>
+
+
+            
+        </div>
+        
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="guarantee py-24">
+    <div class="guarantee-inner section-inner">
+        
+        <div class="guarantee-seal" aria-hidden="true">
+            <span class="guarantee-seal-text">30 nap</span>
+            <span class="guarantee-seal-label">Garancia</span>
+        </div>
+        
+        <div class="guarantee-content">
+            
+
+
+
+<h2 class="section-title">Próbálj ki mindent 30 napig. Ha nem tetszik, visszaadjuk a pénzed.</h2>
+
+
+            
+
+
+<p class="section-subtitle">Használd az AI-t, fedezd fel a sablonokat, csatlakozz egy coaching híváshoz, töltsd le az eBook-odat. Ha bármilyen okból nem megfelelő, csak jelezd és visszautaljuk a befizetett összeget — kérdések nélkül, stressz nélkül, nyomás nélkül.</p>
+
+
+            <p class="guarantee-days">30</p>
+            <div class="section-actions">
+
+
+
+<a href="#offer"
+   class="btn btn-primary"
+   >
+    Igen, kipróbálom kockázat nélkül
+</a>
+
+
+</div>
+        </div>
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="faq py-24">
+    <div class="faq-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
+            
+
+
+
+<h2 class="section-title">Gyakori kérdések</h2>
+
+
+            
+
+
+<p class="section-subtitle">Mindent megválaszolunk.</p>
+
+
+        </div>
+        
+        <div class="faq-list max-w-3xl mx-auto" data-accordion>
+            
+            
+
+<div class="accordion-item" data-accordion-item>
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-1">
+        Kié a szerzői jog az általam készített eBook-okhoz?
+        <span class="accordion-icon" aria-hidden="true"></span>
+    </button>
+    <div class="accordion-body" id="accordion-1" hidden>
+        
+
+
+<p>Teljesen a tied. Amit a KönyvSztar AI-val létrehozol, az a te szellemi tulajdonod — felhasználhatod, értékesítheted, átadhatod ügyfélnek.</p>
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="accordion-item" data-accordion-item>
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-2">
+        Ez tényleg egyszeri fizetés?
+        <span class="accordion-icon" aria-hidden="true"></span>
+    </button>
+    <div class="accordion-body" id="accordion-2" hidden>
+        
+
+
+<p>Igen. €27-et fizetsz egyszer és örökre hozzáférsz — beleértve az összes jövőbeli frissítést is. Nincs havi díj, nincs meglepetés számla.</p>
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="accordion-item" data-accordion-item>
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-3">
+        Kell AI krediteket vásárolnom a SzóMester™ használatához?
+        <span class="accordion-icon" aria-hidden="true"></span>
+    </button>
+    <div class="accordion-body" id="accordion-3" hidden>
+        
+
+
+<p>Nem. Az Lifetime csomagban AI kreditek is benne vannak. Minden generálás, újraírás és fejezet a kreditkeretből megy — neked csak alkotni kell.</p>
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="accordion-item" data-accordion-item>
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-4">
+        Hány eBook-ot készíthetek?
+        <span class="accordion-icon" aria-hidden="true"></span>
+    </button>
+    <div class="accordion-body" id="accordion-4" hidden>
+        
+
+
+<p>Korlátlan számút. A Lifetime csomag korlátlan PDF projektet és exportálást tartalmaz — nincs mennyiségi határ.</p>
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="accordion-item" data-accordion-item>
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-5">
+        Kell hozzá valamilyen szerkesztői vagy technikai tudás?
+        <span class="accordion-icon" aria-hidden="true"></span>
+    </button>
+    <div class="accordion-body" id="accordion-5" hidden>
+        
+
+
+<p>Egyáltalán nem. Ha tudsz kérdésekre válaszolni és kattintani, máris tudsz eBook-ot készíteni a KönyvSztar AI-val.</p>
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="accordion-item" data-accordion-item>
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-6">
+        Frissíthetem az eBook-omat a publikálás után?
+        <span class="accordion-icon" aria-hidden="true"></span>
+    </button>
+    <div class="accordion-body" id="accordion-6" hidden>
+        
+
+
+<p>Igen, korlátlan alkalommal. A tartalmad teljesen szerkeszthető marad — frissíts, exportálj újra, publikálj újra bármikor.</p>
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="accordion-item" data-accordion-item>
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-7">
+        Mi van, ha elakadok?
+        <span class="accordion-icon" aria-hidden="true"></span>
+    </button>
+    <div class="accordion-body" id="accordion-7" hidden>
+        
+
+
+<p>24/7 élő chat support vár rád az appban (valódi emberek), plusz heti live coaching hívásokhoz is hozzáférsz a bónusz részeként.</p>
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="accordion-item" data-accordion-item>
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-8">
+        Mi van, ha mégsem nekem való?
+        <span class="accordion-icon" aria-hidden="true"></span>
+    </button>
+    <div class="accordion-body" id="accordion-8" hidden>
+        
+
+
+<p>30 nap visszatérítési garancia — kérdések nélkül. Próbáld ki, ha nem tetszik, visszaadjuk az összeget.</p>
+
+
+    </div>
+</div>
+
+
+            
+        </div>
+        
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="lead-form py-24">
+    <div class="lead-form-inner max-w-2xl mx-auto px-8 text-center">
+        <div class="section-header">
+            
+
+
+
+<h2 class="section-title">Maradj értesülve — ingyenes tippek eBook szerzőknek</h2>
+
+
+            
+
+
+<p class="section-subtitle">Hetente egy email. Semmi spam. Bármikor leiratkozhatsz.</p>
+
+
+        </div>
+        <form class="lead-form-form mt-10 text-left" action="/api/subscribe" method="post" novalidate>
+            
+            <div class="lead-form-fields form-grid-2 grid grid-cols-2 gap-4 mb-6">
+                
+                
+
+<div class="form-field">
+    
+    <label for="name">Neved</label>
+    
+    
+
+
+<input
+    type="text"
+    name="name"
+    placeholder="Pl. Kovács Péter"
+    required
+    class="input"
+/>
+
+
+
+    <span class="form-field-error" aria-live="polite"></span>
+</div>
+
+
+                
+                
+
+<div class="form-field">
+    
+    <label for="email">Email címed</label>
+    
+    
+
+
+<input
+    type="email"
+    name="email"
+    placeholder="peter@pelda.hu"
+    required
+    class="input"
+/>
+
+
+
+    <span class="form-field-error" aria-live="polite"></span>
+</div>
+
+
+                
+            </div>
+            
+            
+            <button type="submit" class="btn btn-primary w-full">
+                Feliratkozom — ingyen
+            </button>
+            
+        </form>
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<section class="countdown-banner py-12">
+    <div class="countdown-inner max-w-7xl mx-auto px-8 flex flex-wrap items-center justify-center gap-8">
+        
+        <p class="countdown-text">Az élethosszig szóló ajánlat korlátozott ideig elérhető!</p>
+        <div class="countdown-timer flex flex-wrap justify-center gap-5" data-countdown="2026-12-31T23:59:59">
+            <span class="flex flex-col items-center" data-countdown-days>--</span><em>nap</em>
+            <span class="flex flex-col items-center" data-countdown-hours>--</span><em>óra</em>
+            <span class="flex flex-col items-center" data-countdown-minutes>--</span><em>perc</em>
+            <span class="flex flex-col items-center" data-countdown-seconds>--</span><em>mp</em>
+        </div>
+        
+
+
+
+<a href="#offer"
+   class="btn btn-primary"
+   >
+    Igen, kérem a Lifetime hozzáférést — €27
+</a>
+
+
+
+    </div>
+</section>
+
+
+    
+        
+        
+        
+
+<footer class="footer py-16">
+    <div class="footer-inner max-w-7xl mx-auto px-8 grid grid-cols-[auto_1fr_auto] gap-16 items-start">
+        <div class="footer-brand flex flex-col gap-4">
+            
+
+<img
+    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgNDAiIHdpZHRoPSIxNjAiIGhlaWdodD0iNDAiPgogIDxyZWN0IHg9IjAiIHk9IjgiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0iIzI4Y2I4YiIgcng9IjYiLz4KICA8dGV4dCB4PSI2IiB5PSIyNSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSJ3aGl0ZSI+UzwvdGV4dD4KICA8dGV4dCB4PSIzMiIgeT0iMjciIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTgxOTFmIj5TYWFTPHRzcGFuIGZpbGw9IiMyOGNiOGIiPkFwcDwvdHNwYW4+PC90ZXh0Pgo8L3N2Zz4K"
+    alt="KönyvSztar AI"
+    
+    
+    loading="lazy"
+    
+/>
+
+
+            <p class="footer-copyright">© 2026 KönyvSztar AI — PageOneCreative Kft. Minden jog fenntartva.</p>
+        </div>
+        
+        <nav class="footer-nav flex gap-16" aria-label="Footer navigation">
+            
+            <div class="footer-group">
+                <strong class="footer-group-title">Termék</strong>
+                <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
+                    
+                    <li>
+
+<a href="#features">Funkciók</a>
+
+</li>
+                    
+                    <li>
+
+<a href="#pricing">Árak</a>
+
+</li>
+                    
+                    <li>
+
+<a href="/templates">Sablonok</a>
+
+</li>
+                    
+                </ul>
+            </div>
+            
+            <div class="footer-group">
+                <strong class="footer-group-title">Cég</strong>
+                <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
+                    
+                    <li>
+
+<a href="/about">Rólunk</a>
+
+</li>
+                    
+                    <li>
+
+<a href="/blog">Blog</a>
+
+</li>
+                    
+                    <li>
+
+<a href="/support">Support</a>
+
+</li>
+                    
+                </ul>
+            </div>
+            
+            <div class="footer-group">
+                <strong class="footer-group-title">Jogi</strong>
+                <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
+                    
+                    <li>
+
+<a href="/terms">ÁSZF</a>
+
+</li>
+                    
+                    <li>
+
+<a href="/privacy">Adatvédelem</a>
+
+</li>
+                    
+                    <li>
+
+<a href="/cookies">Cookie</a>
+
+</li>
+                    
+                </ul>
+            </div>
+            
+        </nav>
+        
+        
+        <ul class="footer-social flex gap-3 list-none p-0">
+            
+            <li>
+                <a href="https://www.youtube.com/watch?v=dYuWqNMtQaY" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                    
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.97C5.12 20 12 20 12 20s6.88 0 8.59-.45a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z'/><polygon points='9.75 15.02 15.5 12 9.75 8.98 9.75 15.02'/></svg>
+</span>
+
+
+                </a>
+            </li>
+            
+            <li>
+                <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                    
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z'/></svg>
+</span>
+
+
+                </a>
+            </li>
+            
+            <li>
+                <a href="https://linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                    
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z'/><rect x='2' y='9' width='4' height='12'/><circle cx='4' cy='4' r='2'/></svg>
+</span>
+
+
+                </a>
+            </li>
+            
+        </ul>
+        
+    </div>
+</footer>
+
+
+    
+    </main>
+    <script>(function () {
+    var navToggle = document.querySelector('[data-nav-toggle]');
+    if (!navToggle) return;
+    navToggle.addEventListener('click', function () {
+        var expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', String(!expanded));
+    });
+}());
+
+(function () {
+    var accordion = document.querySelector('[data-accordion]');
+    if (!accordion) return;
+
+    accordion.addEventListener('click', function (e) {
+        var trigger = e.target.closest('[data-accordion-item] .accordion-item__trigger');
+        if (!trigger) return;
+
+        var item = trigger.closest('[data-accordion-item]');
+        var body = item.querySelector('.accordion-item__body');
+        var expanded = trigger.getAttribute('aria-expanded') === 'true';
+
+        accordion.querySelectorAll('[data-accordion-item]').forEach(function (el) {
+            el.querySelector('.accordion-item__trigger').setAttribute('aria-expanded', 'false');
+            el.querySelector('.accordion-item__body').hidden = true;
+        });
+
+        if (!expanded) {
+            trigger.setAttribute('aria-expanded', 'true');
+            body.hidden = false;
+        }
+    });
+}());
+
+(function () {
+    var el = document.querySelector('[data-countdown]');
+    if (!el) return;
+
+    var deadline = new Date(el.getAttribute('data-countdown')).getTime();
+    var days    = el.querySelector('[data-countdown-days]');
+    var hours   = el.querySelector('[data-countdown-hours]');
+    var minutes = el.querySelector('[data-countdown-minutes]');
+    var seconds = el.querySelector('[data-countdown-seconds]');
+
+    function pad(n) { return n < 10 ? '0' + n : String(n); }
+
+    function tick() {
+        var diff = deadline - Date.now();
+        if (diff <= 0) {
+            days.textContent = hours.textContent = minutes.textContent = seconds.textContent = '00';
+            return;
+        }
+        days.textContent    = pad(Math.floor(diff / 86400000));
+        hours.textContent   = pad(Math.floor((diff % 86400000) / 3600000));
+        minutes.textContent = pad(Math.floor((diff % 3600000) / 60000));
+        seconds.textContent = pad(Math.floor((diff % 60000) / 1000));
+    }
+
+    tick();
+    setInterval(tick, 1000);
+}());
+
+(function () {
+    var container = document.querySelector('[data-pricing-toggle]');
+    if (!container) return;
+
+    var switchBtn = container.querySelector('.toggle-switch');
+    if (!switchBtn) return;
+
+    switchBtn.addEventListener('click', function () {
+        var annual = this.getAttribute('aria-checked') === 'true';
+        this.setAttribute('aria-checked', String(!annual));
+        document.querySelectorAll('[data-price-monthly]').forEach(function (el) {
+            el.hidden = !annual;
+        });
+        document.querySelectorAll('[data-price-annual]').forEach(function (el) {
+            el.hidden = annual;
+        });
+    });
+}());
+
+(function () {
+    var gallery = document.querySelector('[data-gallery].gallery__slider');
+    if (!gallery) return;
+
+    var items = gallery.querySelectorAll('.gallery__item');
+    var current = 0;
+
+    function show(index) {
+        items.forEach(function (el, i) { el.hidden = i !== index; });
+    }
+
+    var prev = document.createElement('button');
+    prev.textContent = '‹';
+    prev.className = 'gallery__prev';
+    prev.addEventListener('click', function () {
+        current = (current - 1 + items.length) % items.length;
+        show(current);
+    });
+
+    var next = document.createElement('button');
+    next.textContent = '›';
+    next.className = 'gallery__next';
+    next.addEventListener('click', function () {
+        current = (current + 1) % items.length;
+        show(current);
+    });
+
+    gallery.appendChild(prev);
+    gallery.appendChild(next);
+    show(0);
+}());
+
+</script>
+</body>
+</html>

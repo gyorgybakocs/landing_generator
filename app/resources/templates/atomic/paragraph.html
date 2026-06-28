@@ -1,6 +1,7 @@
-{% macro render(data) %}
+{% macro render(data, class_name='') %}
 {% if data %}
-<p{% if data.class %} class="{{ data.class }}"{% endif %}>
+{% set classes = [data.class | default(''), class_name] | reject('equalto', '') | join(' ') %}
+<p{% if classes %} class="{{ classes }}"{% endif %}>
     {%- if data.html %}{{ data.html | safe }}{% else %}{{ data.text }}{% endif -%}
 </p>
 {% endif %}

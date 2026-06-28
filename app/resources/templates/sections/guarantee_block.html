@@ -5,25 +5,23 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="guarantee-block">
-    <div class="guarantee-block__inner">
+<section class="guarantee py-24">
+    <div class="guarantee-inner section-inner">
         {% if data.badge_image %}
-        <div class="guarantee-block__badge">
+        <div class="guarantee-badge">
             {{ render_image(data.badge_image) }}
         </div>
         {% else %}
-        <div class="guarantee-block__seal" aria-hidden="true">
-            <span class="guarantee-block__seal-text">{{ data.seal_text | default('100%') }}</span>
-            <span class="guarantee-block__seal-label">{{ data.seal_label | default('Garancia') }}</span>
+        <div class="guarantee-seal" aria-hidden="true">
+            <span class="guarantee-seal-text">{{ data.seal_text | default('100%') }}</span>
+            <span class="guarantee-seal-label">{{ data.seal_label | default('Guarantee') }}</span>
         </div>
         {% endif %}
-        <div class="guarantee-block__content">
-            {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
-            {% if data.text %}{{ render_paragraph(data.text) }}{% endif %}
-            {% if data.days %}
-            <p class="guarantee-block__days">{{ data.days }} napos pénzvisszafizetési garancia</p>
-            {% endif %}
-            {% if data.cta %}{{ render_button(data.cta) }}{% endif %}
+        <div class="guarantee-content">
+            {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
+            {% if data.text %}{{ render_paragraph(data.text, 'section-subtitle') }}{% endif %}
+            {% if data.days %}<p class="guarantee-days">{{ data.days }}</p>{% endif %}
+            {% if data.cta %}<div class="section-actions">{{ render_button(data.cta) }}</div>{% endif %}
         </div>
     </div>
 </section>

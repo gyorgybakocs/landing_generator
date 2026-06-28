@@ -5,13 +5,15 @@
 {% macro render(data) %}
 {% if data %}
 <section class="logos py-12">
-    <div class="logos__inner max-w-7xl mx-auto px-8 text-center">
-        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
-        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+    <div class="logos-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
+            {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
+            {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
+        </div>
         {% if data.entries %}
-        <ul class="logos__list flex flex-wrap items-center justify-center gap-12 mt-8 list-none p-0">
+        <ul class="logos-list flex flex-wrap items-center justify-center gap-12 mt-8 list-none p-0">
             {% for logo in data.entries %}
-            <li class="logos__item">{{ render_image(logo) }}</li>
+            <li class="logos-item">{{ render_image(logo) }}</li>
             {% endfor %}
         </ul>
         {% endif %}

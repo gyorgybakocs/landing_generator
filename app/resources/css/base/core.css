@@ -1,0 +1,121 @@
+/* DEFAULT CORE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--leading-body);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+main {
+    overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-text);
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: var(--tracking-tight);
+}
+
+h1 {
+    font-size: var(--text-h1);
+    line-height: var(--leading-display);
+}
+
+h2 {
+    font-size: var(--text-h2);
+    line-height: var(--leading-heading);
+}
+
+h3 {
+    font-size: var(--text-h3);
+    line-height: var(--leading-title);
+}
+
+h4 {
+    font-size: var(--text-h4);
+    line-height: var(--leading-title);
+}
+
+p {
+    color: var(--color-text-muted);
+}
+
+strong {
+    font-weight: var(--font-weight-bold);
+}
+
+::selection {
+    background: var(--color-accent);
+    color: var(--color-text);
+}
+
+:focus-visible {
+    outline: 3px solid var(--color-focus-ring);
+    outline-offset: 3px;
+}
+
+.container,
+.section-inner,
+.navbar-inner,
+.hero-inner,
+.features-inner,
+.how-it-works-inner,
+.stats-inner,
+.logos-inner,
+.gallery-inner,
+.testimonials-inner,
+.pricing-inner,
+.faq-inner,
+.lead-form-inner,
+.countdown-inner,
+.footer-inner {
+    width: min(100% - (var(--container-padding) * 2), var(--container-max));
+    margin-inline: auto;
+}
+
+.section-header {
+    max-width: var(--container-narrow);
+    margin-inline: auto;
+    text-align: center;
+}
+
+.section-title {
+    color: var(--color-text);
+}
+
+.section-subtitle {
+    margin-top: var(--space-4);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-lg);
+}
+
+.section-actions {
+    margin-top: var(--space-8);
+}
+
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    fill: currentColor;
+}

@@ -5,17 +5,17 @@
 
 {% macro render(data) %}
 {% if data %}
-<div class="testimonial-card">
-    {% if data.rating %}{{ render_rating(data.rating) }}{% endif %}
-    <blockquote>
+<div class="testimonial-card{% if data.featured | default(false) %} is-featured{% endif %}">
+    {% if data.rating %}<div class="testimonial-rating">{{ render_rating(data.rating) }}</div>{% endif %}
+    <blockquote class="testimonial-quote">
         {{ render_paragraph(data.quote) }}
     </blockquote>
-    <div class="testimonial-card__author">
-        {% if data.avatar %}{{ render_image(data.avatar) }}{% endif %}
-        <div class="testimonial-card__meta">
-            {{ render_heading(data.name) }}
-            <span class="testimonial-card__position">{{ data.position }}</span>
-            {% if data.company %}<span class="testimonial-card__company">{{ data.company }}</span>{% endif %}
+    <div class="testimonial-author">
+        {% if data.avatar %}<div class="testimonial-avatar">{{ render_image(data.avatar) }}</div>{% endif %}
+        <div class="testimonial-meta">
+            {{ render_heading(data.name, 'testimonial-name') }}
+            <span class="testimonial-position">{{ data.position }}</span>
+            {% if data.company %}<span class="testimonial-company">{{ data.company }}</span>{% endif %}
         </div>
     </div>
 </div>

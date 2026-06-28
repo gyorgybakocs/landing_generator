@@ -5,12 +5,12 @@
 {% macro render(data) %}
 {% if data %}
 <div class="team-card">
-    {% if data.photo %}{{ render_image(data.photo) }}{% endif %}
-    <div class="team-card__info">
-        {{ render_heading(data.name) }}
-        <span class="team-card__role">{{ data.role }}</span>
+    {% if data.photo %}<div class="team-avatar">{{ render_image(data.photo) }}</div>{% endif %}
+    <div class="team-info">
+        {{ render_heading(data.name, 'team-name') }}
+        <span class="team-role">{{ data.role }}</span>
         {% if data.social %}
-        <ul class="team-card__social">
+        <ul class="team-social">
             {% for item in data.social %}
             <li>{{ render_link(item) }}</li>
             {% endfor %}
