@@ -1,9 +1,12 @@
-/* BASE: RESET */
+/* BASE RESET: ANIMA GREEN GOLD */
+
 *, *::before, *::after {
     box-sizing: border-box;
 }
 
 html {
+    min-width: 320px;
+    text-size-adjust: 100%;
     -webkit-text-size-adjust: 100%;
 }
 
@@ -21,11 +24,12 @@ body {
 }
 
 img, picture, svg, video, canvas, iframe {
+    display: block;
     max-width: 100%;
 }
 
-img, picture, video, canvas, iframe {
-    display: block;
+img {
+    height: auto;
 }
 
 button, input, textarea, select {
@@ -33,7 +37,7 @@ button, input, textarea, select {
 }
 
 button {
-    border: 0;
+    cursor: pointer;
 }
 
 a {
