@@ -5,10 +5,12 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="guarantee">
+<section class="guarantee py-24">
     <div class="guarantee-inner section-inner">
         {% if data.badge_image %}
-        <div class="guarantee-badge">{{ render_image(data.badge_image) }}</div>
+        <div class="guarantee-badge">
+            {{ render_image(data.badge_image) }}
+        </div>
         {% else %}
         <div class="guarantee-seal" aria-hidden="true">
             <span class="guarantee-seal-text">{{ data.seal_text | default('100%') }}</span>
