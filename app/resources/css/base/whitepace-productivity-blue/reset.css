@@ -1,43 +1,29 @@
-/* BASE: RESET */
+/* BASE RESET: WHITEPACE PRODUCTIVITY BLUE */
 
-*,
-*::before,
-*::after {
+*, *::before, *::after {
     box-sizing: border-box;
 }
 
 html {
+    min-width: 320px;
+    text-size-adjust: 100%;
     -webkit-text-size-adjust: 100%;
 }
 
-body,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p,
-figure,
-blockquote,
-dl,
-dd,
-ul,
-ol {
+body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd, ul, ol {
     margin: 0;
     padding: 0;
 }
 
-ul[class],
-ol[class] {
+ul[class], ol[class] {
     list-style: none;
 }
 
-img,
-picture,
-svg,
-video,
-canvas {
+body {
+    min-height: 100vh;
+}
+
+img, picture, svg, video, canvas, iframe {
     display: block;
     max-width: 100%;
 }
@@ -46,23 +32,15 @@ img {
     height: auto;
 }
 
-input,
-button,
-textarea,
-select {
+button, input, textarea, select {
     font: inherit;
-}
-
-button,
-a {
-    -webkit-tap-highlight-color: transparent;
 }
 
 button {
     cursor: pointer;
 }
 
-:focus-visible {
-    outline: 3px solid var(--color-focus-ring);
-    outline-offset: 3px;
+a {
+    color: inherit;
+    text-decoration: none;
 }
