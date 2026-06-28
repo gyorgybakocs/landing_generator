@@ -4,27 +4,25 @@
 
 {% macro render(data) %}
 {% if data %}
-<div class="pricing-card {% if data.featured | default(false) %}pricing-card--featured{% endif %}">
-    <div class="pricing-card__header">
-        {{ render_heading(data.heading) }}
+<div class="pricing-card{% if data.featured | default(false) %} is-featured{% endif %}">
+    <div class="pricing-header-row">
+        {{ render_heading(data.heading, 'pricing-title') }}
         {% if data.badge %}{{ render_badge(data.badge) }}{% endif %}
     </div>
-    <div class="pricing-card__price">
-        {% if data.original_price %}
-        <span class="pricing-card__original">{{ data.original_price }}</span>
-        {% endif %}
-        <span class="pricing-card__amount">{{ data.price }}</span>
-        {% if data.period %}<span class="pricing-card__period">{{ data.period }}</span>{% endif %}
-        {% if data.note %}<span class="pricing-card__note">{{ data.note }}</span>{% endif %}
+    <div class="pricing-price">
+        {% if data.original_price %}<span class="pricing-original">{{ data.original_price }}</span>{% endif %}
+        <span class="pricing-amount">{{ data.price }}</span>
+        {% if data.period %}<span class="pricing-period">{{ data.period }}</span>{% endif %}
+        {% if data.note %}<span class="pricing-note">{{ data.note }}</span>{% endif %}
     </div>
     {% if data.features %}
-    <ul class="pricing-card__features">
-        {% for feature in data.features %}
-        <li>{{ feature }}</li>
+    <ul class="pricing-features">
+        {% for item in data.features %}
+        <li>{{ item }}</li>
         {% endfor %}
     </ul>
     {% endif %}
-    <div class="pricing-card__action">
+    <div class="pricing-action">
         {{ render_button(data.cta) }}
     </div>
 </div>
