@@ -62,3 +62,86 @@
     padding: 0;
     list-style: none;
 }
+
+.stat-card {
+    place-items: center;
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    color: var(--color-brand);
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: var(--font-weight-bold);
+    line-height: 1;
+}
+
+.stat-label,
+.stat-sublabel {
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+}
+
+.testimonial-card.is-featured,
+.pricing-card.is-featured {
+    background: var(--color-card-featured-bg);
+    color: var(--color-card-featured-text);
+    border-color: var(--color-card-featured-bg);
+    box-shadow: var(--shadow-card-strong);
+}
+
+.testimonial-quote,
+.testimonial-quote p {
+    color: inherit;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.testimonial-avatar img,
+.team-avatar img {
+    width: 4rem;
+    height: 4rem;
+    border-radius: var(--radius-full);
+    object-fit: cover;
+}
+
+.testimonial-meta,
+.pricing-price {
+    display: grid;
+    gap: var(--space-1);
+}
+
+.pricing-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.pricing-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+}
+
+.pricing-amount {
+    color: var(--color-brand);
+    font-size: clamp(2.25rem, 4vw, 3.5rem);
+    font-weight: var(--font-weight-bold);
+    line-height: 1;
+}
+
+.pricing-card.is-featured .pricing-amount {
+    color: inherit;
+}
+
+.pricing-action {
+    margin-top: auto;
+}
+
+.pricing-action .btn {
+    width: 100%;
+}
