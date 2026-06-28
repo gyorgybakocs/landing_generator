@@ -1,63 +1,67 @@
-/* COMPONENTS: BUTTONS */
+/* DEFAULT COMPONENT: BUTTONS */
 
 .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: var(--space-10);
-    min-height: 56px;
-    padding: 0 var(--space-32);
-    border: 0;
-    border-radius: var(--radius-md);
-    font-size: var(--fs-button);
-    font-weight: var(--fw-medium);
+    gap: var(--space-2);
+    min-height: 3rem;
+    padding: 0 var(--space-6);
+    border: 1px solid transparent;
+    border-radius: var(--radius-button);
+    font-size: var(--text-button);
+    font-weight: var(--font-weight-semibold);
     line-height: 1;
     white-space: nowrap;
-    transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+    cursor: pointer;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
 }
 
 .btn:hover {
     transform: translateY(-1px);
 }
 
-.btn-primary,
-.btn-brand {
-    background-color: var(--color-button-primary-bg);
+.btn-primary {
+    background: var(--color-button-primary-bg);
     color: var(--color-button-primary-text);
     box-shadow: var(--shadow-button);
 }
 
-.btn-primary:hover,
-.btn-brand:hover {
-    background-color: #3F8BE8;
+.btn-primary:hover {
+    background: var(--color-button-primary-bg-hover);
 }
 
 .btn-secondary {
-    background-color: var(--color-button-secondary-bg);
+    background: var(--color-button-secondary-bg);
     color: var(--color-button-secondary-text);
+    border-color: var(--color-button-secondary-border);
 }
 
 .btn-secondary:hover {
-    background-color: #FFD95E;
+    background: var(--color-button-secondary-bg-hover);
 }
 
-.btn-ghost,
-.btn-link {
+.btn-ghost {
     min-height: auto;
     padding: 0;
-    background-color: transparent;
+    border-color: transparent;
+    background: transparent;
     color: var(--color-link);
     box-shadow: none;
 }
 
-.btn-ghost:hover,
-.btn-link:hover {
+.btn-ghost:hover {
     color: var(--color-link-hover);
     transform: none;
 }
 
-.section--dark .btn-ghost,
-.hero .btn-ghost,
-.footer .btn-ghost {
-    color: var(--color-text-inverse);
+.btn-sm {
+    min-height: 2.375rem;
+    padding-inline: var(--space-4);
+    font-size: var(--text-body-sm);
+}
+
+.btn-lg {
+    min-height: 3.625rem;
+    padding-inline: var(--space-8);
 }
