@@ -156,3 +156,31 @@
 .pricing-action .btn {
     width: 100%;
 }
+
+.feature-eyebrow {
+    color: var(--color-brand);
+    font-size: var(--text-body-xs);
+    font-weight: var(--font-weight-semibold);
+    letter-spacing: var(--tracking-wide);
+    text-transform: uppercase;
+}
+
+.feature-link {
+    margin-top: var(--space-2);
+}
+
+.feature-link a {
+    color: var(--color-link);
+    font-weight: var(--font-weight-semibold);
+}
+
+.feature-link a:hover {
+    color: var(--color-link-hover);
+}
+
+.testimonial-rating,
+.rating {
+    color: var(--color-accent);
+    font-size: var(--text-body-sm);
+    letter-spacing: 0.08em;
+}
