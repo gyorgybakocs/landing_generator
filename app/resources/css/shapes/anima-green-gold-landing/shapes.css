@@ -1,17 +1,22 @@
-/* SHAPES */
+/* SHAPES: ANIMA GREEN GOLD */
 
 :root {
-    --radius-xs: 6px;
+    --radius-none: 0;
     --radius-sm: 10px;
     --radius-md: 16px;
     --radius-lg: 20px;
     --radius-xl: 24px;
     --radius-2xl: 32px;
-    --radius-pill: 9999px;
+    --radius-full: 9999px;
+
+    --radius-button: var(--radius-full);
+    --radius-card: var(--radius-xl);
+    --radius-field: var(--radius-lg);
+    --radius-media: var(--radius-2xl);
 
     --shadow-soft: 0 8px 24px rgba(45, 45, 45, 0.06);
     --shadow-card: 0 12px 36px rgba(45, 45, 45, 0.08);
-    --shadow-card-lg: 0 18px 48px rgba(45, 45, 45, 0.10);
-    --shadow-device: 0 20px 48px rgba(45, 45, 45, 0.18);
+    --shadow-card-strong: 0 18px 48px rgba(45, 45, 45, 0.10);
     --shadow-button: 0 8px 18px rgba(0, 147, 121, 0.22);
+    --shadow-media: 0 20px 48px rgba(45, 45, 45, 0.18);
 }
