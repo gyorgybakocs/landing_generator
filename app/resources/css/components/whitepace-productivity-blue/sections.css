@@ -1,302 +1,285 @@
-/* SECTIONS: WHITEPACE LANDING PAGE */
+/* DEFAULT COMPONENT: SECTIONS */
 
+.section,
 section {
     position: relative;
 }
 
 .hero {
-    min-height: 920px;
+    min-height: 42rem;
+    background: var(--color-hero-bg);
+    color: var(--color-text);
     overflow: hidden;
-    background-color: var(--color-blue-900);
-    color: var(--color-text-inverse);
 }
 
-.hero::before {
-    content: "";
-    position: absolute;
-    left: -180px;
-    top: 210px;
-    width: 760px;
-    height: 420px;
-    opacity: 0.55;
-    background: var(--decor-blue-lines);
-    pointer-events: none;
-}
-
-.hero__inner {
+.hero-content {
     position: relative;
     z-index: 1;
 }
 
-.hero h1,
-.hero p {
-    color: var(--color-white);
+.hero-eyebrow,
+.section-eyebrow {
+    margin-bottom: var(--space-4);
+    color: var(--color-brand);
+    font-size: var(--text-body-xs);
+    font-weight: var(--font-weight-semibold);
+    letter-spacing: var(--tracking-wide);
+    text-transform: uppercase;
 }
 
-.hero p {
-    font-size: var(--fs-body-lg);
+.hero-title {
+    color: var(--color-hero-title);
+    font-size: var(--text-display);
+    line-height: var(--leading-display);
 }
 
-.hero__media {
-    min-height: 550px;
-    border-radius: 0;
-    background-color: var(--color-blue-200);
+.hero-subtitle {
+    color: var(--color-hero-subtitle);
+    font-size: var(--text-body-lg);
 }
 
-.hero__media img,
-.hero__media iframe,
-.hero__media .video-embed {
-    width: 100%;
-    height: 100%;
-    min-height: 550px;
-    object-fit: cover;
+.hero-social-proof {
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
 }
 
-.hero__media .video-embed {
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    margin-top: var(--space-2);
+}
+
+.hero-media {
     position: relative;
+    border-radius: var(--radius-media);
+    overflow: hidden;
+    box-shadow: var(--shadow-media);
 }
 
-.hero__media .video-embed iframe {
-    position: absolute;
-    inset: 0;
-    min-height: unset;
-    border: none;
+.hero-media img,
+.hero-media iframe,
+.hero-media .video-embed {
+    width: 100%;
 }
 
 .features,
 .how-it-works,
-.gallery,
-.lead-form,
-.faq,
+.stats,
 .logos,
+.gallery,
+.testimonials,
 .pricing,
-.pricing-table,
-.testimonials {
-    background-color: var(--color-white);
-}
-
-.features h2 mark,
-.gallery h2 mark,
-.title-highlight {
-    background: var(--decor-yellow-underline);
-    color: inherit;
-}
-
-.features__media,
-.gallery__media,
-.section-media,
-.mockup-panel {
-    min-height: 520px;
-    background-color: var(--color-blue-200);
-}
-
-/* How-it-works: numbered steps layout */
-.how-it-works h2 {
-    margin-bottom: var(--space-64);
-}
-
-.how-it-works__number {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    background-color: var(--color-blue-500);
-    color: var(--color-white);
-    font-weight: var(--fw-bold);
-    font-size: var(--fs-body-lg);
-}
-
-.how-it-works__step-content strong {
-    display: block;
-    font-size: var(--fs-body-lg);
-    font-weight: var(--fw-semibold);
-    color: var(--color-text-primary);
-}
-
-.section--dark,
-.use-extension,
-.work-everywhere,
-.apps-integration,
-.countdown-banner,
-.cta-section {
-    overflow: hidden;
-    background-color: var(--color-blue-900);
-    color: var(--color-white);
-}
-
-.section--dark h1,
-.section--dark h2,
-.section--dark h3,
-.section--dark p,
-.use-extension h2,
-.use-extension p,
-.work-everywhere h2,
-.work-everywhere p,
-.apps-integration h2,
-.apps-integration p,
-.countdown-banner p,
-.cta-section h2,
-.cta-section p {
-    color: var(--color-white);
-}
-
-.section--dark::before,
-.work-everywhere::before,
-.apps-integration::before,
-.countdown-banner::before,
-.cta-section::before {
-    content: "";
-    position: absolute;
-    inset: auto auto -120px -160px;
-    width: 520px;
-    height: 520px;
-    opacity: 0.45;
-    background: var(--decor-blue-lines);
-    pointer-events: none;
-}
-
-.pricing-table__toggle {
-    display: inline-flex;
-    font-size: var(--fs-body-md);
-    font-weight: var(--fw-medium);
-    color: var(--color-text-secondary);
-}
-
-.toggle-switch {
-    position: relative;
-    width: 48px;
-    height: 26px;
-    background-color: var(--color-neutral-200);
-    border-radius: var(--radius-full);
-    border: none;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
-
-.toggle-switch[aria-checked="true"] {
-    background-color: var(--color-blue-500);
-}
-
-.toggle-switch::after {
-    content: '';
-    position: absolute;
-    top: 3px;
-    left: 3px;
-    width: 20px;
-    height: 20px;
-    background-color: var(--color-white);
-    border-radius: 50%;
-    transition: transform 0.2s ease;
-    box-shadow: var(--shadow-button);
-}
-
-.toggle-switch[aria-checked="true"]::after {
-    transform: translateX(22px);
-}
-
-.logos__item,
-.sponsors__item {
-    min-height: 64px;
-}
-
+.faq,
 .lead-form,
-.faq {
-    background-color: var(--color-section-bg-soft);
+.bonuses,
+.guarantee,
+.fit-qualifier,
+.instructor-profiles {
+    background: var(--color-bg);
 }
 
-.faq__list {
-    text-align: left;
-    background-color: var(--color-white);
-    border-radius: var(--radius-xl);
-    box-shadow: var(--shadow-card);
+.features-grid,
+.stats-grid,
+.testimonials-grid,
+.pricing-grid,
+.gallery-grid,
+.bonuses-list,
+.fit-qualifier-grid,
+.instructor-profiles-grid {
+    display: grid;
+    gap: var(--grid-gap);
 }
 
-.countdown-banner__text {
-    font-size: var(--fs-h2);
-    line-height: var(--lh-h2);
-    font-weight: var(--fw-bold);
+.features-grid,
+.pricing-grid,
+.how-it-works-steps,
+.fit-qualifier-grid,
+.instructor-profiles-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.countdown-banner__timer span {
-    min-width: 74px;
-    min-height: 64px;
-    border-radius: var(--radius-lg);
-    background-color: rgba(255, 255, 255, 0.12);
-    color: var(--color-white);
-    font-size: var(--fs-h3);
-    font-weight: var(--fw-bold);
+.testimonials-grid,
+.bonuses-list,
+.guarantee-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.countdown-banner__timer em {
-    color: rgba(255, 255, 255, 0.75);
-    font-style: normal;
+.stats-grid,
+.logos-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--grid-gap);
 }
 
-.footer {
-    background-color: var(--color-blue-900);
-    color: var(--color-white);
-}
-
-.footer p,
-.footer a,
-.footer li {
-    color: rgba(255, 255, 255, 0.76);
-}
-
-.footer a:hover {
-    color: var(--color-white);
-}
-
-.footer__brand img {
-    height: 34px;
-    width: auto;
-    filter: brightness(0) invert(1);
-}
-
-.footer__copyright {
-    font-size: var(--fs-body-sm);
-    color: rgba(255, 255, 255, 0.6);
-    margin: 0;
-}
-
-.footer__group ul {
+.how-it-works-steps {
+    display: grid;
+    gap: var(--grid-gap);
+    padding: 0;
     list-style: none;
 }
 
-.footer__group-title {
-    display: block;
-    color: var(--color-white);
-    font-size: var(--fs-body-md);
-    font-weight: var(--fw-bold);
+.how-it-works-step {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
 }
 
-.footer__social a {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    background-color: rgba(255, 255, 255, 0.08);
+.how-it-works-number {
+    display: inline-grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    flex: 0 0 2.75rem;
+    border-radius: var(--radius-full);
+    background: var(--color-brand);
+    color: var(--color-text-inverse);
+    font-weight: var(--font-weight-bold);
 }
 
-@media (max-width: 1200px) {
-    .hero__media,
-    .hero__media img,
-    .hero__media iframe {
-        min-height: 340px;
-    }
+.how-it-works-content {
+    display: grid;
+    gap: var(--space-2);
+}
+
+.bonuses-inner,
+.guarantee-inner,
+.fit-qualifier-inner,
+.instructor-profiles-inner {
+    display: grid;
+    gap: var(--space-12);
+}
+
+.guarantee-inner,
+.fit-qualifier-grid,
+.instructor-card {
+    display: grid;
+    gap: var(--grid-gap);
+    align-items: center;
+}
+
+.fit-qualifier-column,
+.instructor-card,
+.guarantee-seal,
+.guarantee-badge,
+.bonuses-total {
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-card-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    padding: var(--space-8);
+}
+
+.fit-qualifier-column.is-positive {
+    border-color: var(--color-success);
+}
+
+.fit-qualifier-column.is-negative {
+    border-color: var(--color-danger);
+}
+
+.fit-qualifier-list,
+.instructor-credentials,
+.footer-links,
+.footer-social {
+    padding: 0;
+    list-style: none;
+}
+
+.fit-qualifier-title,
+.instructor-name {
+    color: var(--color-text);
+}
+
+.fit-qualifier-item,
+.instructor-title,
+.instructor-bio,
+.guarantee-days,
+.guarantee-seal-label,
+.bonuses-total-label {
+    color: var(--color-text-muted);
+}
+
+.guarantee-content,
+.instructor-info {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.guarantee-seal {
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.guarantee-seal-text,
+.bonuses-total-value {
+    color: var(--color-brand);
+    font-size: var(--text-h3);
+    font-weight: var(--font-weight-bold);
+}
+
+.bonuses-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+}
+
+.countdown-banner,
+.footer {
+    background: var(--color-footer-bg);
+    color: var(--color-footer-text);
+}
+
+.countdown-inner,
+.countdown-timer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-5);
+}
+
+.countdown-title {
+    color: var(--color-footer-text);
+}
+
+.countdown-text {
+    color: var(--color-footer-text);
+    opacity: 0.82;
+}
+
+.footer a,
+.footer p {
+    color: inherit;
+}
+
+.footer-inner {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: var(--space-12);
+    align-items: start;
+}
+
+.footer-social,
+.footer-links {
+    display: flex;
+    gap: var(--space-3);
 }
 
 @media (max-width: 900px) {
-    .hero {
-        min-height: auto;
-    }
-
-    .features__media,
-    .how-it-works__media,
-    .gallery__media,
-    .section-media,
-    .mockup-panel,
-    .hero__media,
-    .hero__media img,
-    .hero__media iframe {
-        min-height: 340px;
+    .features-grid,
+    .testimonials-grid,
+    .pricing-grid,
+    .how-it-works-steps,
+    .bonuses-list,
+    .guarantee-inner,
+    .fit-qualifier-grid,
+    .instructor-profiles-grid,
+    .footer-inner {
+        grid-template-columns: 1fr;
     }
 }
