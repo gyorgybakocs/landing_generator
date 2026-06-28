@@ -54,7 +54,11 @@ section {
 .testimonials,
 .pricing,
 .faq,
-.lead-form {
+.lead-form,
+.bonuses,
+.guarantee,
+.fit-qualifier,
+.instructor-profiles {
     background: var(--color-bg);
 }
 
@@ -62,21 +66,26 @@ section {
 .stats-grid,
 .testimonials-grid,
 .pricing-grid,
-.gallery-grid {
+.gallery-grid,
+.bonuses-list,
+.fit-qualifier-grid,
+.instructor-profiles-grid {
     display: grid;
     gap: var(--grid-gap);
 }
 
-.features-grid {
+.features-grid,
+.pricing-grid,
+.how-it-works-steps,
+.fit-qualifier-grid,
+.instructor-profiles-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.testimonials-grid {
+.testimonials-grid,
+.bonuses-list,
+.guarantee-inner {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.pricing-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .stats-grid,
@@ -90,7 +99,6 @@ section {
 
 .how-it-works-steps {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--grid-gap);
     padding: 0;
     list-style: none;
@@ -114,10 +122,47 @@ section {
     font-weight: var(--font-weight-bold);
 }
 
+.guarantee-inner,
+.fit-qualifier-grid,
+.instructor-card {
+    display: grid;
+    gap: var(--grid-gap);
+    align-items: center;
+}
+
+.fit-qualifier-column,
+.instructor-card,
+.guarantee-seal,
+.guarantee-badge,
+.bonuses-total {
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-card-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    padding: var(--space-8);
+}
+
+.fit-qualifier-list,
+.instructor-credentials,
+.footer-links,
+.footer-social {
+    padding: 0;
+    list-style: none;
+}
+
 .countdown-banner,
 .footer {
     background: var(--color-footer-bg);
     color: var(--color-footer-text);
+}
+
+.countdown-inner,
+.countdown-timer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-5);
 }
 
 .footer a,
@@ -136,8 +181,6 @@ section {
 .footer-links {
     display: flex;
     gap: var(--space-3);
-    padding: 0;
-    list-style: none;
 }
 
 @media (max-width: 900px) {
@@ -145,6 +188,10 @@ section {
     .testimonials-grid,
     .pricing-grid,
     .how-it-works-steps,
+    .bonuses-list,
+    .guarantee-inner,
+    .fit-qualifier-grid,
+    .instructor-profiles-grid,
     .footer-inner {
         grid-template-columns: 1fr;
     }
