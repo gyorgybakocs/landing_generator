@@ -4,13 +4,19 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="testimonials">
-    <div class="testimonials-inner">
-        <div class="section-header">
+<section class="testimonials py-24">
+    <div class="testimonials-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-16">
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
-        {% if data.entries %}<div class="testimonials-grid">{% for item in data.entries %}{{ render_testimonial_card(item) }}{% endfor %}</div>{% endif %}
+        {% if data.entries %}
+        <div class="testimonials-grid grid grid-cols-2 gap-8">
+            {% for item in data.entries %}
+            {{ render_testimonial_card(item) }}
+            {% endfor %}
+        </div>
+        {% endif %}
     </div>
 </section>
 {% endif %}
