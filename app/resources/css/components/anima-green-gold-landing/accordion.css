@@ -1,46 +1,43 @@
-/* COMPONENTS: ACCORDION */
+/* DEFAULT COMPONENT: ACCORDION */
 
 .accordion,
-.faq__list {
+.faq-list {
     display: grid;
-    gap: var(--space-16);
+    gap: var(--space-4);
 }
 
 .accordion-item {
+    border: 1px solid var(--color-border-muted);
     border-radius: var(--radius-lg);
     background: var(--color-surface);
-    border: 1px solid var(--color-border-soft);
     box-shadow: var(--shadow-soft);
     overflow: hidden;
 }
 
-.accordion-item__trigger {
+.accordion-trigger {
     width: 100%;
-    min-height: 64px;
+    min-height: 4rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--space-20);
-    padding: var(--space-20) var(--space-24);
+    gap: var(--space-5);
+    padding: var(--space-5) var(--space-6);
+    border: 0;
     background: transparent;
-    color: var(--color-text-primary);
-    font-weight: var(--fw-semibold);
-    cursor: pointer;
+    color: var(--color-text);
+    font-weight: var(--font-weight-semibold);
     text-align: left;
 }
 
-.accordion-item__icon::before {
-    content: "+";
-    color: var(--color-brand);
-    font-size: 24px;
-    line-height: 1;
+.accordion-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex: 0 0 1.25rem;
+    border-radius: var(--radius-full);
+    background: var(--color-surface-muted);
 }
 
-.accordion-item__trigger[aria-expanded="true"] .accordion-item__icon::before {
-    content: "-";
-}
-
-.accordion-item__body {
-    padding: 0 var(--space-24) var(--space-24);
-    color: var(--color-text-secondary);
+.accordion-body {
+    padding: 0 var(--space-6) var(--space-6);
+    color: var(--color-text-muted);
 }
