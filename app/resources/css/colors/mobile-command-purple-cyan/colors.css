@@ -1,94 +1,59 @@
 /* COLORS: MOBILE COMMAND PURPLE CYAN */
 
 :root {
-    --color-paper-light: #FFFFFF;
-    --color-default-light: #FAFAFA;
-    --color-paper-dark: #424242;
-    --color-default-dark: #303030;
-    --color-primary-main: #673AB7;
-    --color-primary-light: #D1C4E9;
-    --color-primary-dark: #0D47A1;
-    --color-secondary-main: #00BCD4;
-    --color-secondary-light: #B2EBF2;
-    --color-secondary-dark: #006064;
-    --color-violet-900: #35207E;
-    --color-violet-700: #5630B7;
-    --color-cyan-700: #008BA3;
-    --color-cyan-500: #00BCD4;
-    --color-neutral-0: #FFFFFF;
-    --color-neutral-50: #F7F7F9;
-    --color-neutral-100: #ECECF1;
-    --color-neutral-300: #C4C4CC;
-    --color-neutral-500: #75757E;
+    --color-neutral-0: #ffffff;
+    --color-neutral-50: #f7f7f9;
+    --color-neutral-100: #ececf1;
+    --color-neutral-300: #c4c4cc;
+    --color-neutral-500: #75757e;
     --color-neutral-700: #424242;
-    --color-neutral-900: #18181C;
+    --color-neutral-900: #18181c;
 
-    --color-brand-500: var(--color-primary-main);
-    --color-brand-600: var(--color-violet-700);
-    --color-accent-500: var(--color-secondary-main);
+    --color-brand-500: #673ab7;
+    --color-brand-600: #5630b7;
+    --color-accent-500: #00bcd4;
     --color-success-500: #16a34a;
     --color-danger-500: #dc2626;
 
     --color-bg: var(--color-neutral-50);
     --color-surface: var(--color-neutral-0);
     --color-surface-muted: var(--color-neutral-100);
-    --color-surface-inverse: var(--color-default-dark);
+    --color-surface-inverse: #303030;
+
     --color-text: var(--color-neutral-900);
-    --color-text-muted: rgba(0, 0, 0, 0.54);
-    --color-text-subtle: rgba(0, 0, 0, 0.38);
-    --color-text-inverse: var(--color-paper-light);
+    --color-text-muted: rgb(0 0 0 / 0.54);
+    --color-text-subtle: rgb(0 0 0 / 0.38);
+    --color-text-inverse: var(--color-neutral-0);
+
     --color-brand: var(--color-brand-500);
     --color-brand-hover: var(--color-brand-600);
     --color-accent: var(--color-accent-500);
     --color-success: var(--color-success-500);
     --color-danger: var(--color-danger-500);
-    --color-border: rgba(0, 0, 0, 0.18);
-    --color-border-muted: rgba(0, 0, 0, 0.10);
+
+    --color-border: rgb(0 0 0 / 0.18);
+    --color-border-muted: rgb(0 0 0 / 0.10);
     --color-link: var(--color-brand);
     --color-link-hover: var(--color-accent);
-    --color-focus-ring: rgba(0, 188, 212, 0.42);
-
-    --color-app-bg: var(--color-surface);
-    --color-section-bg: var(--color-surface);
-    --color-section-bg-soft: var(--color-default-light);
-    --color-section-bg-dark: var(--color-default-dark);
-    --color-section-bg-purple: var(--color-brand);
-    --color-surface-soft: var(--color-default-light);
-    --color-surface-dark: var(--color-paper-dark);
-    --color-surface-contrast: var(--color-default-dark);
-    --color-surface-purple: var(--color-brand);
-    --color-surface-cyan: var(--color-accent);
-    --color-text-primary: rgba(0, 0, 0, 0.87);
-    --color-text-secondary: rgba(0, 0, 0, 0.54);
-    --color-text-brand: var(--color-brand);
-    --color-text-accent: var(--color-accent);
-    --color-text-inverse-muted: rgba(255, 255, 255, 0.70);
-    --color-border-light: var(--color-border-muted);
-    --color-border-medium: var(--color-border);
-    --color-border-dark: rgba(255, 255, 255, 0.18);
-    --color-border-active: var(--color-accent);
+    --color-focus-ring: rgb(0 188 212 / 0.42);
 
     --color-button-primary-bg: var(--color-brand);
     --color-button-primary-bg-hover: var(--color-brand-hover);
     --color-button-primary-text: var(--color-text-inverse);
     --color-button-secondary-bg: var(--color-accent);
-    --color-button-secondary-bg-hover: var(--color-cyan-700);
+    --color-button-secondary-bg-hover: #008ba3;
     --color-button-secondary-text: var(--color-text-inverse);
     --color-button-secondary-border: var(--color-accent);
+
     --color-card-bg: var(--color-surface);
     --color-card-border: var(--color-border-muted);
     --color-card-featured-bg: var(--color-brand);
     --color-card-featured-text: var(--color-text-inverse);
+
     --color-hero-bg: var(--color-brand);
     --color-hero-title: var(--color-text-inverse);
-    --color-hero-subtitle: var(--color-text-inverse-muted);
+    --color-hero-subtitle: rgb(255 255 255 / 0.70);
+
     --color-footer-bg: var(--color-surface-inverse);
     --color-footer-text: var(--color-text-inverse);
-
-    --gradient-primary: linear-gradient(135deg, #673AB7 0%, #4F46C7 48%, #00BCD4 100%);
-    --gradient-hero: linear-gradient(135deg, #8E61D9 0%, #5A34B5 42%, #3F70D9 100%);
-    --gradient-panel: linear-gradient(145deg, rgba(255,255,255,0.98) 0%, rgba(255,255,255,0.88) 100%);
-    --gradient-button: linear-gradient(135deg, #673AB7 0%, #00BCD4 100%);
-    --gradient-button-hover: linear-gradient(135deg, #5630B7 0%, #008BA3 100%);
-    --gradient-soft-pill: linear-gradient(90deg, #D1C4E9 0%, #B2EBF2 100%);
 }
