@@ -1,4 +1,4 @@
-/* TYPOGRAPHY */
+/* TYPOGRAPHY: ANIMA GREEN GOLD */
 
 @font-face {
     font-family: 'Inter';
@@ -9,29 +9,34 @@
 }
 
 :root {
-    --ff-primary: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-heading: var(--font-sans);
+    --font-body: var(--font-sans);
 
-    --fw-regular: 400;
-    --fw-medium: 500;
-    --fw-semibold: 600;
-    --fw-bold: 700;
-    --fw-extrabold: 800;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
 
-    --fs-display: clamp(44px, 5.2vw, 90px);
-    --fs-h1: clamp(40px, 4.8vw, 82px);
-    --fs-h2: clamp(32px, 3.2vw, 56px);
-    --fs-h3: clamp(24px, 2vw, 32px);
-    --fs-h4: 22px;
-    --fs-body-lg: 21px;
-    --fs-body-md: 17px;
-    --fs-body-sm: 15px;
-    --fs-body-xs: 13px;
-    --fs-button: 16px;
-    --fs-nav: 15px;
+    --text-display: clamp(44px, 5.2vw, 90px);
+    --text-h1: clamp(40px, 4.8vw, 82px);
+    --text-h2: clamp(32px, 3.2vw, 56px);
+    --text-h3: clamp(24px, 2vw, 32px);
+    --text-h4: 22px;
+    --text-body-lg: 21px;
+    --text-body: 17px;
+    --text-body-sm: 15px;
+    --text-body-xs: 13px;
+    --text-button: 16px;
+    --text-nav: 15px;
 
-    --lh-display: 1.04;
-    --lh-heading: 1.12;
-    --lh-title: 1.22;
-    --lh-body: 1.55;
-    --lh-compact: 1.35;
+    --leading-display: 1.04;
+    --leading-heading: 1.12;
+    --leading-title: 1.22;
+    --leading-body: 1.55;
+    --leading-compact: 1.35;
+
+    --tracking-tight: -0.035em;
+    --tracking-normal: 0;
+    --tracking-wide: 0.08em;
 }
