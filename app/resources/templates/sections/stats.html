@@ -4,9 +4,9 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="stats py-24">
-    <div class="stats-inner max-w-7xl mx-auto px-8">
-        <div class="section-header text-center mb-12">
+<section class="stats">
+    <div class="stats-inner">
+        <div class="section-header">
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
