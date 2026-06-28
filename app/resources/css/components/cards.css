@@ -1,0 +1,64 @@
+/* DEFAULT COMPONENT: CARDS */
+
+.card,
+.feature-card,
+.stat-card,
+.testimonial-card,
+.pricing-card,
+.team-card,
+.bonus-item {
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-card-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+}
+
+.feature-card,
+.stat-card,
+.testimonial-card,
+.pricing-card,
+.team-card,
+.bonus-item {
+    display: grid;
+    gap: var(--space-5);
+    padding: var(--space-8);
+}
+
+.feature-icon,
+.card-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: var(--radius-lg);
+    background: var(--color-surface-muted);
+    color: var(--color-brand);
+}
+
+.feature-title,
+.testimonial-name,
+.pricing-title,
+.team-name,
+.bonus-title {
+    color: var(--color-text);
+}
+
+.feature-text,
+.feature-list,
+.testimonial-position,
+.testimonial-company,
+.pricing-period,
+.pricing-note,
+.pricing-features,
+.team-role,
+.bonus-description {
+    color: var(--color-text-muted);
+}
+
+.feature-list,
+.pricing-features {
+    display: grid;
+    gap: var(--space-3);
+    padding: 0;
+    list-style: none;
+}
