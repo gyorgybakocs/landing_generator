@@ -1,14 +1,13 @@
-{% from "atomic/heading.html" import render as render_heading %}
 {% from "atomic/paragraph.html" import render as render_paragraph %}
 
 {% macro render(data, index) %}
 {% if data %}
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-{{ index }}">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-{{ index }}">
         {{ data.question }}
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-{{ index }}" hidden>
+    <div class="accordion-body" id="accordion-{{ index }}" hidden>
         {{ render_paragraph(data.answer) }}
     </div>
 </div>
