@@ -1,6 +1,7 @@
-{% macro render(data) %}
+{% macro render(data, class_name='') %}
 {% if data %}
 {% set tag = data.tag | default('h2') %}
-<{{ tag }}{% if data.class %} class="{{ data.class }}"{% endif %}>{{ data.text }}</{{ tag }}>
+{% set classes = [data.class | default(''), class_name] | reject('equalto', '') | join(' ') %}
+<{{ tag }}{% if classes %} class="{{ classes }}"{% endif %}>{{ data.text }}</{{ tag }}>
 {% endif %}
 {% endmacro %}
