@@ -1,1 +1,6 @@
 @import "./default.css";
+
+@import "./colors/mint-light/colors.css";
+@import "./shapes/mint-light/shapes.css";
+@import "./typography/mint-light/typography.css";
+@import "./spacing/mint-light/spacing.css";
