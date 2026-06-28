@@ -1,49 +1,24 @@
-/* SPACING AND GRID */
+/* SPACING: WHITEPACE PRODUCTIVITY BLUE */
 
 :root {
+    --space-0: 0;
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+    --space-16: 64px;
+    --space-20: 80px;
+    --space-24: 96px;
+    --space-32: 128px;
+
     --container-max: 1480px;
-    --container-padding: 32px;
-    --grid-gap: 32px;
-
-    --space-2: 2px;
-    --space-4: 4px;
-    --space-6: 6px;
-    --space-8: 8px;
-    --space-10: 10px;
-    --space-12: 12px;
-    --space-14: 14px;
-    --space-16: 16px;
-    --space-18: 18px;
-    --space-20: 20px;
-    --space-24: 24px;
-    --space-28: 28px;
-    --space-32: 32px;
-    --space-36: 36px;
-    --space-40: 40px;
-    --space-44: 44px;
-    --space-48: 48px;
-    --space-56: 56px;
-    --space-60: 60px;
-    --space-64: 64px;
-    --space-72: 72px;
-    --space-80: 80px;
-    --space-88: 88px;
-    --space-96: 96px;
-    --space-100: 100px;
-    --space-120: 120px;
-    --space-140: 140px;
-}
-
-@media (max-width: 768px) {
-    :root {
-        --container-padding: 20px;
-        --grid-gap: 24px;
-    }
-}
-
-@media (max-width: 480px) {
-    :root {
-        --container-padding: 16px;
-        --grid-gap: 16px;
-    }
+    --container-narrow: 1080px;
+    --container-padding: clamp(20px, 5vw, 32px);
+    --section-padding-y: clamp(72px, 8vw, 120px);
+    --grid-gap: clamp(16px, 3vw, 32px);
 }
