@@ -4,12 +4,14 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="stats">
-    <div class="stats__inner">
-        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
-        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+<section class="stats py-24">
+    <div class="stats-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
+            {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
+            {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
+        </div>
         {% if data.entries %}
-        <div class="stats__grid">
+        <div class="stats-grid">
             {% for stat in data.entries %}
             {{ render_stat_card(stat) }}
             {% endfor %}
