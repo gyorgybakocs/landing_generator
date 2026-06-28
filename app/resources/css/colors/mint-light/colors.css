@@ -1,63 +1,41 @@
 /* COLORS: MINT LIGHT */
 
 :root {
-    --color-brand-green-50: #e8f5e9;
-    --color-brand-green-100: #c8e6c9;
-    --color-brand-green-500: #28cb8b;
-    --color-brand-green-700: #43a046;
-    --color-brand-blue-500: #2194f3;
-    --color-brand-blue-600: #0671e0;
-    --color-warm-neutral-0: #ffffff;
-    --color-warm-neutral-25: #f5f7fa;
-    --color-warm-neutral-100: #d9dbe1;
-    --color-warm-neutral-300: #abbed1;
-    --color-warm-neutral-500: #717171;
-    --color-warm-neutral-700: #4d4d4d;
-    --color-warm-neutral-800: #263238;
-    --color-warm-neutral-900: #18191f;
-    --color-harmony-red-300: #e53835;
-    --color-harmony-green-300: #2e7d31;
+    --color-neutral-0: #ffffff;
+    --color-neutral-50: #f5f7fa;
+    --color-neutral-100: #d9dbe1;
+    --color-neutral-300: #abbed1;
+    --color-neutral-500: #717171;
+    --color-neutral-700: #4d4d4d;
+    --color-neutral-900: #18191f;
 
-    --color-neutral-0: var(--color-warm-neutral-0);
-    --color-neutral-50: var(--color-warm-neutral-25);
-    --color-neutral-100: var(--color-warm-neutral-100);
-    --color-neutral-300: var(--color-warm-neutral-300);
-    --color-neutral-500: var(--color-warm-neutral-500);
-    --color-neutral-700: var(--color-warm-neutral-700);
-    --color-neutral-900: var(--color-warm-neutral-900);
-    --color-brand-500: var(--color-brand-green-500);
-    --color-brand-600: var(--color-brand-green-700);
-    --color-accent-500: var(--color-brand-blue-500);
-    --color-success-500: var(--color-harmony-green-300);
-    --color-danger-500: var(--color-harmony-red-300);
+    --color-brand-500: #28cb8b;
+    --color-brand-600: #43a046;
+    --color-accent-500: #2194f3;
+    --color-success-500: #2e7d31;
+    --color-danger-500: #e53835;
 
     --color-bg: var(--color-neutral-50);
     --color-surface: var(--color-neutral-0);
     --color-surface-muted: var(--color-neutral-100);
-    --color-surface-inverse: var(--color-warm-neutral-800);
+    --color-surface-inverse: #263238;
+
     --color-text: var(--color-neutral-900);
     --color-text-muted: var(--color-neutral-500);
     --color-text-subtle: var(--color-neutral-300);
     --color-text-inverse: var(--color-neutral-0);
+
     --color-brand: var(--color-brand-500);
     --color-brand-hover: var(--color-brand-600);
     --color-accent: var(--color-accent-500);
     --color-success: var(--color-success-500);
     --color-danger: var(--color-danger-500);
+
     --color-border: var(--color-neutral-300);
     --color-border-muted: var(--color-neutral-100);
-    --color-link: var(--color-brand-blue-600);
+    --color-link: var(--color-accent);
     --color-link-hover: var(--color-brand-hover);
-    --color-focus-ring: var(--color-brand-green-100);
-
-    --color-app-bg: var(--color-bg);
-    --color-section-bg: var(--color-bg);
-    --color-surface-brand: var(--color-surface-inverse);
-    --color-text-primary: var(--color-text);
-    --color-text-secondary: var(--color-neutral-700);
-    --color-text-brand: var(--color-brand);
-    --color-border-light: var(--color-border-muted);
-    --color-border-heavy: var(--color-border);
+    --color-focus-ring: rgb(200 230 201 / 1);
 
     --color-button-primary-bg: var(--color-brand);
     --color-button-primary-bg-hover: var(--color-brand-hover);
@@ -66,13 +44,16 @@
     --color-button-secondary-bg-hover: var(--color-surface-muted);
     --color-button-secondary-text: var(--color-brand);
     --color-button-secondary-border: var(--color-brand);
+
     --color-card-bg: var(--color-surface);
     --color-card-border: var(--color-border-muted);
     --color-card-featured-bg: var(--color-surface-inverse);
     --color-card-featured-text: var(--color-text-inverse);
+
     --color-hero-bg: var(--color-bg);
     --color-hero-title: var(--color-text);
     --color-hero-subtitle: var(--color-text-muted);
+
     --color-footer-bg: var(--color-surface-inverse);
     --color-footer-text: var(--color-text-inverse);
 }
