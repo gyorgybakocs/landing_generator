@@ -6,18 +6,18 @@
 {% macro render(data) %}
 {% if data %}
 <div class="feature-card">
-    {% if data.icon %}{{ render_icon(data.icon) }}{% endif %}
-    {% if data.eyebrow %}<span class="feature-card__eyebrow">{{ data.eyebrow }}</span>{% endif %}
-    {{ render_heading(data.heading) }}
-    {% if data.paragraph %}{{ render_paragraph(data.paragraph) }}{% endif %}
+    {% if data.icon %}<div class="feature-icon">{{ render_icon(data.icon) }}</div>{% endif %}
+    {% if data.eyebrow %}<span class="feature-eyebrow">{{ data.eyebrow }}</span>{% endif %}
+    {{ render_heading(data.heading, 'feature-title') }}
+    {% if data.paragraph %}{{ render_paragraph(data.paragraph, 'feature-text') }}{% endif %}
     {% if data.list %}
-    <ul class="feature-card__list">
+    <ul class="feature-list">
         {% for item in data.list %}
         <li>{{ item }}</li>
         {% endfor %}
     </ul>
     {% endif %}
-    {% if data.link %}{{ render_link(data.link) }}{% endif %}
+    {% if data.link %}<div class="feature-link">{{ render_link(data.link) }}</div>{% endif %}
 </div>
 {% endif %}
 {% endmacro %}
