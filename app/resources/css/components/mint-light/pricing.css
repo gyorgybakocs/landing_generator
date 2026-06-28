@@ -1,0 +1,46 @@
+/* THEME COMPONENT: PRICING */
+
+.pricing-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-16, var(--space-4));
+    margin-block: var(--space-32, var(--space-8));
+}
+
+.toggle-switch {
+    position: relative;
+    width: 48px;
+    height: 26px;
+    border: 0;
+    border-radius: var(--radius-pill, var(--radius-full));
+    background: var(--color-surface-muted, var(--color-bg));
+    cursor: pointer;
+}
+
+.toggle-switch::before {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 18px;
+    height: 18px;
+    border-radius: var(--radius-pill, var(--radius-full));
+    background: var(--color-surface);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.18s ease;
+}
+
+.toggle-switch[aria-checked="true"] {
+    background: var(--color-brand);
+}
+
+.toggle-switch[aria-checked="true"]::before {
+    transform: translateX(22px);
+}
+
+.pricing-original {
+    color: var(--color-text-subtle, var(--color-muted));
+    font-size: var(--fs-body-sm, var(--text-body-sm));
+    text-decoration: line-through;
+}
