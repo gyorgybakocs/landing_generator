@@ -1,0 +1,19 @@
+/* MAIN ENTRY POINT
+   Compiles the entire architecture in the strict hierarchical order:
+   Reset -> Global Core -> Design Theme -> Layout Skeletons
+*/
+
+@import "base/mint-light/reset.css";
+@import "base/mint-light/core.css";
+
+/* Core design theme mappings */
+@import "colors/mint-light/colors.css";
+@import "shapes/mint-light/shapes.css";
+@import "typography/mint-light/typography.css";
+@import "spacing/mint-light/spacing.css";
+
+/* Structural layouts */
+@import "components/mint-light/buttons.css";
+@import "components/mint-light/cards.css";
+@import "components/mint-light/navbar.css";
+@import "components/mint-light/forms.css";

@@ -1,0 +1,34 @@
+/*
+   System font definitions and scale tiers compiled from Typography.pdf.
+*/
+
+:root {
+    /* Font Family Baseline */
+    --ff-primary: 'Inter', sans-serif;
+
+    /* Font Weight Scale */
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+    /* Step Font Sizes */
+    --fs-display: 64px; /* Headline 1 */
+    --fs-h1: 36px;      /* Headline 2 */
+    --fs-h2: 28px;      /* Headline 3 */
+    --fs-h3: 20px;      /* Headline 4 */
+    --fs-body-lg: 18px; /* Body 1 */
+    --fs-body-md: 16px; /* Body 2 */
+    --fs-body-sm: 14px; /* Body 3 */
+    --fs-body-xs: 12px; /* Body 4 */
+
+    /* Proportional Line Heights */
+    --lh-display: 76px;
+    --lh-h1: 44px;
+    --lh-h2: 36px;
+    --lh-h3: 28px;
+    --lh-body-lg: 28px;
+    --lh-body-md: 24px;
+    --lh-body-sm: 20px;
+    --lh-body-xs: 16px;
+}

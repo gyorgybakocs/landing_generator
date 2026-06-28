@@ -1,0 +1,11 @@
+services:
+
+  landing-builder:
+    build:
+      context: .
+      dockerfile: environment/python/Dockerfile
+      args:
+        BUILDER_DOCKER_IMAGE: ${BUILDER_DOCKER_IMAGE}
+    image: ${BUILDER_IMAGE}
+    env_file:
+      - .env

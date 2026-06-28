@@ -1,0 +1,27 @@
+/* COMPONENTS: FORMS
+   Structural controls for textareas, label pairings, and focus rings.
+*/
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+}
+
+.input-field {
+    width: 100%;
+    padding: var(--space-10) var(--space-16);
+    border: 1px solid var(--sys-border-light);
+    border-radius: var(--radius-xl);
+    background-color: var(--sys-bg-surface);
+    font-family: var(--ff-primary), sans-serif;
+    font-size: var(--fs-body-sm);
+    color: var(--sys-text-primary);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-field:focus {
+    border-color: var(--sys-brand-main);
+    box-shadow: 0 0 0 3px var(--clr-green-100);
+}

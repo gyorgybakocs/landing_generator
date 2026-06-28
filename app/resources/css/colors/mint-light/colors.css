@@ -1,0 +1,64 @@
+/* COLORS
+   Strictly mapped to your production-proven design system architecture.
+   Separates app structural layers, typographic hierarchies, and brand targets.
+*/
+
+:root {
+    /* --- PALETTE: PRIMITIVES --- */
+
+    /* Brand Accent Scales (Green) */
+    --color-brand-green-50: #e8f5e9;
+    --color-brand-green-100: #c8e6c9;
+    --color-brand-green-500: #28cb8b; /* Main corporate emerald */
+    --color-brand-green-700: #43a046; /* Shade 1 dark accent */
+    --color-brand-green-800: #388e3b;
+
+    /* Secondary Accent Scales (Blue) */
+    --color-brand-blue-500: #2194f3;
+    --color-brand-blue-600: #0671e0;
+
+    /* Neutral Layout Scales */
+    --color-warm-neutral-0: #ffffff;   /* Pure white surface */
+    --color-warm-neutral-25: #f5f7fa;  /* Silver canvas backdrop */
+    --color-warm-neutral-100: #d9dbe1; /* Gray 300 / Light borders */
+    --color-warm-neutral-300: #abbed1; /* Gray-blue shadow anchors */
+    --color-warm-neutral-500: #717171; /* Description / Muted grey text */
+    --color-warm-neutral-700: #4d4d4d; /* Dark grey sub-headings */
+    --color-warm-neutral-800: #263238; /* Charcoal black block layouts */
+    --color-warm-neutral-900: #18191f; /* Absolute header title black */
+
+    /* Functional Notification Scales */
+    --color-harmony-red-300: #e53835;
+    --color-harmony-gold-300: #fbc02d;
+    --color-harmony-green-300: #2e7d31;
+
+
+    /* --- SEMANTIC COLORS --- */
+
+    /* Application Structural Layers */
+    --color-app-bg: var(--color-warm-neutral-25);
+    --color-section-bg: var(--color-warm-neutral-25);
+    --color-surface: var(--color-warm-neutral-0);
+    --color-surface-muted: var(--color-warm-neutral-100);
+    --color-surface-brand: var(--color-warm-neutral-800); /* Dark blocks / footers */
+
+    /* Typography Hierarchy Mappings */
+    --color-text-primary: var(--color-warm-neutral-900);
+    --color-text-secondary: var(--color-warm-neutral-700);
+    --color-text-muted: var(--color-warm-neutral-500);
+    --color-text-inverse: var(--color-warm-neutral-0);
+    --color-text-brand: var(--color-brand-green-500);
+
+    /* Interactive Elements & Focus Ring Mappings */
+    --color-link: var(--color-brand-blue-600);
+    --color-link-hover: var(--color-brand-green-700);
+    --color-focus-ring: var(--color-brand-green-100);
+
+    /* Borders & Dividers */
+    --color-border-light: var(--color-warm-neutral-100);
+    --color-border-heavy: var(--color-warm-neutral-300);
+
+    /* Status Notifications */
+    --color-chart-negative: var(--color-harmony-red-300);
+    --color-chart-positive: var(--color-harmony-green-300);
+}

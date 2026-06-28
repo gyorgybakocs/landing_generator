@@ -1,0 +1,64 @@
+/* BASE: CORE
+   Global HTML elements mapped exclusively to standard theme variables.
+   Native tags automatically inherit styles without manual utility classes.
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-app-bg);
+    color: var(--color-text-primary);
+    font-family: var(--ff-primary), sans-serif;
+    font-size: var(--fs-body-lg);
+    font-weight: var(--fw-regular);
+    line-height: var(--lh-body-lg);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+    font-size: var(--fs-display);
+    font-weight: var(--fw-semibold);
+    line-height: var(--lh-display);
+    color: var(--color-text-primary);
+}
+
+h2 {
+    font-size: var(--fs-h1);
+    font-weight: var(--fw-semibold);
+    line-height: var(--lh-h1);
+    color: var(--color-text-primary);
+}
+
+h3 {
+    font-size: var(--fs-h2);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-h2);
+    color: var(--color-text-primary);
+}
+
+h4 {
+    font-size: var(--fs-h3);
+    font-weight: var(--fw-semibold);
+    line-height: var(--lh-h3);
+    color: var(--color-text-primary);
+}
+
+p {
+    font-size: var(--fs-body-md);
+    font-weight: var(--fw-regular);
+    line-height: var(--lh-body-md);
+    color: var(--color-text-secondary);
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-link);
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--color-link-hover);
+}

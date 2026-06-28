@@ -1,0 +1,47 @@
+/* COMPONENTS: BUTTONS
+   Layout flow for standalone button blocks utilizing abstract tokens.
+*/
+
+.btn {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-8);
+    padding: var(--space-14) var(--space-32);
+    border-radius: var(--radius-xl);
+    font-family: var(--ff-primary);
+    font-weight: var(--fw-medium);
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    border: 1px solid transparent;
+}
+
+.btn-primary {
+    background-color: var(--color-text-brand);
+    color: var(--color-text-inverse);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-link-hover);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-text-brand);
+    border-color: var(--color-text-brand);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-focus-ring);
+}
+
+.btn-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-10);
+    font-size: var(--fs-body-md);
+    font-weight: var(--fw-regular);
+    line-height: var(--lh-body-md);
+    color: var(--color-text-brand);
+}

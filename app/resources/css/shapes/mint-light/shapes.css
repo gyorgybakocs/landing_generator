@@ -1,0 +1,21 @@
+/*
+   Standardized border radii and multi-layered elevation depths extracted from Effects.pdf.
+*/
+
+:root {
+    /* Geometric Radius Scale */
+    --radius-xs: 1px;
+    --radius-sm: 2px;
+    --radius-md: 3px;
+    --radius-lg: 4px;
+    --radius-xl: 5px;   /* Standard button radius */
+    --radius-2xl: 10px; /* Card and surface radius */
+    --radius-full: 9999px;
+
+    /* Elevation Shadows Scales */
+    --shadow-level-1: 0px 2px 4px rgba(171, 190, 209, 0.6);
+    --shadow-level-2: 0px 4px 8px rgba(171, 190, 209, 0.4);
+    --shadow-level-3: 0px 6px 12px rgba(171, 190, 209, 0.3);
+    --shadow-level-4: 0px 8px 16px rgba(171, 190, 209, 0.4);
+    --shadow-level-5: 0px 16px 32px rgba(171, 190, 209, 0.3);
+}

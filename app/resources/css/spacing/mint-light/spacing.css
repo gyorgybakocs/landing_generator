@@ -1,0 +1,38 @@
+/*
+   Abstract layout dimensions compiled straight from Guide.pdf structure rules.
+*/
+
+:root {
+    /* Layout Gaps and Box Paddings Scale */
+    --space-2: 2px;
+    --space-4: 4px;
+    --space-5: 5px;
+    --space-8: 8px;
+    --space-10: 10px;
+    --space-11: 11px;
+    --space-14: 14px;
+    --space-16: 16px;
+    --space-20: 20px;
+    --space-21: 21px;
+    --space-22: 22px;
+    --space-24: 24px;
+    --space-27: 27px;
+    --space-32: 32px;
+    --space-33: 33px;
+    --space-44: 44px;
+    --space-48: 48px;
+    --space-50: 50px;
+    --space-54: 54px;
+    --space-63: 63px;
+    --space-64: 64px;
+    --space-66: 66px;
+    --space-72: 72px;
+    --space-87: 87px;
+    --space-96: 96px;
+    --space-100: 100px;
+    --space-104: 104px;
+    --space-114: 114px;
+    --space-125: 125px;
+    --space-144: 144px;
+    --space-165: 165px;
+}
