@@ -1,1 +1,43 @@
 /* DEFAULT COMPONENT: ACCORDION */
+
+.accordion,
+.faq-list {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.accordion-item {
+    border: 1px solid var(--color-border-muted);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+}
+
+.accordion-trigger {
+    width: 100%;
+    min-height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-5);
+    padding: var(--space-5) var(--space-6);
+    border: 0;
+    background: transparent;
+    color: var(--color-text);
+    font-weight: var(--font-weight-semibold);
+    text-align: left;
+}
+
+.accordion-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex: 0 0 1.25rem;
+    border-radius: var(--radius-full);
+    background: var(--color-surface-muted);
+}
+
+.accordion-body {
+    padding: 0 var(--space-6) var(--space-6);
+    color: var(--color-text-muted);
+}
