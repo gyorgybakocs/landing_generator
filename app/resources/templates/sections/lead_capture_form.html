@@ -1,0 +1,28 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
+{% from "atomic/button.html" import render as render_button %}
+{% from "molecules/form_field.html" import render as render_form_field %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="lead-form">
+    <div class="lead-form__inner">
+        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+        <form class="lead-form__form"
+              action="{{ data.action | default('#') }}"
+              method="{{ data.method | default('post') }}"
+              novalidate>
+            {% if data.fields %}
+            <div class="lead-form__fields">
+                {% for field in data.fields %}
+                {{ render_form_field(field) }}
+                {% endfor %}
+            </div>
+            {% endif %}
+            {% if data.submit %}{{ render_button(data.submit) }}{% endif %}
+        </form>
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

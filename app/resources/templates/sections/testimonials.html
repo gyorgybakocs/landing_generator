@@ -1,0 +1,19 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "molecules/testimonial_card.html" import render as render_testimonial_card %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="testimonials">
+    <div class="testimonials__inner">
+        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+        {% if data.entries %}
+        <div class="testimonials__grid">
+            {% for card in data.entries %}
+            {{ render_testimonial_card(card) }}
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

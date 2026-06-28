@@ -13,8 +13,6 @@ idna==3.18
     # via requests
 jinja2==3.1.6
     # via -r requirements.in
-livereload==2.7.1
-    # via -r requirements.in
 markupsafe==3.0.3
     # via jinja2
 minify-html==0.18.1
@@ -23,12 +21,8 @@ pydantic==2.13.4
     # via -r requirements.in
 pydantic-core==2.46.4
     # via pydantic
-pyyaml==6.0.3
-    # via -r requirements.in
 requests==2.34.2
     # via -r requirements.in
-tornado==6.5.7
-    # via livereload
 typing-extensions==4.15.0
     # via
     #   pydantic

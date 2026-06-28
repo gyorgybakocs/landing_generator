@@ -1,0 +1,35 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
+{% from "atomic/button.html" import render as render_button %}
+{% from "atomic/image.html" import render as render_image %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="hero">
+    <div class="hero__inner">
+        <div class="hero__content">
+            {{ render_heading(data.heading) }}
+            {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+            {% if data.primary_cta or data.secondary_cta %}
+            <div class="hero__actions">
+                {% if data.primary_cta %}{{ render_button(data.primary_cta) }}{% endif %}
+                {% if data.secondary_cta %}{{ render_button(data.secondary_cta) }}{% endif %}
+            </div>
+            {% endif %}
+        </div>
+        {% if data.media %}
+        <div class="hero__media">
+            {% if data.media.type == 'video' %}
+            <div class="hero__video">
+                <iframe src="{{ data.media.src }}" title="{{ data.media.title | default('') }}"
+                    allowfullscreen loading="lazy"></iframe>
+            </div>
+            {% else %}
+            {{ render_image(data.media) }}
+            {% endif %}
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

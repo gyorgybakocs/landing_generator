@@ -1,0 +1,13 @@
+{% from "atomic/icon.html" import render as render_icon %}
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
+
+{% macro render(data) %}
+{% if data %}
+<div class="feature-card">
+    {% if data.icon %}{{ render_icon(data.icon) }}{% endif %}
+    {{ render_heading(data.heading) }}
+    {{ render_paragraph(data.paragraph) }}
+</div>
+{% endif %}
+{% endmacro %}

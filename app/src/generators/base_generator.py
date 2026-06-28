@@ -15,6 +15,7 @@ class LandingBuildOptions:
     css_path: Path
     js_path: Path
     output_path: Path
+    output_type: str = "single"
 
 
 class BaseGenerator(ABC):
@@ -25,6 +26,7 @@ class BaseGenerator(ABC):
         self.source_path = options.source_path
         self.css_path = options.css_path
         self.js_path = options.js_path
+        self.output_type = options.output_type
         self.output_path = options.output_path
 
         log.debug(
@@ -40,5 +42,5 @@ class BaseGenerator(ABC):
     def load_data(self) -> dict:
         log.debug('Loading landing data: %s', self.source_path)
         data = load_json(self.source_path)
-        log.debug('Landing data loaded | chapters=%d', len(data.get('content', [])))
+        log.debug('Landing data loaded | sections=%d', len(data.get('sections', [])))
         return data

@@ -1,0 +1,7 @@
+{% macro render(data) %}
+{% if data %}
+<span class="icon {{ data.class | default('') }}" aria-hidden="true">
+    {{ data.svg | safe }}
+</span>
+{% endif %}
+{% endmacro %}

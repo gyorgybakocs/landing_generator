@@ -1,0 +1,5 @@
+{% macro render(data) %}
+{% if data %}
+<span class="badge badge-{{ data.style | default('default') }}">{{ data.text }}</span>
+{% endif %}
+{% endmacro %}

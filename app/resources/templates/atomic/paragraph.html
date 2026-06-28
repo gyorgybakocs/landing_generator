@@ -1,0 +1,5 @@
+{% macro render(data) %}
+{% if data %}
+<p class="{{ data.class | default('') }}">{{ data.text }}</p>
+{% endif %}
+{% endmacro %}

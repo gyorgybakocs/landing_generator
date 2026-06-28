@@ -1,0 +1,21 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
+{% from "molecules/feature_card.html" import render as render_feature_card %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="features">
+    <div class="features__inner">
+        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+        {% if data.entries %}
+        <div class="features__grid">
+            {% for card in data.entries %}
+            {{ render_feature_card(card) }}
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

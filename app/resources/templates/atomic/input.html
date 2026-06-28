@@ -1,0 +1,19 @@
+{% macro render(data) %}
+{% if data %}
+{% if data.type == 'textarea' %}
+<textarea
+    name="{{ data.name | default('') }}"
+    placeholder="{{ data.placeholder | default('') }}"
+    {% if data.required | default(false) %}required{% endif %}
+    class="input {{ data.class | default('') }}"></textarea>
+{% else %}
+<input
+    type="{{ data.type | default('text') }}"
+    name="{{ data.name | default('') }}"
+    placeholder="{{ data.placeholder | default('') }}"
+    {% if data.required | default(false) %}required{% endif %}
+    class="input {{ data.class | default('') }}"
+/>
+{% endif %}
+{% endif %}
+{% endmacro %}

@@ -1,0 +1,13 @@
+{% from "atomic/input.html" import render as render_input %}
+
+{% macro render(data) %}
+{% if data %}
+<div class="form-field">
+    {% if data.label %}
+    <label {% if data.name %}for="{{ data.name }}"{% endif %}>{{ data.label }}</label>
+    {% endif %}
+    {{ render_input(data) }}
+    <span class="form-field__error" aria-live="polite"></span>
+</div>
+{% endif %}
+{% endmacro %}

@@ -1,0 +1,28 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/badge.html" import render as render_badge %}
+{% from "atomic/button.html" import render as render_button %}
+
+{% macro render(data) %}
+{% if data %}
+<div class="pricing-card {% if data.featured | default(false) %}pricing-card--featured{% endif %}">
+    <div class="pricing-card__header">
+        {{ render_heading(data.heading) }}
+        {% if data.badge %}{{ render_badge(data.badge) }}{% endif %}
+    </div>
+    <div class="pricing-card__price">
+        <span class="pricing-card__amount">{{ data.price }}</span>
+        {% if data.period %}<span class="pricing-card__period">{{ data.period }}</span>{% endif %}
+    </div>
+    {% if data.features %}
+    <ul class="pricing-card__features">
+        {% for feature in data.features %}
+        <li>{{ feature }}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    <div class="pricing-card__action">
+        {{ render_button(data.cta) }}
+    </div>
+</div>
+{% endif %}
+{% endmacro %}

@@ -1,0 +1,32 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
+{% from "molecules/pricing_card.html" import render as render_pricing_card %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="pricing-table">
+    <div class="pricing-table__inner">
+        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+        {% if data.toggle %}
+        <div class="pricing-table__toggle" data-pricing-toggle>
+            <span>{{ data.toggle.monthly_label | default('Havi') }}</span>
+            <button class="toggle-switch" role="switch" aria-checked="false"></button>
+            <span>{{ data.toggle.annual_label | default('Éves') }}
+                {% if data.toggle.annual_badge %}
+                <span class="badge badge-success">{{ data.toggle.annual_badge }}</span>
+                {% endif %}
+            </span>
+        </div>
+        {% endif %}
+        {% if data.entries %}
+        <div class="pricing-table__grid">
+            {% for card in data.entries %}
+            {{ render_pricing_card(card) }}
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

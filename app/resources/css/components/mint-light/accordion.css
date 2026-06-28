@@ -1,0 +1,69 @@
+/* COMPONENTS: ACCORDION */
+
+.accordion-item {
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.accordion-item__trigger {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-16);
+    padding: var(--space-20) 0;
+    background: none;
+    border: none;
+    font-family: var(--ff-primary), sans-serif;
+    font-size: var(--fs-body-lg);
+    font-weight: var(--fw-semibold);
+    color: var(--color-text-primary);
+    cursor: pointer;
+    text-align: left;
+    transition: color 0.2s ease;
+}
+
+.accordion-item__trigger:hover {
+    color: var(--color-text-brand);
+}
+
+.accordion-item__icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.accordion-item__icon::before,
+.accordion-item__icon::after {
+    content: '';
+    position: absolute;
+    background-color: var(--color-text-brand);
+    border-radius: 2px;
+    transition: transform 0.25s ease;
+}
+
+.accordion-item__icon::before {
+    width: 2px;
+    height: 12px;
+    top: 4px;
+    left: 9px;
+}
+
+.accordion-item__icon::after {
+    width: 12px;
+    height: 2px;
+    top: 9px;
+    left: 4px;
+}
+
+.accordion-item__trigger[aria-expanded="true"] .accordion-item__icon::before {
+    transform: rotate(90deg);
+}
+
+.accordion-item__body {
+    padding-bottom: var(--space-20);
+}
+
+.accordion-item__body p {
+    color: var(--color-text-secondary);
+}

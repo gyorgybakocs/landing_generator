@@ -1,0 +1,13 @@
+{% from "atomic/link.html" import render as render_link %}
+{% from "atomic/icon.html" import render as render_icon %}
+{% from "atomic/badge.html" import render as render_badge %}
+
+{% macro render(data) %}
+{% if data %}
+<li class="nav-item">
+    {% if data.icon %}{{ render_icon(data.icon) }}{% endif %}
+    {{ render_link(data.link) }}
+    {% if data.badge %}{{ render_badge(data.badge) }}{% endif %}
+</li>
+{% endif %}
+{% endmacro %}

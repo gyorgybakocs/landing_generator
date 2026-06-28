@@ -1,0 +1,42 @@
+{% from "atomic/image.html" import render as render_image %}
+{% from "atomic/link.html" import render as render_link %}
+{% from "atomic/icon.html" import render as render_icon %}
+
+{% macro render(data) %}
+{% if data %}
+<footer class="footer">
+    <div class="footer__inner">
+        <div class="footer__brand">
+            {% if data.logo %}{{ render_image(data.logo) }}{% endif %}
+            {% if data.copyright %}<p class="footer__copyright">{{ data.copyright }}</p>{% endif %}
+        </div>
+        {% if data.link_groups %}
+        <nav class="footer__nav" aria-label="Footer navigation">
+            {% for group in data.link_groups %}
+            <div class="footer__group">
+                {% if group.title %}<strong class="footer__group-title">{{ group.title }}</strong>{% endif %}
+                <ul>
+                    {% for link in group.links %}
+                    <li>{{ render_link(link) }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endfor %}
+        </nav>
+        {% endif %}
+        {% if data.social %}
+        <ul class="footer__social">
+            {% for item in data.social %}
+            <li>
+                <a href="{{ item.url }}" aria-label="{{ item.label }}"
+                   {% if item.target == '_blank' %}target="_blank" rel="noopener noreferrer"{% endif %}>
+                    {{ render_icon(item.icon) }}
+                </a>
+            </li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </div>
+</footer>
+{% endif %}
+{% endmacro %}

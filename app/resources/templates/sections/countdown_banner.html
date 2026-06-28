@@ -1,0 +1,18 @@
+{% from "atomic/button.html" import render as render_button %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="countdown-banner">
+    <div class="countdown-banner__inner">
+        {% if data.text %}<p class="countdown-banner__text">{{ data.text }}</p>{% endif %}
+        <div class="countdown-banner__timer" data-countdown="{{ data.deadline }}">
+            <span data-countdown-days>--</span><em>nap</em>
+            <span data-countdown-hours>--</span><em>óra</em>
+            <span data-countdown-minutes>--</span><em>perc</em>
+            <span data-countdown-seconds>--</span><em>mp</em>
+        </div>
+        {% if data.cta %}{{ render_button(data.cta) }}{% endif %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

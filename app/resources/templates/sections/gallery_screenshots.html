@@ -1,0 +1,19 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/image.html" import render as render_image %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="gallery">
+    <div class="gallery__inner">
+        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+        {% if data.entries %}
+        <div class="gallery__{{ data.layout | default('grid') }}" data-gallery>
+            {% for item in data.entries %}
+            <div class="gallery__item">{{ render_image(item) }}</div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

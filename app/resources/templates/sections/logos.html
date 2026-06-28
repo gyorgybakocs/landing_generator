@@ -1,0 +1,19 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/image.html" import render as render_image %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="logos">
+    <div class="logos__inner">
+        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+        {% if data.entries %}
+        <ul class="logos__list">
+            {% for logo in data.entries %}
+            <li class="logos__item">{{ render_image(logo) }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

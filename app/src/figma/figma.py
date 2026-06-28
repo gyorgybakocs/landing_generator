@@ -7,7 +7,7 @@ import requests
 from config import config
 
 FIGMA_TOKEN = config.figma_token
-FILE_KEY = "DQF12jR6SH24srs5SigIx8"
+FILE_KEY = "RDpLVla9qWI7mpjXbmdQCy"
 CACHE_PATH = f"/app/figma/{FILE_KEY}.json"
 
 if not FIGMA_TOKEN:

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" width="160" height="40">
+  <rect x="0" y="8" width="24" height="24" fill="#28cb8b" rx="6"/>
+  <text x="6" y="25" font-family="sans-serif" font-size="16" font-weight="bold" fill="white">S</text>
+  <text x="32" y="27" font-family="sans-serif" font-size="18" font-weight="700" fill="#18191f">SaaS<tspan fill="#28cb8b">App</tspan></text>
+</svg>

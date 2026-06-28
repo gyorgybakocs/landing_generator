@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="{{ page_config.lang | default('hu') }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% if page_config.description %}<meta name="description" content="{{ page_config.description }}">{% endif %}
+    <title>{{ page_config.title }}</title>
+    {{ get_css_tag() }}
+</head>
+<body>
+    {% for section in sections %}
+        {% set template = "sections/" ~ section.type ~ ".html" %}
+        {% from template import render %}
+        {{ render(section) }}
+    {% endfor %}
+    {{ get_js_tag() }}
+</body>
+</html>

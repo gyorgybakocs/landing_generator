@@ -1,0 +1,32 @@
+{% from "atomic/image.html" import render as render_image %}
+{% from "atomic/button.html" import render as render_button %}
+{% from "molecules/nav_item.html" import render as render_nav_item %}
+
+{% macro render(data) %}
+{% if data %}
+<header class="navbar">
+    <div class="navbar__inner">
+        <a href="{{ data.logo.url | default('/') }}" class="navbar__logo">
+            {{ render_image(data.logo.image) }}
+        </a>
+        {% if data.nav_items %}
+        <nav class="navbar__nav" aria-label="Main navigation">
+            <ul class="navbar__list">
+                {% for item in data.nav_items %}
+                {{ render_nav_item(item) }}
+                {% endfor %}
+            </ul>
+        </nav>
+        {% endif %}
+        {% if data.cta %}
+        <div class="navbar__cta">
+            {{ render_button(data.cta) }}
+        </div>
+        {% endif %}
+        <button class="navbar__burger" aria-label="Toggle menu" aria-expanded="false" data-nav-toggle>
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+{% endif %}
+{% endmacro %}

@@ -1,0 +1,26 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="how-it-works">
+    <div class="how-it-works__inner">
+        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+        {% if data.steps %}
+        <ol class="how-it-works__steps">
+            {% for step in data.steps %}
+            <li class="how-it-works__step">
+                <span class="how-it-works__number" aria-hidden="true">{{ loop.index }}</span>
+                <div class="how-it-works__step-content">
+                    <strong>{{ step.title }}</strong>
+                    <p>{{ step.description }}</p>
+                </div>
+            </li>
+            {% endfor %}
+        </ol>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

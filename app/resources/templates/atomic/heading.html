@@ -1,0 +1,6 @@
+{% macro render(data) %}
+{% if data %}
+{% set tag = data.tag | default('h2') %}
+<{{ tag }} class="{{ data.class | default('') }}">{{ data.text }}</{{ tag }}>
+{% endif %}
+{% endmacro %}

@@ -18,6 +18,10 @@ class AppConfig:
         return Path(self._cfg['paths']['landings_dir'])
 
     @property
+    def templates_dir(self) -> Path:
+        return Path(self._cfg['paths']['templates_dir'])
+
+    @property
     def css_dir(self) -> Path:
         return Path(self._cfg['paths']['css_dir'])
 
@@ -32,6 +36,18 @@ class AppConfig:
     @property
     def default_output_file(self) -> str:
         return self._cfg['paths']['default_output_file']
+
+    @property
+    def output_types(self) -> list[str]:
+        return [t.strip() for t in self._cfg['build']['output_types'].split(',')]
+
+    @property
+    def default_output_type(self) -> str:
+        return self._cfg['build']['default_output_type']
+
+    @property
+    def minify(self) -> bool:
+        return self._cfg['build'].getboolean('minify')
 
     @property
     def logs_dir(self) -> Path:

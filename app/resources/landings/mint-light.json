@@ -1,0 +1,265 @@
+{
+  "page_config": {
+    "title": "SaaS Termékünk Landing Page",
+    "description": "Automatizáld a munkafolyamataidat beépített AI asszisztensünkkel.",
+    "lang": "hu",
+    "inline_assets": true
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "heading": {
+        "text": "Automatizáld a munkafolyamataidat",
+        "tag": "h1"
+      },
+      "subheading": {
+        "text": "Spórolj meg heti 10 órát a beépített AI asszisztensünkkel."
+      },
+      "primary_cta": {
+        "text": "Kezdd el ingyen",
+        "url": "/register",
+        "style": "primary"
+      },
+      "secondary_cta": {
+        "text": "Demó megtekintése",
+        "url": "#demo",
+        "style": "secondary"
+      },
+      "media": {
+        "type": "image",
+        "src": "assets/hero.svg",
+        "alt": "Dashboard mockup",
+        "lazy": false
+      }
+    },
+    {
+      "type": "logos",
+      "heading": {
+        "text": "Már több mint 500 cég bízik bennünk",
+        "tag": "h3"
+      },
+      "entries": [
+        { "src": "assets/logos/acme.svg", "alt": "Acme Corp" },
+        { "src": "assets/logos/globex.svg", "alt": "Globex" },
+        { "src": "assets/logos/initech.svg", "alt": "Initech" },
+        { "src": "assets/logos/umbrella.svg", "alt": "Umbrella" }
+      ]
+    },
+    {
+      "type": "features",
+      "heading": {
+        "text": "Minden amit egy modern csapatnak kell",
+        "tag": "h2"
+      },
+      "subheading": {
+        "text": "Egy platformon, beállítás nélkül."
+      },
+      "entries": [
+        {
+          "icon": { "svg": "<svg viewBox='0 0 24 24'><path d='M12 2L2 7l10 5 10-5-10-5z'/></svg>" },
+          "heading": { "text": "AI automatizáció", "tag": "h3" },
+          "paragraph": { "text": "Ismétlődő feladatok automatikus elvégzése gépi tanulással." }
+        },
+        {
+          "icon": { "svg": "<svg viewBox='0 0 24 24'><circle cx='12' cy='12' r='10'/></svg>" },
+          "heading": { "text": "Valós idejű analitika", "tag": "h3" },
+          "paragraph": { "text": "Élő dashboardok és riportok egy kattintással." }
+        },
+        {
+          "icon": { "svg": "<svg viewBox='0 0 24 24'><rect x='3' y='3' width='18' height='18' rx='2'/></svg>" },
+          "heading": { "text": "Csapat kollaboráció", "tag": "h3" },
+          "paragraph": { "text": "Megosztott munkaterületek és jogosultságkezelés." }
+        }
+      ]
+    },
+    {
+      "type": "how_it_works",
+      "heading": {
+        "text": "Három lépés az eredményhez",
+        "tag": "h2"
+      },
+      "steps": [
+        {
+          "title": "Regisztrálj",
+          "description": "Hozz létre egy fiókot 30 másodperc alatt, kártya nem szükséges."
+        },
+        {
+          "title": "Csatlakoztasd az eszközeidet",
+          "description": "Integráld meglévő rendszereidet egy kattintással."
+        },
+        {
+          "title": "Élvezd az eredményt",
+          "description": "Az AI azonnal munkába lép és elkezdi optimalizálni a folyamataidat."
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": {
+        "text": "Amit ügyfeleink mondanak",
+        "tag": "h2"
+      },
+      "entries": [
+        {
+          "quote": { "text": "Ez az eszköz megváltoztatta, ahogy csapatunk dolgozik. 40%-kal csökkentette az adminisztrációs terhünket." },
+          "avatar": { "src": "assets/avatars/kovacs.svg", "alt": "Kovács Péter" },
+          "name": { "text": "Kovács Péter", "tag": "h4" },
+          "position": "CTO, TechStart Kft."
+        },
+        {
+          "quote": { "text": "Az onboarding 10 perc volt, és azonnal láttuk a különbséget. Egyszerűen zseniális." },
+          "avatar": { "src": "assets/avatars/nagy.svg", "alt": "Nagy Anna" },
+          "name": { "text": "Nagy Anna", "tag": "h4" },
+          "position": "Founder, GrowthLab"
+        }
+      ]
+    },
+    {
+      "type": "pricing_table",
+      "heading": {
+        "text": "Átlátható árak, rejtett díjak nélkül",
+        "tag": "h2"
+      },
+      "toggle": {
+        "monthly_label": "Havi",
+        "annual_label": "Éves",
+        "annual_badge": "-20%"
+      },
+      "entries": [
+        {
+          "heading": { "text": "Starter", "tag": "h3" },
+          "price": "Ingyenes",
+          "features": ["5 projekt", "2 felhasználó", "Email support"],
+          "cta": { "text": "Kezdd el", "url": "/register", "style": "secondary" }
+        },
+        {
+          "heading": { "text": "Pro", "tag": "h3" },
+          "badge": { "text": "Legnépszerűbb", "style": "brand" },
+          "price": "$29 / hó",
+          "period": "felhasználónként",
+          "featured": true,
+          "features": ["Korlátlan projekt", "10 felhasználó", "24/7 support", "AI funkciók"],
+          "cta": { "text": "Vásárlás most", "url": "/checkout/pro", "style": "primary" }
+        },
+        {
+          "heading": { "text": "Enterprise", "tag": "h3" },
+          "price": "Egyedi",
+          "features": ["Korlátlan minden", "SSO / SAML", "Dedikált account manager"],
+          "cta": { "text": "Kapcsolatfelvétel", "url": "/contact", "style": "secondary" }
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": {
+        "text": "Gyakori kérdések",
+        "tag": "h2"
+      },
+      "entries": [
+        {
+          "question": "Kell hitelkártya a regisztrációhoz?",
+          "answer": { "text": "Nem, az ingyenes csomag kártya nélkül elérhető." }
+        },
+        {
+          "question": "Bármikor lemondhatom az előfizetésemet?",
+          "answer": { "text": "Igen, bármikor, kötöttség nélkül. Azonnal hatályos." }
+        },
+        {
+          "question": "Milyen integrációk érhetők el?",
+          "answer": { "text": "Slack, Google Workspace, Zapier, HubSpot és még 50+ eszköz." }
+        }
+      ]
+    },
+    {
+      "type": "lead_capture_form",
+      "heading": {
+        "text": "Próbáld ki ingyen 14 napig",
+        "tag": "h2"
+      },
+      "subheading": {
+        "text": "Nem kell kártya. Nem kell telepítés."
+      },
+      "action": "/api/register",
+      "method": "post",
+      "fields": [
+        {
+          "label": "Neved",
+          "name": "name",
+          "type": "text",
+          "placeholder": "Pl. Kovács Péter",
+          "required": true
+        },
+        {
+          "label": "Munkahelyi email",
+          "name": "email",
+          "type": "email",
+          "placeholder": "pelda@ceg.hu",
+          "required": true
+        }
+      ],
+      "submit": {
+        "text": "Ingyenes próba indítása",
+        "url": "#",
+        "style": "primary"
+      }
+    },
+    {
+      "type": "countdown_banner",
+      "text": "Az alapítói ajánlat csak korlátozott ideig érhető el!",
+      "deadline": "2026-12-31T23:59:59",
+      "cta": {
+        "text": "Használd ki most",
+        "url": "/register",
+        "style": "primary"
+      }
+    },
+    {
+      "type": "footer",
+      "logo": {
+        "src": "assets/logo.svg",
+        "alt": "Cégünk logója"
+      },
+      "logo": { "src": "assets/logo.svg", "alt": "SaaSApp" },
+      "copyright": "© 2026 SaaS Termékünk. Minden jog fenntartva.",
+      "link_groups": [
+        {
+          "title": "Termék",
+          "links": [
+            { "text": "Funkciók", "url": "#features" },
+            { "text": "Árak", "url": "#pricing" },
+            { "text": "Changelog", "url": "/changelog" }
+          ]
+        },
+        {
+          "title": "Cég",
+          "links": [
+            { "text": "Rólunk", "url": "/about" },
+            { "text": "Blog", "url": "/blog" },
+            { "text": "Karrier", "url": "/jobs" }
+          ]
+        },
+        {
+          "title": "Jogi",
+          "links": [
+            { "text": "Adatvédelem", "url": "/privacy" },
+            { "text": "ÁSZF", "url": "/terms" }
+          ]
+        }
+      ],
+      "social": [
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/company/saas",
+          "target": "_blank",
+          "icon": { "svg": "<svg viewBox='0 0 24 24'><path d='M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z'/><rect x='2' y='9' width='4' height='12'/><circle cx='4' cy='4' r='2'/></svg>" }
+        },
+        {
+          "label": "Twitter / X",
+          "url": "https://twitter.com/saas",
+          "target": "_blank",
+          "icon": { "svg": "<svg viewBox='0 0 24 24'><path d='M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z'/></svg>" }
+        }
+      ]
+    }
+  ]
+}

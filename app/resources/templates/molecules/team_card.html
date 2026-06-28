@@ -1,0 +1,22 @@
+{% from "atomic/image.html" import render as render_image %}
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/link.html" import render as render_link %}
+
+{% macro render(data) %}
+{% if data %}
+<div class="team-card">
+    {% if data.photo %}{{ render_image(data.photo) }}{% endif %}
+    <div class="team-card__info">
+        {{ render_heading(data.name) }}
+        <span class="team-card__role">{{ data.role }}</span>
+        {% if data.social %}
+        <ul class="team-card__social">
+            {% for item in data.social %}
+            <li>{{ render_link(item) }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </div>
+</div>
+{% endif %}
+{% endmacro %}

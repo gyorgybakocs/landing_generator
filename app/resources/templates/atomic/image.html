@@ -1,0 +1,12 @@
+{% macro render(data) %}
+{% if data %}
+<img
+    src="{{ data.src }}"
+    alt="{{ data.alt | default('') }}"
+    {% if data.width %}width="{{ data.width }}"{% endif %}
+    {% if data.height %}height="{{ data.height }}"{% endif %}
+    loading="{{ 'lazy' if data.lazy | default(true) else 'eager' }}"
+    class="{{ data.class | default('') }}"
+/>
+{% endif %}
+{% endmacro %}
