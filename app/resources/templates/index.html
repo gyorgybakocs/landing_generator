@@ -8,11 +8,13 @@
     {{ get_css_tag() }}
 </head>
 <body>
+    <main>
     {% for section in sections %}
         {% set template = "sections/" ~ section.type ~ ".html" %}
         {% from template import render %}
         {{ render(section) }}
     {% endfor %}
+    </main>
     {{ get_js_tag() }}
 </body>
 </html>

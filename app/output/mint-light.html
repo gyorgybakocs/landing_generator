@@ -991,13 +991,14 @@ a:hover {
   border-radius: var(--radius-2xl);
   box-shadow: var(--shadow-level-5);
 }
-.hero__media .hero__video {
+.hero__media .hero__video, .hero__media .video-embed {
   position: relative;
   padding-bottom: 56.25%;
+  height: 0;
   border-radius: var(--radius-2xl);
   overflow: hidden;
 }
-.hero__video iframe {
+.hero__video iframe, .hero__media .video-embed iframe {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -1199,6 +1200,7 @@ a:hover {
 </style>
 </head>
 <body>
+    <main>
     
         
         
@@ -2775,6 +2777,7 @@ a:hover {
 
 
     
+    </main>
     <script>(function () {
     var navToggle = document.querySelector('[data-nav-toggle]');
     if (!navToggle) return;
