@@ -8,10 +8,10 @@
         {% if data.heading %}{{ render_heading(data.heading, 'countdown-title') }}{% endif %}
         {% if data.text %}<p class="countdown-text">{{ data.text }}</p>{% endif %}
         <div class="countdown-timer flex flex-wrap justify-center gap-5" data-countdown="{{ data.deadline }}">
-            <span class="flex flex-col items-center" data-countdown-days>--</span><em>days</em>
-            <span class="flex flex-col items-center" data-countdown-hours>--</span><em>hours</em>
-            <span class="flex flex-col items-center" data-countdown-minutes>--</span><em>minutes</em>
-            <span class="flex flex-col items-center" data-countdown-seconds>--</span><em>seconds</em>
+            <span class="flex flex-col items-center" data-countdown-days>--</span><em>{{ data.labels.days | default('nap') }}</em>
+            <span class="flex flex-col items-center" data-countdown-hours>--</span><em>{{ data.labels.hours | default('ora') }}</em>
+            <span class="flex flex-col items-center" data-countdown-minutes>--</span><em>{{ data.labels.minutes | default('perc') }}</em>
+            <span class="flex flex-col items-center" data-countdown-seconds>--</span><em>{{ data.labels.seconds | default('mp') }}</em>
         </div>
         {% if data.cta %}{{ render_button(data.cta) }}{% endif %}
     </div>
