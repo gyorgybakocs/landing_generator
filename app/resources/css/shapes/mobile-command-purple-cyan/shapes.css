@@ -1,30 +1,27 @@
 /* SHAPES: MOBILE COMMAND PURPLE CYAN */
 
 :root {
-    --radius-xs: 4px;
+    --radius-none: 0;
     --radius-sm: 8px;
     --radius-md: 12px;
     --radius-lg: 18px;
     --radius-xl: 28px;
     --radius-2xl: 42px;
-    --radius-3xl: 64px;
+    --radius-full: 9999px;
+
+    --radius-button: var(--radius-full);
     --radius-card: 38px;
     --radius-field: 32px;
-    --radius-button: 9999px;
-    --radius-full: 9999px;
+    --radius-media: 64px;
 
     --shadow-soft: 0 18px 45px rgba(48, 48, 48, 0.12);
     --shadow-card: 0 24px 70px rgba(48, 48, 48, 0.16);
-    --shadow-floating: 0 28px 80px rgba(48, 48, 48, 0.22);
-    --shadow-purple: 0 22px 60px rgba(103, 58, 183, 0.28);
-    --shadow-cyan: 0 18px 45px rgba(0, 188, 212, 0.24);
-    --shadow-inset-light: inset 0 0 0 1px rgba(255, 255, 255, 0.34);
+    --shadow-card-strong: 0 28px 80px rgba(48, 48, 48, 0.22);
+    --shadow-button: 0 22px 60px rgba(103, 58, 183, 0.28);
+    --shadow-media: 0 18px 45px rgba(0, 188, 212, 0.24);
 
     --decor-title-underline: linear-gradient(90deg, rgba(209, 196, 233, 0.95), rgba(178, 235, 242, 0.95));
     --decor-dot-grid: radial-gradient(circle, rgba(0, 0, 0, 0.34) 2px, transparent 2.5px);
-    --decor-orbit: radial-gradient(circle at center, rgba(0,188,212,0.18) 0 2px, transparent 3px),
-                   radial-gradient(circle at center, transparent 0 56%, rgba(255,255,255,0.22) 57%, transparent 58%);
-    --decor-hero-rings: radial-gradient(circle at 72% 22%, rgba(255,255,255,0.12) 0 18px, transparent 19px),
-                        radial-gradient(circle at 88% 38%, transparent 0 28px, rgba(255,255,255,0.10) 29px 31px, transparent 32px),
-                        radial-gradient(circle at 18% 100%, rgba(255,255,255,0.12) 0 160px, transparent 162px);
+    --decor-orbit: radial-gradient(circle at center, rgba(0,188,212,0.18) 0 2px, transparent 3px), radial-gradient(circle at center, transparent 0 56%, rgba(255,255,255,0.22) 57%, transparent 58%);
+    --decor-hero-rings: radial-gradient(circle at 72% 22%, rgba(255,255,255,0.12) 0 18px, transparent 19px), radial-gradient(circle at 88% 38%, transparent 0 28px, rgba(255,255,255,0.10) 29px 31px, transparent 32px), radial-gradient(circle at 18% 100%, rgba(255,255,255,0.12) 0 160px, transparent 162px);
 }
