@@ -1,7 +1,6 @@
 /* COLORS: WHITEPACE PRODUCTIVITY BLUE */
 
 :root {
-    /* PDF design-system primitives */
     --color-blue-900: #043873;
     --color-blue-500: #4F9CF9;
     --color-blue-200: #A7CEFC;
@@ -9,43 +8,67 @@
     --color-white: #FFFFFF;
     --color-black: #212529;
 
-    /* Supporting neutral scale */
-    --color-neutral-25: #F7FAFF;
-    --color-neutral-50: #F4F8FE;
+    --color-neutral-0: var(--color-white);
+    --color-neutral-50: #F7FAFF;
     --color-neutral-100: #E7EEF8;
-    --color-neutral-200: #D5E2F2;
-    --color-neutral-400: #9CA8B8;
-    --color-neutral-600: #5C6673;
-    --color-neutral-800: #2D343D;
+    --color-neutral-300: #D5E2F2;
+    --color-neutral-500: #9CA8B8;
+    --color-neutral-700: #5C6673;
+    --color-neutral-900: var(--color-black);
 
-    /* Semantic mappings */
-    --color-app-bg: var(--color-white);
-    --color-section-bg: var(--color-white);
-    --color-section-bg-soft: var(--color-neutral-50);
-    --color-section-bg-dark: var(--color-blue-900);
-    --color-surface: var(--color-white);
+    --color-brand-500: var(--color-blue-500);
+    --color-brand-600: var(--color-blue-900);
+    --color-accent-500: var(--color-yellow);
+    --color-success-500: #16a34a;
+    --color-danger-500: #dc2626;
+
+    --color-bg: var(--color-neutral-0);
+    --color-surface: var(--color-neutral-0);
     --color-surface-muted: var(--color-neutral-50);
-    --color-surface-blue: var(--color-blue-200);
-    --color-surface-dark: var(--color-blue-900);
-
-    --color-text-primary: var(--color-black);
-    --color-text-secondary: #4F5965;
-    --color-text-muted: var(--color-neutral-600);
-    --color-text-inverse: var(--color-white);
-    --color-text-on-blue: var(--color-white);
-    --color-text-brand: var(--color-blue-900);
-
-    --color-link: var(--color-blue-500);
-    --color-link-hover: var(--color-blue-900);
+    --color-surface-inverse: var(--color-blue-900);
+    --color-text: var(--color-neutral-900);
+    --color-text-muted: var(--color-neutral-700);
+    --color-text-subtle: var(--color-neutral-500);
+    --color-text-inverse: var(--color-neutral-0);
+    --color-brand: var(--color-brand-500);
+    --color-brand-hover: var(--color-brand-600);
+    --color-accent: var(--color-accent-500);
+    --color-success: var(--color-success-500);
+    --color-danger: var(--color-danger-500);
+    --color-border: var(--color-neutral-300);
+    --color-border-muted: var(--color-neutral-100);
+    --color-link: var(--color-brand);
+    --color-link-hover: var(--color-brand-hover);
     --color-focus-ring: rgba(79, 156, 249, 0.45);
 
+    --color-app-bg: var(--color-bg);
+    --color-section-bg: var(--color-bg);
+    --color-section-bg-soft: var(--color-neutral-50);
+    --color-section-bg-dark: var(--color-blue-900);
+    --color-surface-blue: var(--color-blue-200);
+    --color-surface-dark: var(--color-blue-900);
+    --color-text-primary: var(--color-text);
+    --color-text-secondary: #4F5965;
+    --color-text-on-blue: var(--color-text-inverse);
+    --color-text-brand: var(--color-blue-900);
     --color-border-light: #E6EEF8;
     --color-border-medium: #D8E5F4;
     --color-border-yellow: var(--color-yellow);
 
-    --color-button-primary-bg: var(--color-blue-500);
-    --color-button-primary-text: var(--color-white);
-    --color-button-secondary-bg: var(--color-yellow);
+    --color-button-primary-bg: var(--color-brand);
+    --color-button-primary-bg-hover: var(--color-brand-hover);
+    --color-button-primary-text: var(--color-text-inverse);
+    --color-button-secondary-bg: var(--color-accent);
+    --color-button-secondary-bg-hover: var(--color-blue-200);
     --color-button-secondary-text: var(--color-blue-900);
-    --color-button-ghost-text: var(--color-white);
+    --color-button-secondary-border: var(--color-accent);
+    --color-card-bg: var(--color-surface);
+    --color-card-border: var(--color-border-muted);
+    --color-card-featured-bg: var(--color-surface-inverse);
+    --color-card-featured-text: var(--color-text-inverse);
+    --color-hero-bg: var(--color-bg);
+    --color-hero-title: var(--color-text);
+    --color-hero-subtitle: var(--color-text-muted);
+    --color-footer-bg: var(--color-surface-inverse);
+    --color-footer-text: var(--color-text-inverse);
 }
