@@ -3,7 +3,7 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="fit-qualifier py-24">
+<section class="fit-qualifier">
     <div class="fit-qualifier-inner section-inner">
         <div class="section-header">
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
@@ -14,9 +14,7 @@
             <div class="fit-qualifier-column is-positive">
                 {% if data.yes.heading %}<h3 class="fit-qualifier-title">{{ data.yes.heading }}</h3>{% endif %}
                 <ul class="fit-qualifier-list">
-                    {% for item in data.yes.entries %}
-                    <li class="fit-qualifier-item">{{ item }}</li>
-                    {% endfor %}
+                    {% for item in data.yes.entries %}<li class="fit-qualifier-item">{{ item }}</li>{% endfor %}
                 </ul>
             </div>
             {% endif %}
@@ -24,9 +22,7 @@
             <div class="fit-qualifier-column is-negative">
                 {% if data.no.heading %}<h3 class="fit-qualifier-title">{{ data.no.heading }}</h3>{% endif %}
                 <ul class="fit-qualifier-list">
-                    {% for item in data.no.entries %}
-                    <li class="fit-qualifier-item">{{ item }}</li>
-                    {% endfor %}
+                    {% for item in data.no.entries %}<li class="fit-qualifier-item">{{ item }}</li>{% endfor %}
                 </ul>
             </div>
             {% endif %}
