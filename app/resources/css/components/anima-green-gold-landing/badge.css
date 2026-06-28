@@ -1,39 +1,43 @@
-/* COMPONENTS: BADGE */
+/* DEFAULT COMPONENT: BADGE */
 
 .badge {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-height: 28px;
-    padding: 0 var(--space-12);
-    border-radius: var(--radius-pill);
-    font-size: var(--fs-body-xs);
-    font-weight: var(--fw-semibold);
-    background: var(--color-mint-100);
-    color: var(--color-brand);
+    gap: var(--space-1);
+    min-height: 1.75rem;
+    padding: 0 var(--space-3);
+    border-radius: var(--radius-full);
+    font-size: var(--text-body-xs);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1;
+    white-space: nowrap;
+    background: var(--color-surface-muted);
+    color: var(--color-text-muted);
 }
 
-.badge-brand {
+.badge-default,
+.badge-muted {
+    background: var(--color-surface-muted);
+    color: var(--color-text-muted);
+}
+
+.badge-primary {
     background: var(--color-brand);
     color: var(--color-text-inverse);
 }
 
-.badge-warm {
-    background: var(--color-gold-100);
-    color: var(--color-text-primary);
-}
-
-.badge-coral {
-    background: var(--color-coral-100);
-    color: var(--color-coral-500);
-}
-
-.badge-default {
-    background: var(--color-canvas-strong);
-    color: var(--color-text-secondary);
+.badge-secondary {
+    background: var(--color-accent);
+    color: var(--color-text);
 }
 
 .badge-success {
-    background: var(--color-mint-100);
-    color: var(--color-brand);
+    background: rgb(22 163 74 / 0.12);
+    color: var(--color-success);
+}
+
+.badge-danger {
+    background: rgb(220 38 38 / 0.12);
+    color: var(--color-danger);
 }
