@@ -1,4 +1,4 @@
-/* THEME COMPONENT: CARDS */
+/* DEFAULT COMPONENT: CARDS */
 
 .card,
 .feature-card,
@@ -7,9 +7,9 @@
 .pricing-card,
 .team-card,
 .bonus-item {
-    background: var(--color-surface);
-    border: 1px solid var(--color-border-soft, var(--color-border));
-    border-radius: var(--radius-lg);
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-card-border);
+    border-radius: var(--radius-card);
     box-shadow: var(--shadow-card);
 }
 
@@ -20,28 +20,19 @@
 .team-card,
 .bonus-item {
     display: grid;
-    gap: var(--space-18, 18px);
-    padding: var(--space-32, 32px);
+    gap: var(--space-5);
+    padding: var(--space-8);
 }
 
 .feature-icon,
 .card-icon {
     display: inline-grid;
     place-items: center;
-    width: 64px;
-    height: 64px;
-    border-radius: var(--radius-md);
-    background: var(--color-mint-100, var(--color-surface-muted));
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: var(--radius-lg);
+    background: var(--color-surface-muted);
     color: var(--color-brand);
-}
-
-.feature-eyebrow,
-.stat-value,
-.bonus-number,
-.bonus-value,
-.pricing-amount {
-    color: var(--color-brand);
-    font-weight: var(--fw-bold, 700);
 }
 
 .feature-title,
@@ -49,7 +40,7 @@
 .pricing-title,
 .team-name,
 .bonus-title {
-    color: var(--color-text-primary, var(--color-text));
+    color: var(--color-text);
 }
 
 .feature-text,
@@ -60,24 +51,17 @@
 .pricing-note,
 .pricing-features,
 .team-role,
-.bonus-description,
-.stat-label,
-.stat-sublabel {
-    color: var(--color-text-muted, var(--color-muted));
+.bonus-description {
+    color: var(--color-text-muted);
 }
 
 .feature-list,
 .pricing-features,
 .team-social {
     display: grid;
-    gap: var(--space-12, 12px);
+    gap: var(--space-3);
     padding: 0;
     list-style: none;
-}
-
-.feature-link a {
-    color: var(--color-link, var(--color-brand));
-    font-weight: var(--fw-semibold, 600);
 }
 
 .stat-card {
@@ -87,21 +71,24 @@
 
 .stat-value {
     display: block;
-    font-size: clamp(30px, 3vw, 48px);
+    color: var(--color-brand);
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: var(--font-weight-bold);
     line-height: 1;
+}
+
+.stat-label,
+.stat-sublabel {
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
 }
 
 .testimonial-card.is-featured,
 .pricing-card.is-featured {
-    background: var(--color-brand);
-    color: var(--color-text-inverse);
-    border-color: var(--color-brand);
-}
-
-.testimonial-rating,
-.rating {
-    color: var(--color-star, var(--color-accent));
-    letter-spacing: 0.08em;
+    background: var(--color-card-featured-bg);
+    color: var(--color-card-featured-text);
+    border-color: var(--color-card-featured-bg);
+    box-shadow: var(--shadow-card-strong);
 }
 
 .testimonial-quote,
@@ -110,19 +97,18 @@
 }
 
 .testimonial-author,
-.bonus-header,
-.pricing-header-row {
+.bonus-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--space-16, 16px);
+    gap: var(--space-4);
 }
 
 .testimonial-avatar img,
 .team-avatar img {
-    width: 72px;
-    height: 72px;
-    border-radius: 50%;
+    width: 4rem;
+    height: 4rem;
+    border-radius: var(--radius-full);
     object-fit: cover;
 }
 
@@ -131,12 +117,36 @@
 .team-info,
 .bonus-content {
     display: grid;
-    gap: var(--space-4, 4px);
+    gap: var(--space-1);
+}
+
+.bonus-number,
+.bonus-value {
+    color: var(--color-brand);
+    font-weight: var(--font-weight-bold);
 }
 
 .pricing-card {
     display: flex;
     flex-direction: column;
+}
+
+.pricing-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+}
+
+.pricing-amount {
+    color: var(--color-brand);
+    font-size: clamp(2.25rem, 4vw, 3.5rem);
+    font-weight: var(--font-weight-bold);
+    line-height: 1;
+}
+
+.pricing-card.is-featured .pricing-amount {
+    color: inherit;
 }
 
 .pricing-action {
@@ -145,4 +155,32 @@
 
 .pricing-action .btn {
     width: 100%;
+}
+
+.feature-eyebrow {
+    color: var(--color-brand);
+    font-size: var(--text-body-xs);
+    font-weight: var(--font-weight-semibold);
+    letter-spacing: var(--tracking-wide);
+    text-transform: uppercase;
+}
+
+.feature-link {
+    margin-top: var(--space-2);
+}
+
+.feature-link a {
+    color: var(--color-link);
+    font-weight: var(--font-weight-semibold);
+}
+
+.feature-link a:hover {
+    color: var(--color-link-hover);
+}
+
+.testimonial-rating,
+.rating {
+    color: var(--color-accent);
+    font-size: var(--text-body-sm);
+    letter-spacing: 0.08em;
 }
