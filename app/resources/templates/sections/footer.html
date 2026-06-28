@@ -5,17 +5,17 @@
 {% macro render(data) %}
 {% if data %}
 <footer class="footer py-16">
-    <div class="footer__inner max-w-7xl mx-auto px-8 grid grid-cols-[auto_1fr_auto] gap-16 items-start">
-        <div class="footer__brand flex flex-col gap-4">
+    <div class="footer-inner max-w-7xl mx-auto px-8 grid grid-cols-[auto_1fr_auto] gap-16 items-start">
+        <div class="footer-brand flex flex-col gap-4">
             {% if data.logo %}{{ render_image(data.logo) }}{% endif %}
-            {% if data.copyright %}<p class="footer__copyright">{{ data.copyright }}</p>{% endif %}
+            {% if data.copyright %}<p class="footer-copyright">{{ data.copyright }}</p>{% endif %}
         </div>
         {% if data.link_groups %}
-        <nav class="footer__nav flex gap-16" aria-label="Footer navigation">
+        <nav class="footer-nav flex gap-16" aria-label="Footer navigation">
             {% for group in data.link_groups %}
-            <div class="footer__group">
-                {% if group.title %}<strong class="footer__group-title">{{ group.title }}</strong>{% endif %}
-                <ul class="flex flex-col gap-2 mt-4 list-none p-0">
+            <div class="footer-group">
+                {% if group.title %}<strong class="footer-group-title">{{ group.title }}</strong>{% endif %}
+                <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
                     {% for link in group.links %}
                     <li>{{ render_link(link) }}</li>
                     {% endfor %}
@@ -25,11 +25,10 @@
         </nav>
         {% endif %}
         {% if data.social %}
-        <ul class="footer__social flex gap-3 list-none p-0">
+        <ul class="footer-social flex gap-3 list-none p-0">
             {% for item in data.social %}
             <li>
-                <a href="{{ item.url }}" aria-label="{{ item.label }}"
-                   {% if item.target == '_blank' %}target="_blank" rel="noopener noreferrer"{% endif %}>
+                <a href="{{ item.url }}" aria-label="{{ item.label }}" {% if item.target == '_blank' %}target="_blank" rel="noopener noreferrer"{% endif %}>
                     {{ render_icon(item.icon) }}
                 </a>
             </li>
