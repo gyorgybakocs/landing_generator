@@ -16,4 +16,6 @@
 @import "./components/forms.css";
 @import "./components/accordion.css";
 @import "./components/sections.css";
-@import "./components/semantic.css";
+@import "./components/pricing.css";
+@import "./components/media.css";
+@import "./components/footer.css";
