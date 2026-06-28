@@ -13,6 +13,11 @@
     --color-coral:   #ff6250;
 }
 
+@import "./colors/colors.css";
+@import "./shapes/shapes.css";
+@import "./typography/typography.css";
+@import "./spacing/spacing.css";
+
 @import "./base/anima-green-gold-landing/reset.css";
 @import "./base/anima-green-gold-landing/core.css";
 
