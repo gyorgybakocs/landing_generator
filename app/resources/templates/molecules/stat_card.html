@@ -1,0 +1,11 @@
+{% macro render(data) %}
+{% if data %}
+<div class="stat-card">
+    <span class="stat-card__value"{% if data.animated | default(false) %} data-counter="{{ data.value }}"{% endif %}>
+        {{ data.prefix | default('') }}{{ data.value }}{{ data.suffix | default('') }}
+    </span>
+    <span class="stat-card__label">{{ data.label }}</span>
+    {% if data.sublabel %}<span class="stat-card__sublabel">{{ data.sublabel }}</span>{% endif %}
+</div>
+{% endif %}
+{% endmacro %}

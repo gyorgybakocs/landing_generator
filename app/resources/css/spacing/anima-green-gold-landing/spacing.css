@@ -1,0 +1,34 @@
+/* SPACING */
+
+:root {
+    --space-2: 2px;
+    --space-4: 4px;
+    --space-6: 6px;
+    --space-8: 8px;
+    --space-10: 10px;
+    --space-12: 12px;
+    --space-14: 14px;
+    --space-16: 16px;
+    --space-18: 18px;
+    --space-20: 20px;
+    --space-24: 24px;
+    --space-28: 28px;
+    --space-32: 32px;
+    --space-36: 36px;
+    --space-40: 40px;
+    --space-48: 48px;
+    --space-56: 56px;
+    --space-64: 64px;
+    --space-72: 72px;
+    --space-80: 80px;
+    --space-96: 96px;
+    --space-112: 112px;
+    --space-128: 128px;
+    --space-160: 160px;
+
+    --container-max: 1280px;
+    --container-narrow: 1080px;
+    --container-padding: clamp(20px, 5vw, 56px);
+    --section-y: clamp(72px, 8vw, 120px);
+    --grid-gap: clamp(20px, 3vw, 40px);
+}

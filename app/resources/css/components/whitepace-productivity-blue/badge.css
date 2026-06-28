@@ -1,0 +1,33 @@
+/* COMPONENTS: BADGE */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 28px;
+    padding: 0 var(--space-12);
+    border-radius: var(--radius-full);
+    font-size: var(--fs-body-xs);
+    font-weight: var(--fw-semibold);
+    line-height: 1;
+}
+
+.badge-brand {
+    background-color: var(--color-yellow);
+    color: var(--color-blue-900);
+}
+
+.badge-blue {
+    background-color: rgba(79, 156, 249, 0.14);
+    color: var(--color-blue-900);
+}
+
+.badge-light {
+    background-color: var(--color-white);
+    color: var(--color-blue-900);
+}
+
+.badge-success {
+    background-color: rgba(46, 125, 50, 0.12);
+    color: #2e7d31;
+}

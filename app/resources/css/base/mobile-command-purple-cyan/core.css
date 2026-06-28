@@ -1,0 +1,133 @@
+/* BASE: CORE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--color-app-bg);
+    color: var(--color-text-primary);
+    font-family: var(--ff-primary);
+    font-size: var(--fs-body-lg);
+    font-weight: var(--fw-regular);
+    line-height: var(--lh-body-lg);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+body::selection {
+    background-color: var(--color-primary-light);
+    color: var(--color-text-primary);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+p {
+    color: var(--color-text-secondary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-text-primary);
+    font-family: var(--ff-primary);
+    letter-spacing: var(--tracking-tight);
+}
+
+h1 {
+    font-size: var(--fs-display);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-display);
+}
+
+h2 {
+    font-size: var(--fs-h1);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-h1);
+}
+
+h3 {
+    font-size: var(--fs-h2);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-h2);
+}
+
+h4 {
+    font-size: var(--fs-h3);
+    font-weight: var(--fw-medium);
+    line-height: var(--lh-h3);
+}
+
+.container,
+.section__inner,
+.hero__inner,
+.navbar__inner,
+.footer__inner,
+.features__inner,
+.testimonials__inner,
+.faq__inner,
+.lead-form__inner,
+.logos__inner,
+.pricing-table__inner,
+.countdown-banner__inner,
+.how-it-works__inner,
+.gallery__inner {
+    width: min(100% - (var(--page-gutter) * 2), var(--container-max));
+    margin-inline: auto;
+}
+
+.section-eyebrow,
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-8);
+    color: var(--color-primary-main);
+    font-size: var(--fs-body-sm);
+    font-weight: var(--fw-bold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.title-underline,
+.title-highlight,
+mark {
+    position: relative;
+    z-index: 0;
+    background: transparent;
+    color: inherit;
+}
+
+.title-underline::after,
+.title-highlight::after,
+mark::after {
+    content: "";
+    position: absolute;
+    left: 0.02em;
+    right: 0.02em;
+    bottom: 0.03em;
+    height: 0.18em;
+    z-index: -1;
+    border-radius: var(--radius-full);
+    background: var(--decor-title-underline);
+}
+
+.text-gradient {
+    color: transparent;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}

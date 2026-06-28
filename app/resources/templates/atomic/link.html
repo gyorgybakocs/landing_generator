@@ -1,9 +1,5 @@
 {% macro render(data) %}
 {% if data %}
-<a href="{{ data.url }}"
-   class="{{ data.class | default('') }}"
-   {% if data.target == '_blank' %}target="_blank" rel="noopener noreferrer"{% endif %}>
-    {{ data.text }}
-</a>
+<a href="{{ data.url }}"{% if data.class %} class="{{ data.class }}"{% endif %}{% if data.target == '_blank' %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ data.text }}</a>
 {% endif %}
 {% endmacro %}

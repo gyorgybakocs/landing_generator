@@ -1,10 +1,12 @@
 {% from "atomic/paragraph.html" import render as render_paragraph %}
 {% from "atomic/image.html" import render as render_image %}
 {% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/rating.html" import render as render_rating %}
 
 {% macro render(data) %}
 {% if data %}
 <div class="testimonial-card">
+    {% if data.rating %}{{ render_rating(data.rating) }}{% endif %}
     <blockquote>
         {{ render_paragraph(data.quote) }}
     </blockquote>
@@ -13,6 +15,7 @@
         <div class="testimonial-card__meta">
             {{ render_heading(data.name) }}
             <span class="testimonial-card__position">{{ data.position }}</span>
+            {% if data.company %}<span class="testimonial-card__company">{{ data.company }}</span>{% endif %}
         </div>
     </div>
 </div>

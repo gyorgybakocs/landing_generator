@@ -4,12 +4,14 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="faq">
-    <div class="faq__inner">
-        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
-        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+<section class="faq py-24">
+    <div class="faq__inner max-w-7xl mx-auto px-8">
+        <div class="text-center mb-12">
+            {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+            {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+        </div>
         {% if data.entries %}
-        <div class="faq__list" data-accordion>
+        <div class="faq__list max-w-3xl mx-auto" data-accordion>
             {% for item in data.entries %}
             {{ render_accordion_item(item, loop.index) }}
             {% endfor %}

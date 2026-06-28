@@ -1,0 +1,39 @@
+/* COMPONENTS: BADGE */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 28px;
+    padding: 0 var(--space-12);
+    border-radius: var(--radius-pill);
+    font-size: var(--fs-body-xs);
+    font-weight: var(--fw-semibold);
+    background: var(--color-mint-100);
+    color: var(--color-brand);
+}
+
+.badge-brand {
+    background: var(--color-brand);
+    color: var(--color-text-inverse);
+}
+
+.badge-warm {
+    background: var(--color-gold-100);
+    color: var(--color-text-primary);
+}
+
+.badge-coral {
+    background: var(--color-coral-100);
+    color: var(--color-coral-500);
+}
+
+.badge-default {
+    background: var(--color-canvas-strong);
+    color: var(--color-text-secondary);
+}
+
+.badge-success {
+    background: var(--color-mint-100);
+    color: var(--color-brand);
+}

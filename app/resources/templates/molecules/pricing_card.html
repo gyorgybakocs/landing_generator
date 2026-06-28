@@ -10,8 +10,12 @@
         {% if data.badge %}{{ render_badge(data.badge) }}{% endif %}
     </div>
     <div class="pricing-card__price">
+        {% if data.original_price %}
+        <span class="pricing-card__original">{{ data.original_price }}</span>
+        {% endif %}
         <span class="pricing-card__amount">{{ data.price }}</span>
         {% if data.period %}<span class="pricing-card__period">{{ data.period }}</span>{% endif %}
+        {% if data.note %}<span class="pricing-card__note">{{ data.note }}</span>{% endif %}
     </div>
     {% if data.features %}
     <ul class="pricing-card__features">

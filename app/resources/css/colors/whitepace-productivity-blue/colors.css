@@ -1,0 +1,51 @@
+/* COLORS: WHITEPACE PRODUCTIVITY BLUE */
+
+:root {
+    /* PDF design-system primitives */
+    --color-blue-900: #043873;
+    --color-blue-500: #4F9CF9;
+    --color-blue-200: #A7CEFC;
+    --color-yellow: #FFE492;
+    --color-white: #FFFFFF;
+    --color-black: #212529;
+
+    /* Supporting neutral scale */
+    --color-neutral-25: #F7FAFF;
+    --color-neutral-50: #F4F8FE;
+    --color-neutral-100: #E7EEF8;
+    --color-neutral-200: #D5E2F2;
+    --color-neutral-400: #9CA8B8;
+    --color-neutral-600: #5C6673;
+    --color-neutral-800: #2D343D;
+
+    /* Semantic mappings */
+    --color-app-bg: var(--color-white);
+    --color-section-bg: var(--color-white);
+    --color-section-bg-soft: var(--color-neutral-50);
+    --color-section-bg-dark: var(--color-blue-900);
+    --color-surface: var(--color-white);
+    --color-surface-muted: var(--color-neutral-50);
+    --color-surface-blue: var(--color-blue-200);
+    --color-surface-dark: var(--color-blue-900);
+
+    --color-text-primary: var(--color-black);
+    --color-text-secondary: #4F5965;
+    --color-text-muted: var(--color-neutral-600);
+    --color-text-inverse: var(--color-white);
+    --color-text-on-blue: var(--color-white);
+    --color-text-brand: var(--color-blue-900);
+
+    --color-link: var(--color-blue-500);
+    --color-link-hover: var(--color-blue-900);
+    --color-focus-ring: rgba(79, 156, 249, 0.45);
+
+    --color-border-light: #E6EEF8;
+    --color-border-medium: #D8E5F4;
+    --color-border-yellow: var(--color-yellow);
+
+    --color-button-primary-bg: var(--color-blue-500);
+    --color-button-primary-text: var(--color-white);
+    --color-button-secondary-bg: var(--color-yellow);
+    --color-button-secondary-text: var(--color-blue-900);
+    --color-button-ghost-text: var(--color-white);
+}

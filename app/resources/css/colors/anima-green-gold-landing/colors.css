@@ -1,0 +1,73 @@
+/* COLORS
+   Unified from the green CTA + gold/peach Anima landing variants.
+*/
+
+:root {
+    /* Primitive palette */
+    --color-mint-900: #006b5c;
+    --color-mint-800: #00846f;
+    --color-mint-700: #009379;
+    --color-mint-600: #00a58b;
+    --color-mint-100: #e5f4f2;
+
+    --color-gold-500: #f8d57e;
+    --color-gold-400: #f9dc90;
+    --color-gold-100: #fff4d6;
+
+    --color-coral-500: #ff6250;
+    --color-coral-300: #f2bfae;
+    --color-coral-100: #ffe4dc;
+
+    --color-ink-900: #2d2d2d;
+    --color-ink-800: #333333;
+    --color-ink-700: #4f4f4f;
+    --color-ink-600: #6b6b6b;
+    --color-ink-500: #888888;
+
+    --color-paper: #ffffff;
+    --color-canvas: #f7f8ff;
+    --color-canvas-strong: #f4f5fb;
+    --color-dark-section: #2d2d2d;
+    --color-border: #e5edf0;
+    --color-border-soft: #eef3f6;
+    --color-star: #f8d57e;
+    --color-success: #009379;
+
+    /* Semantic palette */
+    --color-app-bg: var(--color-canvas);
+    --color-section-bg: var(--color-canvas);
+    --color-surface: var(--color-paper);
+    --color-surface-muted: var(--color-canvas-strong);
+    --color-surface-warm: var(--color-gold-500);
+    --color-surface-peach: var(--color-coral-300);
+    --color-surface-dark: var(--color-dark-section);
+
+    --color-brand: var(--color-mint-700);
+    --color-brand-hover: var(--color-mint-800);
+    --color-brand-active: var(--color-mint-900);
+    --color-accent: var(--color-gold-500);
+    --color-accent-alt: var(--color-coral-500);
+
+    --color-text-primary: var(--color-ink-900);
+    --color-text-secondary: var(--color-ink-700);
+    --color-text-muted: var(--color-ink-600);
+    --color-text-subtle: var(--color-ink-500);
+    --color-text-inverse: #ffffff;
+    --color-link: var(--color-brand);
+    --color-link-hover: var(--color-brand-hover);
+    --color-focus-ring: rgba(0, 147, 121, 0.25);
+}
+
+.theme-v1,
+[data-theme-variant="v1"] {
+    --color-hero-bg: var(--color-canvas);
+    --color-cta-bg: var(--color-coral-300);
+    --color-testimonial-bg: var(--color-canvas);
+}
+
+.theme-v2,
+[data-theme-variant="v2"] {
+    --color-hero-bg: var(--color-gold-500);
+    --color-cta-bg: var(--color-gold-500);
+    --color-testimonial-bg: var(--color-gold-500);
+}

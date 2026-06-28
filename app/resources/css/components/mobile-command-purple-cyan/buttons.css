@@ -1,0 +1,115 @@
+/* COMPONENTS: BUTTONS */
+
+.btn,
+button.btn,
+input[type="submit"].btn,
+.cta-button,
+.download-button,
+.form-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-10);
+    min-height: 58px;
+    padding: var(--button-padding-y) var(--button-padding-x);
+    border: 0;
+    border-radius: var(--radius-button);
+    color: var(--color-button-primary-text);
+    background: var(--gradient-button);
+    box-shadow: var(--shadow-purple);
+    font-size: var(--fs-button);
+    font-weight: var(--fw-medium);
+    line-height: 1;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease, color 180ms ease;
+}
+
+.btn:hover,
+.cta-button:hover,
+.download-button:hover,
+.form-submit:hover {
+    transform: translateY(-2px);
+    background: var(--gradient-button-hover);
+    box-shadow: 0 28px 70px rgba(103, 58, 183, 0.35);
+}
+
+.btn:active,
+.cta-button:active,
+.download-button:active,
+.form-submit:active {
+    transform: translateY(0);
+}
+
+.btn-primary,
+.btn-brand {
+    color: var(--color-paper-light);
+    background: var(--color-primary-main);
+}
+
+.btn-secondary,
+.btn-cyan {
+    color: var(--color-paper-light);
+    background: var(--color-secondary-main);
+    box-shadow: var(--shadow-cyan);
+}
+
+.btn-light,
+.btn-white {
+    color: var(--color-primary-main);
+    background: var(--color-paper-light);
+    box-shadow: var(--shadow-soft);
+}
+
+.btn-ghost,
+.btn-link,
+.btn-text {
+    min-height: auto;
+    padding: 0;
+    border-radius: 0;
+    color: var(--color-primary-main);
+    background: transparent;
+    box-shadow: none;
+}
+
+.btn-ghost:hover,
+.btn-link:hover,
+.btn-text:hover {
+    color: var(--color-secondary-main);
+    background: transparent;
+    box-shadow: none;
+}
+
+.app-store-buttons,
+.hero__stores,
+.download-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-16);
+    align-items: center;
+    margin-top: var(--space-40);
+}
+
+.store-badge,
+.app-store-badge,
+.play-store-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 54px;
+    padding: var(--space-10) var(--space-16);
+    border-radius: var(--radius-sm);
+    color: var(--color-paper-light);
+    background-color: #000;
+}
+
+.back-to-top,
+.floating-arrow {
+    display: inline-grid;
+    place-items: center;
+    width: 132px;
+    height: 132px;
+    border-radius: var(--radius-full);
+    color: var(--color-primary-main);
+    background-color: var(--color-primary-light);
+    box-shadow: var(--shadow-soft);
+}

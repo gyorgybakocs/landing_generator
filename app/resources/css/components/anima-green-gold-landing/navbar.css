@@ -1,0 +1,128 @@
+/* COMPONENTS: NAVBAR */
+
+.navbar {
+    position: relative;
+    z-index: 100;
+    background: var(--color-hero-bg, var(--color-app-bg));
+}
+
+.navbar--light,
+.navbar.is-sticky {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--color-border-soft);
+}
+
+.navbar__inner {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-32);
+}
+
+.navbar__logo {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-8);
+    font-size: 20px;
+    font-weight: var(--fw-bold);
+    color: var(--color-text-primary);
+}
+
+.navbar__logo img,
+.logo img {
+    width: auto;
+    max-height: 36px;
+}
+
+.navbar__nav,
+.navbar__list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-32);
+}
+
+.navbar__list {
+    list-style: none;
+}
+
+.nav-item a,
+.navbar__nav a,
+.navbar__link {
+    color: var(--color-text-primary);
+    font-size: var(--fs-nav);
+    font-weight: var(--fw-medium);
+    transition: color 0.18s ease;
+}
+
+.nav-item a:hover,
+.navbar__nav a:hover,
+.navbar__link:hover {
+    color: var(--color-brand);
+}
+
+.navbar__actions,
+.navbar__cta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-16);
+}
+
+.navbar__burger {
+    display: none;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+    color: var(--color-text-primary);
+    cursor: pointer;
+    box-shadow: var(--shadow-soft);
+}
+
+.navbar__burger span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    margin: 4px auto;
+    border-radius: 2px;
+    background: currentColor;
+}
+
+@media (max-width: 900px) {
+    .navbar__inner {
+        min-height: 72px;
+    }
+
+    .navbar__burger {
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .navbar__nav,
+    .navbar__list {
+        display: none;
+    }
+
+    .navbar[data-open] .navbar__nav,
+    .navbar[data-open] .navbar__list {
+        display: flex;
+        position: absolute;
+        left: var(--container-padding);
+        right: var(--container-padding);
+        top: 72px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-18);
+        padding: var(--space-24);
+        border-radius: var(--radius-xl);
+        background: var(--color-surface);
+        box-shadow: var(--shadow-card-lg);
+    }
+
+    .navbar__cta .btn:not(.btn-primary) {
+        display: none;
+    }
+}

@@ -1,0 +1,31 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
+{% from "atomic/button.html" import render as render_button %}
+{% from "atomic/image.html" import render as render_image %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="guarantee-block">
+    <div class="guarantee-block__inner">
+        {% if data.badge_image %}
+        <div class="guarantee-block__badge">
+            {{ render_image(data.badge_image) }}
+        </div>
+        {% else %}
+        <div class="guarantee-block__seal" aria-hidden="true">
+            <span class="guarantee-block__seal-text">{{ data.seal_text | default('100%') }}</span>
+            <span class="guarantee-block__seal-label">{{ data.seal_label | default('Garancia') }}</span>
+        </div>
+        {% endif %}
+        <div class="guarantee-block__content">
+            {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+            {% if data.text %}{{ render_paragraph(data.text) }}{% endif %}
+            {% if data.days %}
+            <p class="guarantee-block__days">{{ data.days }} napos pénzvisszafizetési garancia</p>
+            {% endif %}
+            {% if data.cta %}{{ render_button(data.cta) }}{% endif %}
+        </div>
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

@@ -5,14 +5,14 @@
     name="{{ data.name | default('') }}"
     placeholder="{{ data.placeholder | default('') }}"
     {% if data.required | default(false) %}required{% endif %}
-    class="input {{ data.class | default('') }}"></textarea>
+    class="input{% if data.class %} {{ data.class }}{% endif %}"></textarea>
 {% else %}
 <input
     type="{{ data.type | default('text') }}"
     name="{{ data.name | default('') }}"
     placeholder="{{ data.placeholder | default('') }}"
     {% if data.required | default(false) %}required{% endif %}
-    class="input {{ data.class | default('') }}"
+    class="input{% if data.class %} {{ data.class }}{% endif %}"
 />
 {% endif %}
 {% endif %}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 155 36" width="155" height="36">
+  <path d="M10,20 Q18,8 26,20" fill="none" stroke="#009379" stroke-width="2.5"/>
+  <line x1="18" y1="20" x2="18" y2="30" stroke="#009379" stroke-width="2"/>
+  <path d="M15,30 Q18,33 21,30" fill="none" stroke="#f8d57e" stroke-width="2"/>
+  <text x="36" y="23" font-family="sans-serif" font-size="12" font-weight="700" fill="#2d2d2d">UMBRELLA</text>
+</svg>

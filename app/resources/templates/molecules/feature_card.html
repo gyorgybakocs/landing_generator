@@ -1,13 +1,23 @@
 {% from "atomic/icon.html" import render as render_icon %}
 {% from "atomic/heading.html" import render as render_heading %}
 {% from "atomic/paragraph.html" import render as render_paragraph %}
+{% from "atomic/link.html" import render as render_link %}
 
 {% macro render(data) %}
 {% if data %}
 <div class="feature-card">
     {% if data.icon %}{{ render_icon(data.icon) }}{% endif %}
+    {% if data.eyebrow %}<span class="feature-card__eyebrow">{{ data.eyebrow }}</span>{% endif %}
     {{ render_heading(data.heading) }}
-    {{ render_paragraph(data.paragraph) }}
+    {% if data.paragraph %}{{ render_paragraph(data.paragraph) }}{% endif %}
+    {% if data.list %}
+    <ul class="feature-card__list">
+        {% for item in data.list %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    {% if data.link %}{{ render_link(data.link) }}{% endif %}
 </div>
 {% endif %}
 {% endmacro %}

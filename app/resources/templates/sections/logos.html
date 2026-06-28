@@ -1,13 +1,15 @@
 {% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
 {% from "atomic/image.html" import render as render_image %}
 
 {% macro render(data) %}
 {% if data %}
-<section class="logos">
-    <div class="logos__inner">
+<section class="logos py-12">
+    <div class="logos__inner max-w-7xl mx-auto px-8 text-center">
         {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
         {% if data.entries %}
-        <ul class="logos__list">
+        <ul class="logos__list flex flex-wrap items-center justify-center gap-12 mt-8 list-none p-0">
             {% for logo in data.entries %}
             <li class="logos__item">{{ render_image(logo) }}</li>
             {% endfor %}

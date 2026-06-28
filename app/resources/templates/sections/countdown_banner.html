@@ -1,15 +1,18 @@
 {% from "atomic/button.html" import render as render_button %}
+{% from "atomic/heading.html" import render as render_heading %}
 
 {% macro render(data) %}
 {% if data %}
-<section class="countdown-banner">
-    <div class="countdown-banner__inner">
+{% set labels = data.labels | default({'days': 'nap', 'hours': 'óra', 'minutes': 'perc', 'seconds': 'mp'}) %}
+<section class="countdown-banner py-12">
+    <div class="countdown-banner__inner max-w-7xl mx-auto px-8 flex flex-wrap items-center justify-center gap-8">
+        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
         {% if data.text %}<p class="countdown-banner__text">{{ data.text }}</p>{% endif %}
-        <div class="countdown-banner__timer" data-countdown="{{ data.deadline }}">
-            <span data-countdown-days>--</span><em>nap</em>
-            <span data-countdown-hours>--</span><em>óra</em>
-            <span data-countdown-minutes>--</span><em>perc</em>
-            <span data-countdown-seconds>--</span><em>mp</em>
+        <div class="countdown-banner__timer flex flex-wrap justify-center gap-5" data-countdown="{{ data.deadline }}">
+            <span class="flex flex-col items-center" data-countdown-days>--</span><em>{{ labels.days }}</em>
+            <span class="flex flex-col items-center" data-countdown-hours>--</span><em>{{ labels.hours }}</em>
+            <span class="flex flex-col items-center" data-countdown-minutes>--</span><em>{{ labels.minutes }}</em>
+            <span class="flex flex-col items-center" data-countdown-seconds>--</span><em>{{ labels.seconds }}</em>
         </div>
         {% if data.cta %}{{ render_button(data.cta) }}{% endif %}
     </div>

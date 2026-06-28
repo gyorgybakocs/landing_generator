@@ -1,0 +1,19 @@
+/* SHAPES, RADIUS, SHADOWS, DECORATIONS */
+
+:root {
+    --radius-xs: 4px;
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 10px;
+    --radius-xl: 16px;
+    --radius-2xl: 24px;
+    --radius-full: 9999px;
+
+    --shadow-card: 0 4px 50px rgba(0, 0, 0, 0.08);
+    --shadow-card-strong: 0 12px 44px rgba(4, 56, 115, 0.18);
+    --shadow-button: 0 10px 24px rgba(79, 156, 249, 0.26);
+
+    --decor-wave: radial-gradient(ellipse at center, rgba(167, 206, 252, 0.28) 0 1px, transparent 2px);
+    --decor-blue-lines: repeating-radial-gradient(circle at 0 50%, rgba(167, 206, 252, 0.18) 0 2px, transparent 2px 18px);
+    --decor-yellow-underline: linear-gradient(transparent 62%, var(--color-yellow) 62% 86%, transparent 86%);
+}

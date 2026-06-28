@@ -1,0 +1,67 @@
+/* COMPONENTS: ACCORDION / FAQ */
+
+.faq__list,
+.accordion {
+    display: grid;
+    gap: var(--space-24);
+}
+
+.accordion-item {
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.accordion-item__trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-24);
+    width: 100%;
+    padding: var(--space-28) 0;
+    border: 0;
+    color: var(--color-text-primary);
+    background: transparent;
+    font-size: clamp(22px, 2.4vw, 36px);
+    font-weight: var(--fw-medium);
+    line-height: 1.25;
+    text-align: left;
+}
+
+.accordion-item__icon {
+    position: relative;
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-primary-light);
+}
+
+.accordion-item__icon::before,
+.accordion-item__icon::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 14px;
+    height: 2px;
+    border-radius: 2px;
+    background-color: var(--color-primary-main);
+    transform: translate(-50%, -50%);
+}
+
+.accordion-item__icon::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+    transition: transform 160ms ease;
+}
+
+.accordion-item__trigger[aria-expanded="true"] .accordion-item__icon::after {
+    transform: translate(-50%, -50%) rotate(0deg);
+}
+
+.accordion-item__body {
+    padding: 0 0 var(--space-28);
+}
+
+.accordion-item__body p {
+    max-width: 760px;
+    font-size: var(--fs-body-lg);
+}

@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@source "/app/resources/templates";
+
+@theme {
+    --color-brand:   #009379;
+    --color-accent:  #f8d57e;
+    --color-surface: #ffffff;
+    --color-bg:      #f7f8ff;
+    --color-border:  #e5edf0;
+    --color-text:    #2d2d2d;
+    --color-muted:   #888888;
+    --color-coral:   #ff6250;
+}
+
+@import "./base/anima-green-gold-landing/reset.css";
+@import "./base/anima-green-gold-landing/core.css";
+
+@import "./colors/anima-green-gold-landing/colors.css";
+@import "./shapes/anima-green-gold-landing/shapes.css";
+@import "./typography/anima-green-gold-landing/typography.css";
+@import "./spacing/anima-green-gold-landing/spacing.css";
+
+@import "./components/anima-green-gold-landing/buttons.css";
+@import "./components/anima-green-gold-landing/badge.css";
+@import "./components/anima-green-gold-landing/navbar.css";
+@import "./components/anima-green-gold-landing/cards.css";
+@import "./components/anima-green-gold-landing/forms.css";
+@import "./components/anima-green-gold-landing/accordion.css";
+@import "./components/anima-green-gold-landing/sections.css";

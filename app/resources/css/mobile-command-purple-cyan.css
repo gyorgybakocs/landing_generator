@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@source "/app/resources/templates";
+
+@theme {
+    --color-brand:   #673AB7;
+    --color-accent:  #00BCD4;
+    --color-surface: #ffffff;
+    --color-bg:      #F7F7F9;
+    --color-border:  #ECECF1;
+    --color-text:    #18181C;
+    --color-muted:   #75757E;
+}
+
+@import "./base/mobile-command-purple-cyan/reset.css";
+@import "./base/mobile-command-purple-cyan/core.css";
+
+@import "./colors/mobile-command-purple-cyan/colors.css";
+@import "./shapes/mobile-command-purple-cyan/shapes.css";
+@import "./typography/mobile-command-purple-cyan/typography.css";
+@import "./spacing/mobile-command-purple-cyan/spacing.css";
+
+@import "./components/mobile-command-purple-cyan/buttons.css";
+@import "./components/mobile-command-purple-cyan/badge.css";
+@import "./components/mobile-command-purple-cyan/navbar.css";
+@import "./components/mobile-command-purple-cyan/cards.css";
+@import "./components/mobile-command-purple-cyan/forms.css";
+@import "./components/mobile-command-purple-cyan/accordion.css";
+@import "./components/mobile-command-purple-cyan/sections.css";

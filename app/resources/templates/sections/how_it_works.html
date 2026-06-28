@@ -3,15 +3,15 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="how-it-works">
-    <div class="how-it-works__inner">
+<section class="how-it-works py-24">
+    <div class="how-it-works__inner max-w-7xl mx-auto px-8 text-center">
         {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
         {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
         {% if data.steps %}
-        <ol class="how-it-works__steps">
+        <ol class="how-it-works__steps grid grid-cols-3 gap-12 mt-16 list-none p-0">
             {% for step in data.steps %}
-            <li class="how-it-works__step">
-                <span class="how-it-works__number" aria-hidden="true">{{ loop.index }}</span>
+            <li class="how-it-works__step flex gap-5 items-start text-left">
+                <span class="how-it-works__number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">{{ loop.index }}</span>
                 <div class="how-it-works__step-content">
                     <strong>{{ step.title }}</strong>
                     <p>{{ step.description }}</p>

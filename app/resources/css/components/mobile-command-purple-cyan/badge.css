@@ -1,0 +1,51 @@
+/* COMPONENTS: BADGE */
+
+.badge,
+.nav-pill,
+.feature-label,
+.showcase-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-8);
+    min-height: 38px;
+    padding: var(--space-8) var(--space-20);
+    border-radius: var(--radius-sm);
+    color: var(--color-paper-light);
+    background-color: var(--color-primary-main);
+    font-size: var(--fs-body-md);
+    font-weight: var(--fw-medium);
+    line-height: 1;
+}
+
+.badge-cyan,
+.badge-secondary {
+    background-color: var(--color-secondary-main);
+}
+
+.badge-light {
+    color: var(--color-primary-main);
+    background-color: var(--color-primary-light);
+}
+
+.badge-outline {
+    color: var(--color-primary-main);
+    background-color: transparent;
+    border: 1px solid var(--color-primary-light);
+}
+
+.badge-default {
+    color: var(--color-text-secondary);
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-card);
+}
+
+.badge-brand {
+    color: var(--color-paper-light);
+    background-color: var(--color-primary-main);
+}
+
+.badge-success {
+    color: #2e7d31;
+    background-color: rgba(46, 125, 50, 0.12);
+}

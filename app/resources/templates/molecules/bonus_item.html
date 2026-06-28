@@ -1,0 +1,18 @@
+{% macro render(data, index) %}
+{% if data %}
+<div class="bonus-item">
+    <div class="bonus-item__number">{{ index }}</div>
+    <div class="bonus-item__content">
+        <div class="bonus-item__header">
+            <strong class="bonus-item__title">{{ data.title }}</strong>
+            {% if data.value %}
+            <span class="bonus-item__value">{{ data.value }}</span>
+            {% endif %}
+        </div>
+        {% if data.description %}
+        <p class="bonus-item__description">{{ data.description }}</p>
+        {% endif %}
+    </div>
+</div>
+{% endif %}
+{% endmacro %}

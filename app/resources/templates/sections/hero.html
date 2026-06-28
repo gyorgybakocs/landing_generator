@@ -2,16 +2,22 @@
 {% from "atomic/paragraph.html" import render as render_paragraph %}
 {% from "atomic/button.html" import render as render_button %}
 {% from "atomic/image.html" import render as render_image %}
+{% from "atomic/badge.html" import render as render_badge %}
+{% from "atomic/video.html" import render as render_video %}
 
 {% macro render(data) %}
 {% if data %}
 <section class="hero">
-    <div class="hero__inner">
-        <div class="hero__content">
+    <div class="hero__inner max-w-7xl mx-auto px-8 grid grid-cols-2 gap-16 items-center py-24">
+        <div class="hero__content flex flex-col gap-6">
+            {% if data.eyebrow %}{{ render_badge(data.eyebrow) }}{% endif %}
             {{ render_heading(data.heading) }}
             {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+            {% if data.social_proof %}
+            <p class="hero__social-proof text-sm text-muted">{{ data.social_proof }}</p>
+            {% endif %}
             {% if data.primary_cta or data.secondary_cta %}
-            <div class="hero__actions">
+            <div class="hero__actions flex gap-4 flex-wrap mt-2">
                 {% if data.primary_cta %}{{ render_button(data.primary_cta) }}{% endif %}
                 {% if data.secondary_cta %}{{ render_button(data.secondary_cta) }}{% endif %}
             </div>
@@ -20,10 +26,7 @@
         {% if data.media %}
         <div class="hero__media">
             {% if data.media.type == 'video' %}
-            <div class="hero__video">
-                <iframe src="{{ data.media.src }}" title="{{ data.media.title | default('') }}"
-                    allowfullscreen loading="lazy"></iframe>
-            </div>
+            {{ render_video(data.media) }}
             {% else %}
             {{ render_image(data.media) }}
             {% endif %}

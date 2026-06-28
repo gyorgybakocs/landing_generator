@@ -1,0 +1,29 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
+{% from "atomic/badge.html" import render as render_badge %}
+{% from "molecules/bonus_item.html" import render as render_bonus_item %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="bonuses">
+    <div class="bonuses__inner">
+        {% if data.eyebrow %}{{ render_badge(data.eyebrow) }}{% endif %}
+        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+        {% if data.entries %}
+        <div class="bonuses__list">
+            {% for bonus in data.entries %}
+            {{ render_bonus_item(bonus, loop.index) }}
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% if data.total %}
+        <div class="bonuses__total">
+            <span class="bonuses__total-label">{{ data.total.label | default('Összesen') }}</span>
+            <span class="bonuses__total-value">{{ data.total.value }}</span>
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

@@ -1,0 +1,106 @@
+/* BASE: CORE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    background-color: var(--color-app-bg);
+    color: var(--color-text-primary);
+    font-family: var(--ff-primary);
+    font-size: var(--fs-body-md);
+    font-weight: var(--fw-regular);
+    line-height: var(--lh-body-md);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+body::selection {
+    background-color: var(--color-yellow);
+    color: var(--color-blue-900);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+p {
+    color: var(--color-text-secondary);
+    max-width: 72ch;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--color-text-primary);
+    letter-spacing: -0.02em;
+}
+
+h1 {
+    font-size: var(--fs-display);
+    line-height: var(--lh-display);
+    font-weight: var(--fw-bold);
+}
+
+h2 {
+    font-size: var(--fs-h1);
+    line-height: var(--lh-h1);
+    font-weight: var(--fw-bold);
+}
+
+h3 {
+    font-size: var(--fs-h2);
+    line-height: var(--lh-h2);
+    font-weight: var(--fw-bold);
+}
+
+h4 {
+    font-size: var(--fs-h3);
+    line-height: var(--lh-h3);
+    font-weight: var(--fw-semibold);
+}
+
+.container,
+.navbar__inner,
+.hero__inner,
+.features__inner,
+.how-it-works__inner,
+.pricing__inner,
+.pricing-table__inner,
+.testimonials__inner,
+.logos__inner,
+.gallery__inner,
+.lead-form__inner,
+.countdown-banner__inner,
+.faq__inner,
+.footer__inner {
+    width: min(var(--container-max), calc(100% - (var(--container-padding) * 2)));
+    margin-inline: auto;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}

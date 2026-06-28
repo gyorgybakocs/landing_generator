@@ -1,18 +1,28 @@
 {% from "atomic/heading.html" import render as render_heading %}
 {% from "atomic/paragraph.html" import render as render_paragraph %}
+{% from "atomic/badge.html" import render as render_badge %}
+{% from "atomic/button.html" import render as render_button %}
 {% from "molecules/feature_card.html" import render as render_feature_card %}
 
 {% macro render(data) %}
 {% if data %}
-<section class="features">
-    <div class="features__inner">
-        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
-        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+<section class="features py-24">
+    <div class="features__inner max-w-7xl mx-auto px-8">
+        <div class="text-center mb-16">
+            {% if data.eyebrow %}{{ render_badge(data.eyebrow) }}{% endif %}
+            {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+            {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+        </div>
         {% if data.entries %}
-        <div class="features__grid">
+        <div class="features__grid grid grid-cols-3 gap-8">
             {% for card in data.entries %}
             {{ render_feature_card(card) }}
             {% endfor %}
+        </div>
+        {% endif %}
+        {% if data.cta %}
+        <div class="features__cta flex justify-center mt-12">
+            {{ render_button(data.cta) }}
         </div>
         {% endif %}
     </div>

@@ -1,9 +1,18 @@
 {% macro render(data) %}
 {% if data %}
+{% set el = data.element | default('a') %}
+{% if el == 'button' %}
+<button type="{{ data.type | default('submit') }}"
+        class="btn btn-{{ data.style | default('primary') }}"
+        {% if data.disabled | default(false) %}disabled{% endif %}>
+    {{ data.text }}
+</button>
+{% else %}
 <a href="{{ data.url }}"
    class="btn btn-{{ data.style | default('primary') }}"
    {% if data.target == '_blank' %}target="_blank" rel="noopener noreferrer"{% endif %}>
     {{ data.text }}
 </a>
+{% endif %}
 {% endif %}
 {% endmacro %}

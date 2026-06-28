@@ -1,233 +1,333 @@
 {
   "page_config": {
-    "title": "SaaS Termékünk Landing Page",
-    "description": "Automatizáld a munkafolyamataidat beépített AI asszisztensünkkel.",
+    "title": "KönyvSztar AI — eBook írva és tervezve €27-ért",
+    "description": "Készíts profi eBook-ot 2 perc alatt AI segítségével. Írás és dizájn nélkül. Egyszeri fizetés, élethosszig.",
     "lang": "hu",
     "inline_assets": true
   },
   "sections": [
     {
       "type": "hero",
-      "heading": {
-        "text": "Automatizáld a munkafolyamataidat",
-        "tag": "h1"
-      },
+      "eyebrow": { "text": "Lifetime ajánlat — csak korlátozott ideig!", "style": "brand" },
+      "heading": { "text": "Profi eBook-od megírva és megtervezve 2 perc alatt — anélkül, hogy egyetlen szót le kellene írnod", "tag": "h1" },
       "subheading": {
-        "text": "Spórolj meg heti 10 órát a beépített AI asszisztensünkkel."
+        "text": "Válaszolj néhány kérdésre. A beépített AI (SzóMester™) megírja a vázlatot pontosan a te hangodban — aztán 100+ sablon megtervezi. Írástudás nem kell. Dizájn nem kell. Havi előfizetés nem kell."
       },
-      "primary_cta": {
-        "text": "Kezdd el ingyen",
-        "url": "/register",
-        "style": "primary"
-      },
-      "secondary_cta": {
-        "text": "Demó megtekintése",
-        "url": "#demo",
-        "style": "secondary"
-      },
+      "social_proof": "A világ vezető eBook-készítő platformja — 450 000+ szerzőnek segítettünk már",
+      "primary_cta": { "text": "Élethosszig szóló hozzáférés — €27", "url": "#offer", "style": "primary" },
+      "secondary_cta": { "text": "Megnézem hogyan működik", "url": "#how", "style": "secondary" },
       "media": {
-        "type": "image",
-        "src": "assets/hero.svg",
-        "alt": "Dashboard mockup",
-        "lazy": false
+        "type": "video",
+        "src": "https://www.youtube.com/embed/dYuWqNMtQaY",
+        "title": "KönyvSztar AI bemutató"
       }
     },
     {
-      "type": "logos",
-      "heading": {
-        "text": "Már több mint 500 cég bízik bennünk",
-        "tag": "h3"
-      },
+      "type": "stats",
       "entries": [
-        { "src": "assets/logos/acme.svg", "alt": "Acme Corp" },
-        { "src": "assets/logos/globex.svg", "alt": "Globex" },
-        { "src": "assets/logos/initech.svg", "alt": "Initech" },
-        { "src": "assets/logos/umbrella.svg", "alt": "Umbrella" }
+        { "value": "450 000", "suffix": "+", "label": "elégedett szerző", "sublabel": "világszerte", "animated": false },
+        { "value": "1,9M", "suffix": "+", "label": "kiadott eBook", "sublabel": "platformunkon", "animated": false },
+        { "value": "83", "label": "ország", "sublabel": "ahol használják", "animated": false },
+        { "value": "40 000", "suffix": "+", "label": "tagú közösség", "sublabel": "privát csoportban", "animated": false }
       ]
     },
     {
+      "type": "logos",
+      "heading": { "text": "Megbíznak bennünk", "tag": "h3" },
+      "entries": [
+        { "src": "logos/acme.svg", "alt": "Acme Corp" },
+        { "src": "logos/globex.svg", "alt": "Globex" },
+        { "src": "logos/initech.svg", "alt": "Initech" },
+        { "src": "logos/umbrella.svg", "alt": "Umbrella" }
+      ]
+    },
+    {
+      "type": "fit_qualifier",
+      "heading": { "text": "Két dolog akadályoz meg szinte mindenkit abban, hogy eBook-ot készítsen.", "tag": "h2" },
+      "subheading": { "text": "Megoldjuk mindkettőt." },
+      "yes": {
+        "heading": "Neked való, ha...",
+        "entries": [
+          "Van tudásod amit meg akarsz osztani, de nem tudod hogyan kezdj neki",
+          "Volt már vázlatod, de sosem lett belőle kész könyv",
+          "Szeretnél lead magnetet, de nincs időd megírni",
+          "Coach, tanácsadó vagy szakértő vagy aki passzív bevételt akar",
+          "Egyszer akarsz fizetni és örökre használni"
+        ]
+      },
+      "no": {
+        "heading": "Nem neked való, ha...",
+        "entries": [
+          "Kész bestsellert vársz azonnali Amazon-sikerrel",
+          "Nem vagy hajlandó 10 percet szánni a beállításra",
+          "Teljesen egyedi, manuálisan szerkesztett dizájnt keresel"
+        ]
+      }
+    },
+    {
       "type": "features",
-      "heading": {
-        "text": "Minden amit egy modern csapatnak kell",
-        "tag": "h2"
-      },
-      "subheading": {
-        "text": "Egy platformon, beállítás nélkül."
-      },
+      "eyebrow": { "text": "Minden egyben", "style": "default" },
+      "heading": { "text": "Minden amit egy profi eBook-hoz kell — egyetlen platformon", "tag": "h2" },
+      "subheading": { "text": "Beállítás nélkül, azonnal." },
       "entries": [
         {
-          "icon": { "svg": "<svg viewBox='0 0 24 24'><path d='M12 2L2 7l10 5 10-5-10-5z'/></svg>" },
-          "heading": { "text": "AI automatizáció", "tag": "h3" },
-          "paragraph": { "text": "Ismétlődő feladatok automatikus elvégzése gépi tanulással." }
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>" },
+          "eyebrow": "AI szövegírás",
+          "heading": { "text": "SzóMester™ AI — a te hangodban ír", "tag": "h3" },
+          "paragraph": { "text": "Válaszolj néhány kérdésre, és az AI megírja a teljes fejezetet pontosan úgy, ahogy te fogalmaznád." },
+          "link": { "text": "Tudj meg többet →", "url": "#" }
         },
         {
-          "icon": { "svg": "<svg viewBox='0 0 24 24'><circle cx='12' cy='12' r='10'/></svg>" },
-          "heading": { "text": "Valós idejű analitika", "tag": "h3" },
-          "paragraph": { "text": "Élő dashboardok és riportok egy kattintással." }
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><rect x='3' y='3' width='18' height='18' rx='2'/><path d='M3 9h18M9 21V9'/></svg>" },
+          "eyebrow": "100+ sablon",
+          "heading": { "text": "Professzionális sablonok minden témához", "tag": "h3" },
+          "paragraph": { "text": "Drag-and-drop szerkesztővel személyre szabható, majd egy kattintással PDF, flipbook vagy webes verzióba exportálható." }
         },
         {
-          "icon": { "svg": "<svg viewBox='0 0 24 24'><rect x='3' y='3' width='18' height='18' rx='2'/></svg>" },
-          "heading": { "text": "Csapat kollaboráció", "tag": "h3" },
-          "paragraph": { "text": "Megosztott munkaterületek és jogosultságkezelés." }
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><path d='M8 12h8M12 8v8'/></svg>" },
+          "eyebrow": "Képek milliói",
+          "heading": { "text": "Beépített jogdíjmentes képtár", "tag": "h3" },
+          "paragraph": { "text": "Unsplash és Pixabay keresés közvetlenül az appból, saját média könyvtárral — Photoshop nem kell." }
+        },
+        {
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polyline points='23 6 13.5 15.5 8.5 10.5 1 18'/><polyline points='17 6 23 6 23 12'/></svg>" },
+          "eyebrow": "Animált flipbook",
+          "heading": { "text": "Interaktív flipbook egy kattintással", "tag": "h3" },
+          "paragraph": { "text": "Változtasd PDF-edet interaktív, mobilbarát flipbookká. Védett letöltés ellen, könnyen megosztható." }
+        },
+        {
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/><polyline points='14 2 14 8 20 8'/></svg>" },
+          "eyebrow": "Import",
+          "heading": { "text": "Importálj meglévő tartalmakat", "tag": "h3" },
+          "paragraph": { "text": "Word, Google Docs, PDF, vagy bármely weboldal URL-je — a KönyvSztar mindenből eBook-ot csinál." }
+        },
+        {
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7'/><path d='M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z'/></svg>" },
+          "eyebrow": "Élethosszig szerkeszthető",
+          "heading": { "text": "Szerkeszd és publikáld újra bármikor", "tag": "h3" },
+          "paragraph": { "text": "A tartalmad teljesen szerkeszthető marad. Frissíts egy fejezetet, exportáld újra — korlátlan alkalommal, örökre." },
+          "list": ["Korlátlan PDF projekt", "Automatikus tartalomjegyzék", "900 Google font"]
         }
       ]
     },
     {
       "type": "how_it_works",
-      "heading": {
-        "text": "Három lépés az eredményhez",
-        "tag": "h2"
-      },
+      "heading": { "text": "4 lépés a kész eBook-ig", "tag": "h2" },
+      "subheading": { "text": "Az egész folyamat kevesebb mint 2 perc." },
       "steps": [
         {
-          "title": "Regisztrálj",
-          "description": "Hozz létre egy fiókot 30 másodperc alatt, kártya nem szükséges."
+          "title": "Válaszolj néhány kérdésre",
+          "description": "Add meg a témát, a célközönséget, a hangnemet. Nincs üres lap, nincs prompt engineering. Van már meglévő tartalmad? Importáld Word-ből, Google Docs-ból, PDF-ből vagy URL-ről."
         },
         {
-          "title": "Csatlakoztasd az eszközeidet",
-          "description": "Integráld meglévő rendszereidet egy kattintással."
+          "title": "Hagyd jóvá a vázlatot és a címet",
+          "description": "A SzóMester™ a te erősségeid köré szervezi a könyvet, majd az erős cím-formulák alapján javaslatokat ad — mert a cím akár 80%-ban meghatározza a sikerét. Bármit módosíthatsz másodpercek alatt."
         },
         {
-          "title": "Élvezd az eredményt",
-          "description": "Az AI azonnal munkába lép és elkezdi optimalizálni a folyamataidat."
+          "title": "Megkapod a teljes kéziratatot azonnal",
+          "description": "Minden fejezet, a te hangodban megírva. Adj hozzá saját sztorikat, generáld újra amit nem szeretsz, szúrj be képeket a beépített könyvtárból."
+        },
+        {
+          "title": "Tervezd meg és publikáld egy kattintással",
+          "description": "Válassz 100+ profi sablon közül, szabj testre drag-and-drop-pal, majd exportáld PDF-ként, flipbookként vagy ágyazd be a weboldaladba. Értékesítsd, oszd meg, vagy gyűjts vele feliratkozókat."
         }
+      ]
+    },
+    {
+      "type": "gallery_screenshots",
+      "heading": { "text": "100+ profi sablon — minden témához", "tag": "h2" },
+      "layout": "grid",
+      "entries": [
+        { "src": "hero.svg", "alt": "Business sablon" },
+        { "src": "hero.svg", "alt": "Coach sablon" },
+        { "src": "hero.svg", "alt": "Recept sablon" }
       ]
     },
     {
       "type": "testimonials",
-      "heading": {
-        "text": "Amit ügyfeleink mondanak",
-        "tag": "h2"
-      },
+      "heading": { "text": "Ők már elkészítették az eBook-jukat", "tag": "h2" },
+      "subheading": { "text": "Valódi vásárlók, valódi eredmények." },
       "entries": [
         {
-          "quote": { "text": "Ez az eszköz megváltoztatta, ahogy csapatunk dolgozik. 40%-kal csökkentette az adminisztrációs terhünket." },
-          "avatar": { "src": "assets/avatars/kovacs.svg", "alt": "Kovács Péter" },
+          "rating": { "score": 5 },
+          "quote": { "text": "Fizettem a €27-et, választottam egy témát, 2 óra alatt elkészítettem az eBook-ot, és feltöltöttem Amazonra. Egyszerű folyamat — nagyon elégedett vagyok!" },
+          "avatar": { "src": "avatars/kovacs.svg", "alt": "Kovács Péter" },
           "name": { "text": "Kovács Péter", "tag": "h4" },
-          "position": "CTO, TechStart Kft."
+          "position": "Kindle kiadó",
+          "company": "Hitelesített vásárló"
         },
         {
-          "quote": { "text": "Az onboarding 10 perc volt, és azonnal láttuk a különbséget. Egyszerűen zseniális." },
-          "avatar": { "src": "assets/avatars/nagy.svg", "alt": "Nagy Anna" },
+          "rating": { "score": 5 },
+          "quote": { "text": "Néhány napja vettem a €27-es csomagot és az értéke exponenciálisan meghaladja az árat. Már 3 PDF eBook-ot készítettem — nagyon intuitív, és a közösség is fantasztikusan támogató." },
+          "avatar": { "src": "avatars/nagy.svg", "alt": "Nagy Anna" },
           "name": { "text": "Nagy Anna", "tag": "h4" },
-          "position": "Founder, GrowthLab"
+          "position": "Első könyves szerző",
+          "company": "Hitelesített vásárló"
+        },
+        {
+          "rating": { "score": 5 },
+          "quote": { "text": "4 nap alatt elkészítettem az első könyvemet. 50+ éves holistikus életvezetési tanácsadóként csodálatos élmény volt — az eBook gyönyörű és azonnal publikálható!" },
+          "name": { "text": "Dr. Molnár Éva", "tag": "h4" },
+          "position": "Holistikus életvezetési tanácsadó",
+          "company": "Hitelesített vásárló"
         }
       ]
     },
     {
+      "type": "bonuses",
+      "eyebrow": { "text": "Csak ehhez az ajánlathoz", "style": "brand" },
+      "heading": { "text": "5 exkluzív bónusz — ingyen jár hozzá", "tag": "h2" },
+      "subheading": { "text": "Az ajánlat értéke önmagában több mint €1 000 — te €27-et fizetsz érte." },
+      "entries": [
+        {
+          "title": "Kereskedelmi licenc",
+          "value": "€497 értékű",
+          "description": "Készíts eBook-okat ügyfeleid számára és értékesítsd őket — teljes joggal."
+        },
+        {
+          "title": "Heti élő coaching hívások",
+          "value": "€197/hó értékű",
+          "description": "Élő Q&A a csapattal minden héten — kérdezz, tanulj, fejlődj."
+        },
+        {
+          "title": "Szerző weboldal útmutató",
+          "value": "€250 értékű",
+          "description": "Lépésről lépésre: hogyan építs profi szerzői weboldalt és szerezz olvasókat."
+        },
+        {
+          "title": "Tartalom marketing eBook",
+          "value": "€47 értékű",
+          "description": "Hogyan forgasd a tartalmadat vásárlókká — bevált rendszer."
+        },
+        {
+          "title": "Privát közösség — 40 000+ tag",
+          "value": "€97/hó értékű",
+          "description": "Csatlakozz a világ legnagyobb eBook-írói közösségéhez. Tippek, visszajelzések, inspiráció."
+        }
+      ],
+      "total": {
+        "label": "Összesen €1 088+ értékű bónusz — mind ingyenes",
+        "value": "€0"
+      }
+    },
+    {
       "type": "pricing_table",
-      "heading": {
-        "text": "Átlátható árak, rejtett díjak nélkül",
-        "tag": "h2"
-      },
-      "toggle": {
-        "monthly_label": "Havi",
-        "annual_label": "Éves",
-        "annual_badge": "-20%"
-      },
+      "heading": { "text": "KönyvSztar AI — élethosszig szóló hozzáférés", "tag": "h2" },
+      "subheading": { "text": "Fizess egyszer. Használd örökre. Nincs előfizetés." },
       "entries": [
         {
           "heading": { "text": "Starter", "tag": "h3" },
           "price": "Ingyenes",
-          "features": ["5 projekt", "2 felhasználó", "Email support"],
-          "cta": { "text": "Kezdd el", "url": "/register", "style": "secondary" }
+          "features": ["3 eBook projekt", "5 AI generálás/hó", "10 sablon"],
+          "cta": { "text": "Kipróbálom ingyen", "url": "/register", "style": "secondary" }
         },
         {
-          "heading": { "text": "Pro", "tag": "h3" },
-          "badge": { "text": "Legnépszerűbb", "style": "brand" },
-          "price": "$29 / hó",
-          "period": "felhasználónként",
+          "heading": { "text": "Lifetime Deal", "tag": "h3" },
+          "badge": { "text": "Legjobb érték", "style": "brand" },
+          "original_price": "€324/év",
+          "price": "€27",
+          "note": "egyszeri fizetés, örökre",
           "featured": true,
-          "features": ["Korlátlan projekt", "10 felhasználó", "24/7 support", "AI funkciók"],
-          "cta": { "text": "Vásárlás most", "url": "/checkout/pro", "style": "primary" }
+          "features": [
+            "Korlátlan PDF projekt és eBook",
+            "SzóMester™ AI (kreditek benne)",
+            "100+ profi sablon",
+            "Import: Word, PDF, URL, Google Docs",
+            "Animált flipbook (10 egyszerre)",
+            "Beépített képszerkesztő",
+            "900 Google font",
+            "Mind az 5 bónusz (€1 088+ értékű)",
+            "Örökös frissítések",
+            "24/7 chat support"
+          ],
+          "cta": { "text": "Élethosszig szóló hozzáférés — €27", "url": "#offer", "style": "primary" }
         },
         {
-          "heading": { "text": "Enterprise", "tag": "h3" },
+          "heading": { "text": "Csapat", "tag": "h3" },
           "price": "Egyedi",
-          "features": ["Korlátlan minden", "SSO / SAML", "Dedikált account manager"],
+          "features": ["Minden ami Lifetime-ban", "5-20 felhasználó", "Dedikált support"],
           "cta": { "text": "Kapcsolatfelvétel", "url": "/contact", "style": "secondary" }
         }
       ]
     },
     {
+      "type": "guarantee_block",
+      "seal_text": "30 nap",
+      "seal_label": "Garancia",
+      "heading": { "text": "Próbálj ki mindent 30 napig. Ha nem tetszik, visszaadjuk a pénzed.", "tag": "h2" },
+      "text": { "text": "Használd az AI-t, fedezd fel a sablonokat, csatlakozz egy coaching híváshoz, töltsd le az eBook-odat. Ha bármilyen okból nem megfelelő, csak jelezd és visszautaljuk a befizetett összeget — kérdések nélkül, stressz nélkül, nyomás nélkül." },
+      "days": 30,
+      "cta": { "text": "Igen, kipróbálom kockázat nélkül", "url": "#offer", "style": "primary" }
+    },
+    {
       "type": "faq",
-      "heading": {
-        "text": "Gyakori kérdések",
-        "tag": "h2"
-      },
+      "heading": { "text": "Gyakori kérdések", "tag": "h2" },
+      "subheading": { "text": "Mindent megválaszolunk." },
       "entries": [
         {
-          "question": "Kell hitelkártya a regisztrációhoz?",
-          "answer": { "text": "Nem, az ingyenes csomag kártya nélkül elérhető." }
+          "question": "Kié a szerzői jog az általam készített eBook-okhoz?",
+          "answer": { "text": "Teljesen a tied. Amit a KönyvSztar AI-val létrehozol, az a te szellemi tulajdonod — felhasználhatod, értékesítheted, átadhatod ügyfélnek." }
         },
         {
-          "question": "Bármikor lemondhatom az előfizetésemet?",
-          "answer": { "text": "Igen, bármikor, kötöttség nélkül. Azonnal hatályos." }
+          "question": "Ez tényleg egyszeri fizetés?",
+          "answer": { "text": "Igen. €27-et fizetsz egyszer és örökre hozzáférsz — beleértve az összes jövőbeli frissítést is. Nincs havi díj, nincs meglepetés számla." }
         },
         {
-          "question": "Milyen integrációk érhetők el?",
-          "answer": { "text": "Slack, Google Workspace, Zapier, HubSpot és még 50+ eszköz." }
+          "question": "Kell AI krediteket vásárolnom a SzóMester™ használatához?",
+          "answer": { "text": "Nem. Az Lifetime csomagban AI kreditek is benne vannak. Minden generálás, újraírás és fejezet a kreditkeretből megy — neked csak alkotni kell." }
+        },
+        {
+          "question": "Hány eBook-ot készíthetek?",
+          "answer": { "text": "Korlátlan számút. A Lifetime csomag korlátlan PDF projektet és exportálást tartalmaz — nincs mennyiségi határ." }
+        },
+        {
+          "question": "Kell hozzá valamilyen szerkesztői vagy technikai tudás?",
+          "answer": { "text": "Egyáltalán nem. Ha tudsz kérdésekre válaszolni és kattintani, máris tudsz eBook-ot készíteni a KönyvSztar AI-val." }
+        },
+        {
+          "question": "Frissíthetem az eBook-omat a publikálás után?",
+          "answer": { "text": "Igen, korlátlan alkalommal. A tartalmad teljesen szerkeszthető marad — frissíts, exportálj újra, publikálj újra bármikor." }
+        },
+        {
+          "question": "Mi van, ha elakadok?",
+          "answer": { "text": "24/7 élő chat support vár rád az appban (valódi emberek), plusz heti live coaching hívásokhoz is hozzáférsz a bónusz részeként." }
+        },
+        {
+          "question": "Mi van, ha mégsem nekem való?",
+          "answer": { "text": "30 nap visszatérítési garancia — kérdések nélkül. Próbáld ki, ha nem tetszik, visszaadjuk az összeget." }
         }
       ]
     },
     {
       "type": "lead_capture_form",
-      "heading": {
-        "text": "Próbáld ki ingyen 14 napig",
-        "tag": "h2"
-      },
-      "subheading": {
-        "text": "Nem kell kártya. Nem kell telepítés."
-      },
-      "action": "/api/register",
+      "heading": { "text": "Maradj értesülve — ingyenes tippek eBook szerzőknek", "tag": "h2" },
+      "subheading": { "text": "Hetente egy email. Semmi spam. Bármikor leiratkozhatsz." },
+      "action": "/api/subscribe",
       "method": "post",
       "fields": [
-        {
-          "label": "Neved",
-          "name": "name",
-          "type": "text",
-          "placeholder": "Pl. Kovács Péter",
-          "required": true
-        },
-        {
-          "label": "Munkahelyi email",
-          "name": "email",
-          "type": "email",
-          "placeholder": "pelda@ceg.hu",
-          "required": true
-        }
+        { "label": "Neved", "name": "name", "type": "text", "placeholder": "Pl. Kovács Péter", "required": true },
+        { "label": "Email címed", "name": "email", "type": "email", "placeholder": "peter@pelda.hu", "required": true }
       ],
-      "submit": {
-        "text": "Ingyenes próba indítása",
-        "url": "#",
-        "style": "primary"
-      }
+      "submit": { "text": "Feliratkozom — ingyen", "style": "primary" }
     },
     {
       "type": "countdown_banner",
-      "text": "Az alapítói ajánlat csak korlátozott ideig érhető el!",
+      "text": "Az élethosszig szóló ajánlat korlátozott ideig elérhető!",
       "deadline": "2026-12-31T23:59:59",
-      "cta": {
-        "text": "Használd ki most",
-        "url": "/register",
-        "style": "primary"
-      }
+      "labels": { "days": "nap", "hours": "óra", "minutes": "perc", "seconds": "mp" },
+      "cta": { "text": "Igen, kérem a Lifetime hozzáférést — €27", "url": "#offer", "style": "primary" }
     },
     {
       "type": "footer",
-      "logo": {
-        "src": "assets/logo.svg",
-        "alt": "Cégünk logója"
-      },
-      "logo": { "src": "assets/logo.svg", "alt": "SaaSApp" },
-      "copyright": "© 2026 SaaS Termékünk. Minden jog fenntartva.",
+      "logo": { "src": "logo.svg", "alt": "KönyvSztar AI" },
+      "copyright": "© 2026 KönyvSztar AI — PageOneCreative Kft. Minden jog fenntartva.",
       "link_groups": [
         {
           "title": "Termék",
           "links": [
             { "text": "Funkciók", "url": "#features" },
             { "text": "Árak", "url": "#pricing" },
-            { "text": "Changelog", "url": "/changelog" }
+            { "text": "Sablonok", "url": "/templates" }
           ]
         },
         {
@@ -235,29 +335,36 @@
           "links": [
             { "text": "Rólunk", "url": "/about" },
             { "text": "Blog", "url": "/blog" },
-            { "text": "Karrier", "url": "/jobs" }
+            { "text": "Support", "url": "/support" }
           ]
         },
         {
           "title": "Jogi",
           "links": [
+            { "text": "ÁSZF", "url": "/terms" },
             { "text": "Adatvédelem", "url": "/privacy" },
-            { "text": "ÁSZF", "url": "/terms" }
+            { "text": "Cookie", "url": "/cookies" }
           ]
         }
       ],
       "social": [
         {
-          "label": "LinkedIn",
-          "url": "https://linkedin.com/company/saas",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=dYuWqNMtQaY",
           "target": "_blank",
-          "icon": { "svg": "<svg viewBox='0 0 24 24'><path d='M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z'/><rect x='2' y='9' width='4' height='12'/><circle cx='4' cy='4' r='2'/></svg>" }
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.97C5.12 20 12 20 12 20s6.88 0 8.59-.45a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z'/><polygon points='9.75 15.02 15.5 12 9.75 8.98 9.75 15.02'/></svg>" }
         },
         {
-          "label": "Twitter / X",
-          "url": "https://twitter.com/saas",
+          "label": "Facebook",
+          "url": "https://facebook.com",
           "target": "_blank",
-          "icon": { "svg": "<svg viewBox='0 0 24 24'><path d='M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z'/></svg>" }
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z'/></svg>" }
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com",
+          "target": "_blank",
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z'/><rect x='2' y='9' width='4' height='12'/><circle cx='4' cy='4' r='2'/></svg>" }
         }
       ]
     }

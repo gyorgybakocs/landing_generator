@@ -1,0 +1,10 @@
+{% macro render(data) %}
+{% if data %}
+{% set score = data.score | default(5) %}
+<span class="rating" aria-label="{{ score }} / {{ data.max | default(5) }} csillag">
+    {%- for i in range(data.max | default(5)) -%}
+        <span aria-hidden="true">{{ '★' if i < score else '☆' }}</span>
+    {%- endfor -%}
+</span>
+{% endif %}
+{% endmacro %}

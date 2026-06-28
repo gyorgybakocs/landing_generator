@@ -1,0 +1,43 @@
+/* SPACING: MOBILE COMMAND PURPLE CYAN */
+
+:root {
+    --container-max: 1440px;
+    --page-gutter: clamp(20px, 5vw, 96px);
+
+    --space-2: 2px;
+    --space-4: 4px;
+    --space-6: 6px;
+    --space-8: 8px;
+    --space-10: 10px;
+    --space-12: 12px;
+    --space-14: 14px;
+    --space-16: 16px;
+    --space-20: 20px;
+    --space-24: 24px;
+    --space-28: 28px;
+    --space-32: 32px;
+    --space-36: 36px;
+    --space-40: 40px;
+    --space-48: 48px;
+    --space-56: 56px;
+    --space-64: 64px;
+    --space-72: 72px;
+    --space-80: 80px;
+    --space-96: 96px;
+    --space-112: 112px;
+    --space-128: 128px;
+    --space-144: 144px;
+    --space-168: 168px;
+    --space-192: 192px;
+    --space-224: 224px;
+
+    --section-padding-y: clamp(96px, 9vw, 168px);
+    --section-padding-y-sm: clamp(72px, 7vw, 120px);
+    --hero-padding-top: clamp(120px, 10vw, 190px);
+    --hero-padding-bottom: clamp(96px, 9vw, 170px);
+
+    --field-padding-y: clamp(18px, 1.5vw, 28px);
+    --field-padding-x: clamp(24px, 2.6vw, 44px);
+    --button-padding-y: clamp(14px, 1.2vw, 20px);
+    --button-padding-x: clamp(28px, 2.5vw, 46px);
+}

@@ -22,6 +22,10 @@ class AppConfig:
         return Path(self._cfg['paths']['templates_dir'])
 
     @property
+    def images_dir(self) -> Path:
+        return Path(self._cfg['paths']['images_dir'])
+
+    @property
     def css_dir(self) -> Path:
         return Path(self._cfg['paths']['css_dir'])
 
@@ -48,6 +52,10 @@ class AppConfig:
     @property
     def minify(self) -> bool:
         return self._cfg['build'].getboolean('minify')
+
+    @property
+    def tailwind_binary(self) -> str:
+        return self._cfg['build']['tailwind_binary']
 
     @property
     def logs_dir(self) -> Path:

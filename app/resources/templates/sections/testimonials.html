@@ -1,13 +1,17 @@
 {% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
 {% from "molecules/testimonial_card.html" import render as render_testimonial_card %}
 
 {% macro render(data) %}
 {% if data %}
-<section class="testimonials">
-    <div class="testimonials__inner">
-        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+<section class="testimonials py-24">
+    <div class="testimonials__inner max-w-7xl mx-auto px-8">
+        <div class="text-center mb-16">
+            {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
+            {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
+        </div>
         {% if data.entries %}
-        <div class="testimonials__grid">
+        <div class="testimonials__grid grid grid-cols-2 gap-8">
             {% for card in data.entries %}
             {{ render_testimonial_card(card) }}
             {% endfor %}
