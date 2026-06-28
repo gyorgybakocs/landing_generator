@@ -5,15 +5,14 @@
 {% macro render(data) %}
 {% if data %}
 <section class="lead-form py-24">
-    <div class="lead-form__inner max-w-2xl mx-auto px-8 text-center">
-        {% if data.heading %}{{ render_heading(data.heading) }}{% endif %}
-        {% if data.subheading %}{{ render_paragraph(data.subheading) }}{% endif %}
-        <form class="lead-form__form mt-10 text-left"
-              action="{{ data.action | default('#') }}"
-              method="{{ data.method | default('post') }}"
-              novalidate>
+    <div class="lead-form-inner max-w-2xl mx-auto px-8 text-center">
+        <div class="section-header">
+            {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
+            {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
+        </div>
+        <form class="lead-form-form mt-10 text-left" action="{{ data.action | default('#') }}" method="{{ data.method | default('post') }}" novalidate>
             {% if data.fields %}
-            <div class="lead-form__fields grid grid-cols-2 gap-4 mb-6">
+            <div class="lead-form-fields form-grid-2 grid grid-cols-2 gap-4 mb-6">
                 {% for field in data.fields %}
                 {{ render_form_field(field) }}
                 {% endfor %}
