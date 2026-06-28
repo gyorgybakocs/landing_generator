@@ -5,13 +5,13 @@
 {% macro render(data) %}
 {% if data %}
 <header class="navbar">
-    <div class="navbar-inner max-w-7xl mx-auto px-8 flex items-center justify-between gap-8 h-16">
-        <a href="{{ data.logo.url | default('/') }}" class="navbar-logo flex items-center shrink-0">
+    <div class="navbar-inner">
+        <a href="{{ data.logo.url | default('/') }}" class="navbar-logo">
             {{ render_image(data.logo.image) }}
         </a>
         {% if data.nav_items %}
         <nav class="navbar-nav" aria-label="Main navigation">
-            <ul class="navbar-list flex list-none gap-1 p-0">
+            <ul class="navbar-list">
                 {% for item in data.nav_items %}
                 {{ render_nav_item(item) }}
                 {% endfor %}
@@ -19,11 +19,11 @@
         </nav>
         {% endif %}
         {% if data.cta %}
-        <div class="navbar-cta shrink-0">
+        <div class="navbar-cta">
             {{ render_button(data.cta) }}
         </div>
         {% endif %}
-        <button class="navbar-burger hidden flex-col justify-center gap-1.5 p-2" aria-label="Toggle menu" aria-expanded="false" data-nav-toggle>
+        <button class="navbar-burger" aria-label="Toggle menu" aria-expanded="false" data-nav-toggle>
             <span></span><span></span><span></span>
         </button>
     </div>
