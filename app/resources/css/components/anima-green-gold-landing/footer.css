@@ -1,0 +1,24 @@
+/* THEME COMPONENT: FOOTER */
+
+.footer-brand,
+.footer-group {
+    display: grid;
+    gap: var(--space-16, 16px);
+}
+
+.footer-copyright {
+    color: var(--color-footer-text, #ffffff);
+    opacity: 0.78;
+    font-size: var(--fs-body-sm, 0.875rem);
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-48, 48px);
+}
+
+.footer-group-title {
+    color: var(--color-footer-text, #ffffff);
+    font-weight: var(--fw-semibold, 600);
+}
