@@ -1,26 +1,21 @@
 @import "tailwindcss";
-
 @source "/app/resources/templates";
-
 @theme {
-    --color-brand:   #4F9CF9;
-    --color-accent:  #FFD166;
+    --color-brand: #4F9CF9;
+    --color-accent: #FFD166;
     --color-surface: #ffffff;
-    --color-bg:      #F7FAFF;
-    --color-border:  #E7EEF8;
-    --color-text:    #212529;
-    --color-muted:   #5C6673;
-    --color-dark:    #043873;
+    --color-bg: #F7FAFF;
+    --color-border: #E7EEF8;
+    --color-text: #212529;
+    --color-muted: #5C6673;
+    --color-dark: #043873;
 }
-
 @import "./base/whitepace-productivity-blue/reset.css";
 @import "./base/whitepace-productivity-blue/core.css";
-
 @import "./colors/whitepace-productivity-blue/colors.css";
 @import "./shapes/whitepace-productivity-blue/shapes.css";
 @import "./typography/whitepace-productivity-blue/typography.css";
 @import "./spacing/whitepace-productivity-blue/spacing.css";
-
 @import "./components/whitepace-productivity-blue/buttons.css";
 @import "./components/whitepace-productivity-blue/badge.css";
 @import "./components/whitepace-productivity-blue/navbar.css";
@@ -28,3 +23,6 @@
 @import "./components/whitepace-productivity-blue/forms.css";
 @import "./components/whitepace-productivity-blue/accordion.css";
 @import "./components/whitepace-productivity-blue/sections.css";
+@import "./components/whitepace-productivity-blue/pricing.css";
+@import "./components/whitepace-productivity-blue/media.css";
+@import "./components/whitepace-productivity-blue/footer.css";
