@@ -6,13 +6,13 @@
 {% macro render(data) %}
 {% if data %}
 <section class="instructor-profiles py-24">
-    <div class="instructor-profiles-inner section-inner">
-        <div class="section-header">
+    <div class="instructor-profiles-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
         {% if data.entries %}
-        <div class="instructor-profiles-grid">
+        <div class="instructor-profiles-grid grid grid-cols-3 gap-8">
             {% for instructor in data.entries %}
             <div class="instructor-card">
                 {% if instructor.photo %}<div class="instructor-photo">{{ render_image(instructor.photo) }}</div>{% endif %}

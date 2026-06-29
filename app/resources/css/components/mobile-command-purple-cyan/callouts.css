@@ -1,0 +1,131 @@
+/* MOBILE COMMAND PURPLE CYAN: CALLOUTS */
+
+/* Quote block — vastagabb cyan border, techy megjelenés */
+
+.quote-block {
+    margin: 0;
+    padding: var(--space-5) var(--space-6);
+    border-left: 5px solid var(--color-accent);
+    background: var(--color-bg);
+    border-radius: 0 var(--radius-card) var(--radius-card) 0;
+}
+
+.quote-block--accent {
+    border-left-color: var(--color-brand);
+}
+
+.quote-block-text {
+    font-style: italic;
+    color: var(--color-text);
+    line-height: var(--leading-body);
+    font-size: var(--text-body-lg);
+}
+
+.quote-block-cite {
+    display: block;
+    margin-top: var(--space-3);
+    font-size: var(--text-body-sm);
+    color: var(--color-text-muted);
+    font-style: normal;
+}
+
+/* Quotes section */
+
+.quotes {
+    background: var(--color-bg);
+}
+
+.quotes-list {
+    display: grid;
+    gap: var(--space-4);
+    max-width: var(--container-narrow);
+    margin-inline: auto;
+}
+
+/* Example block — erős árnyék, karakteres */
+
+.example-block {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: var(--space-6);
+    display: grid;
+    gap: var(--space-4);
+    box-shadow: var(--shadow-card);
+}
+
+.example-label {
+    font-size: var(--text-body-xs);
+    font-weight: var(--font-weight-semibold);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    color: var(--color-accent);
+}
+
+.example-sentence {
+    font-size: var(--text-h3);
+    font-weight: var(--font-weight-bold);
+    font-style: italic;
+    color: var(--color-text);
+    line-height: var(--leading-title);
+}
+
+.example-analysis {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: var(--space-2);
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--space-4);
+}
+
+.example-analysis-item {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-3);
+}
+
+/* Cyan hátterű tag — techy, bold */
+.example-tag {
+    font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+    font-size: var(--text-body-sm);
+    background: var(--color-accent);
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius-md);
+    padding: 0.1em 0.5em;
+    color: #ffffff;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.example-desc {
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+}
+
+.example-note {
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--space-3);
+    margin: 0;
+}
+
+/* Examples section */
+
+.examples {
+    background: var(--color-bg);
+}
+
+.examples-grid {
+    display: grid;
+    gap: var(--grid-gap);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 900px) {
+    .examples-grid {
+        grid-template-columns: 1fr;
+    }
+}

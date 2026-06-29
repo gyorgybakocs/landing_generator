@@ -1,0 +1,10 @@
+{% macro render(data) %}
+{% if data %}
+<figure class="quote-block{% if data.style %} quote-block--{{ data.style }}{% endif %}">
+    <blockquote class="quote-block-text">{{ data.text }}</blockquote>
+    {% if data.cite %}
+    <figcaption class="quote-block-cite">{{ data.cite }}</figcaption>
+    {% endif %}
+</figure>
+{% endif %}
+{% endmacro %}

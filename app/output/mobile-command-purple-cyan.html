@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Készíts profi eBook-ot 2 perc alatt AI segítségével. Írás és dizájn nélkül. Egyszeri fizetés, élethosszig.">
-    <title>KönyvSztar AI — eBook írva és tervezve €27-ért</title>
+    <meta name="description" content="Tizenkét igeidőt tanítottak neked. Valójában kettő van. A többi csak három logikus építőelem kombinációja. Könyv és videókurzus.">
+    <title>2 Tenses — Az igazság az angol igeidőkről</title>
     <style>/*! tailwindcss v4.3.1 | MIT License | https://tailwindcss.com */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -37,12 +37,6 @@
     --radius-2xl: 1rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
-    --color-brand: #673AB7;
-    --color-accent: #00BCD4;
-    --color-surface: #ffffff;
-    --color-bg: #F7F7F9;
-    --color-border: #ECECF1;
-    --color-text: #18181C;
   }
 }
 @layer base {
@@ -475,6 +469,11 @@ strong {
   width: 1.5rem;
   height: 1.5rem;
   fill: currentColor;
+}
+.page-wrapper {
+  max-width: 90rem;
+  margin-inline: auto;
+  overflow: hidden;
 }
 :root {
   --color-neutral-0: #ffffff;
@@ -1018,16 +1017,23 @@ textarea.input, .form-field textarea {
 .hero-subtitle {
   color: var(--color-hero-subtitle);
   font-size: var(--text-body-lg);
+  text-align: justify;
 }
 .hero-social-proof {
   color: var(--color-text-muted);
   font-size: var(--text-body-sm);
+  text-align: justify;
 }
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-4);
   margin-top: var(--space-2);
+}
+.hero-actions .btn {
+  flex: 1 1 0;
+  text-align: center;
+  justify-content: center;
 }
 .hero-media {
   position: relative;
@@ -1045,10 +1051,10 @@ textarea.input, .form-field textarea {
   display: grid;
   gap: var(--grid-gap);
 }
-.features-grid, .pricing-grid, .how-it-works-steps, .fit-qualifier-grid, .instructor-profiles-grid {
+.features-grid, .pricing-grid, .how-it-works-steps, .instructor-profiles-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-.testimonials-grid, .bonuses-list, .guarantee-inner {
+.testimonials-grid, .bonuses-list, .guarantee-inner, .fit-qualifier-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .stats-grid, .logos-list {
@@ -1249,6 +1255,110 @@ textarea.input, .form-field textarea {
   color: var(--color-footer-text);
   font-weight: var(--font-weight-semibold);
 }
+.quote-block {
+  margin: 0;
+  padding: var(--space-5) var(--space-6);
+  border-left: 5px solid var(--color-accent);
+  background: var(--color-bg);
+  border-radius: 0 var(--radius-card) var(--radius-card) 0;
+}
+.quote-block--accent {
+  border-left-color: var(--color-brand);
+}
+.quote-block-text {
+  font-style: italic;
+  color: var(--color-text);
+  line-height: var(--leading-body);
+  font-size: var(--text-body-lg);
+}
+.quote-block-cite {
+  display: block;
+  margin-top: var(--space-3);
+  font-size: var(--text-body-sm);
+  color: var(--color-text-muted);
+  font-style: normal;
+}
+.quotes {
+  background: var(--color-bg);
+}
+.quotes-list {
+  display: grid;
+  gap: var(--space-4);
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+}
+.example-block {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: var(--space-6);
+  display: grid;
+  gap: var(--space-4);
+  box-shadow: var(--shadow-card);
+}
+.example-label {
+  font-size: var(--text-body-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-accent);
+}
+.example-sentence {
+  font-size: var(--text-h3);
+  font-weight: var(--font-weight-bold);
+  font-style: italic;
+  color: var(--color-text);
+  line-height: var(--leading-title);
+}
+.example-analysis {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--space-2);
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-4);
+}
+.example-analysis-item {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+}
+.example-tag {
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  font-size: var(--text-body-sm);
+  background: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  padding: 0.1em 0.5em;
+  color: #ffffff;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.example-desc {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-sm);
+}
+.example-note {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-sm);
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-3);
+  margin: 0;
+}
+.examples {
+  background: var(--color-bg);
+}
+.examples-grid {
+  display: grid;
+  gap: var(--grid-gap);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 900px) {
+  .examples-grid {
+    grid-template-columns: 1fr;
+  }
+}
 @property --tw-font-weight {
   syntax: "*";
   inherits: false;
@@ -1263,44 +1373,152 @@ textarea.input, .form-field textarea {
 </style>
 </head>
 <body>
-    <main>
+    <div class="page-wrapper">
+        <main>
+        
+            
+            
+            
+
+<header class="navbar">
+    <div class="navbar-inner max-w-7xl mx-auto px-8 flex items-center justify-between gap-8 h-16">
+        <a href="/" class="navbar-logo flex items-center shrink-0">
+            
+
+<img
+    src="assets/2tenses-logo.svg"
+    alt="2 Tenses"
     
+    
+    loading="eager"
+    
+/>
+
+
+        </a>
+        
+        <nav class="navbar-nav" aria-label="Main navigation">
+            <ul class="navbar-list flex list-none gap-1 p-0">
+                
+                
+
+<li class="nav-item">
+    
+    
+
+<a href="#system">A rendszer</a>
+
+
+    
+</li>
+
+
+                
+                
+
+<li class="nav-item">
+    
+    
+
+<a href="#course">Videókurzus</a>
+
+
+    
+</li>
+
+
+                
+                
+
+<li class="nav-item">
+    
+    
+
+<a href="#book">Könyv</a>
+
+
+    
+</li>
+
+
+                
+                
+
+<li class="nav-item">
+    
+    
+
+<a href="#pricing">Árak</a>
+
+
+    
+</li>
+
+
+                
+            </ul>
+        </nav>
         
         
+        <div class="navbar-cta shrink-0">
+            
+
+
+
+<a href="#pricing"
+   class="btn btn-primary"
+   >
+    Megnézem az árakat
+</a>
+
+
+
+        </div>
         
+        <button class="navbar-burger hidden flex-col justify-center gap-1.5 p-2" aria-label="Toggle menu" aria-expanded="false" data-nav-toggle>
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+
+        
+            
+            
+            
 
 <section class="hero py-24">
     <div class="hero-inner max-w-7xl mx-auto px-8 grid grid-cols-2 gap-16 items-center">
         <div class="hero-content flex flex-col gap-6">
             <div class="hero-eyebrow">
 
-<span class="badge badge-brand">Lifetime ajánlat — csak korlátozott ideig!</span>
+<span class="badge badge-brand">2 Tenses</span>
 
 </div>
             
 
 
 
-<h1 class="hero-title">Profi eBook-od megírva és megtervezve 2 perc alatt — anélkül, hogy egyetlen szót le kellene írnod</h1>
+<h1 class="hero-title">Az igazság az angol igeidőkről</h1>
 
 
             
 
 
-<p class="hero-subtitle">Válaszolj néhány kérdésre. A beépített AI (SzóMester™) megírja a vázlatot pontosan a te hangodban — aztán 100+ sablon megtervezi. Írástudás nem kell. Dizájn nem kell. Havi előfizetés nem kell.</p>
+<p class="hero-subtitle">Tizenkét igeidőt tanítottak neked. Valójában kettő van. A többi csak három logikus építőelem kombinációja — és ha ezt egyszer megérted, soha többé nem kell táblázatból keresgélned.</p>
 
 
-            <p class="hero-social-proof text-sm">A világ vezető eBook-készítő platformja — 450 000+ szerzőnek segítettünk már</p>
+            
             
             <div class="hero-actions flex gap-4 flex-wrap mt-2">
                 
 
 
 
-<a href="#offer"
+<a href="#pricing"
    class="btn btn-primary"
    >
-    Élethosszig szóló hozzáférés — €27
+    Vásárlási opciók
 </a>
 
 
@@ -1309,10 +1527,10 @@ textarea.input, .form-field textarea {
 
 
 
-<a href="#how"
+<a href="#system"
    class="btn btn-secondary"
    >
-    Megnézem hogyan működik
+    Megnézem a rendszert
 </a>
 
 
@@ -1327,7 +1545,7 @@ textarea.input, .form-field textarea {
 <div class="video-embed">
     <iframe
         src="https://www.youtube.com/embed/dYuWqNMtQaY"
-        title="KönyvSztar AI bemutató"
+        title="2 Tenses — Az angol igeidők valódi logikája"
         allowfullscreen
         loading="lazy"
         
@@ -1342,10 +1560,10 @@ textarea.input, .form-field textarea {
 </section>
 
 
-    
         
-        
-        
+            
+            
+            
 
 <section class="stats py-24">
     <div class="stats-inner max-w-7xl mx-auto px-8">
@@ -1360,10 +1578,10 @@ textarea.input, .form-field textarea {
 
 <div class="stat-card">
     <span class="stat-value">
-        450 000+
+        2
     </span>
-    <span class="stat-label">elégedett szerző</span>
-    <span class="stat-sublabel">világszerte</span>
+    <span class="stat-label">valódi igeidő</span>
+    <span class="stat-sublabel">az angol nyelvben — nem 12</span>
 </div>
 
 
@@ -1372,10 +1590,10 @@ textarea.input, .form-field textarea {
 
 <div class="stat-card">
     <span class="stat-value">
-        1,9M+
+        3
     </span>
-    <span class="stat-label">kiadott eBook</span>
-    <span class="stat-sublabel">platformunkon</span>
+    <span class="stat-label">logikai építőelem</span>
+    <span class="stat-sublabel">amiből minden szerkezet felépül</span>
 </div>
 
 
@@ -1384,10 +1602,10 @@ textarea.input, .form-field textarea {
 
 <div class="stat-card">
     <span class="stat-value">
-        83
+        72%
     </span>
-    <span class="stat-label">ország</span>
-    <span class="stat-sublabel">ahol használják</span>
+    <span class="stat-label">tanulót blokkol</span>
+    <span class="stat-sublabel">a grammatikai hibáktól való félelem</span>
 </div>
 
 
@@ -1396,10 +1614,10 @@ textarea.input, .form-field textarea {
 
 <div class="stat-card">
     <span class="stat-value">
-        40 000+
+        80%
     </span>
-    <span class="stat-label">tagú közösség</span>
-    <span class="stat-sublabel">privát csoportban</span>
+    <span class="stat-label">hétköznapi angolt ad</span>
+    <span class="stat-sublabel">az egyszerű jelen és múlt idő</span>
 </div>
 
 
@@ -1410,168 +1628,30 @@ textarea.input, .form-field textarea {
 </section>
 
 
-    
         
-        
-        
-
-<section class="logos py-12">
-    <div class="logos-inner max-w-7xl mx-auto px-8 text-center">
-        <div class="section-header">
-            
-
-
-
-<h3 class="section-title">Megbíznak bennünk</h3>
-
-
-            
-        </div>
-        
-        <ul class="logos-list flex flex-wrap items-center justify-center gap-12 mt-8 list-none p-0">
-            
-            <li class="logos-item">
-
-<img
-    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDAgNDgiIHdpZHRoPSIxNDAiIGhlaWdodD0iNDgiPgogIDxwb2x5Z29uIHBvaW50cz0iMjQsMzggMzYsMTAgNDgsMzgiIGZpbGw9IiM2NzNBQjciLz4KICA8dGV4dCB4PSI1OCIgeT0iMzIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWEwNTMzIj5BQ01FPC90ZXh0Pgo8L3N2Zz4K"
-    alt="Acme Corp"
-    
-    
-    loading="lazy"
-    
-/>
-
-</li>
-            
-            <li class="logos-item">
-
-<img
-    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTUgNDgiIHdpZHRoPSIxNTUiIGhlaWdodD0iNDgiPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iMjQiIHI9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9IiM2NzNBQjciIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPGxpbmUgeDE9IjI0IiB5MT0iMTAiIHgyPSIyNCIgeTI9IjM4IiBzdHJva2U9IiM2NzNBQjciIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGxpbmUgeDE9IjEwIiB5MT0iMjQiIHgyPSIzOCIgeTI9IjI0IiBzdHJva2U9IiM2NzNBQjciIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGVsbGlwc2UgY3g9IjI0IiBjeT0iMjQiIHJ4PSIxNCIgcnk9IjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwQkNENCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSI0OCIgeT0iMzAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWEwNTMzIj5HTE9CRVg8L3RleHQ+Cjwvc3ZnPgo="
-    alt="Globex"
-    
-    
-    loading="lazy"
-    
-/>
-
-</li>
-            
-            <li class="logos-item">
-
-<img
-    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTIgNDgiIHdpZHRoPSIxNTIiIGhlaWdodD0iNDgiPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJpbCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjNjczQUI3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAwQkNENCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iOCIgeT0iMTAiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyOCIgZmlsbD0idXJsKCNpbCkiIHJ4PSI3Ii8+CiAgPHRleHQgeD0iMTQiIHk9IjI5IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiPklOPC90ZXh0PgogIDx0ZXh0IHg9IjQ0IiB5PSIzMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxYTA1MzMiPklOSVRFQ0g8L3RleHQ+Cjwvc3ZnPgo="
-    alt="Initech"
-    
-    
-    loading="lazy"
-    
-/>
-
-</li>
-            
-            <li class="logos-item">
-
-<img
-    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjggNDgiIHdpZHRoPSIxNjgiIGhlaWdodD0iNDgiPgogIDxwYXRoIGQ9Ik0xMiwyNiBRMjQsMTAgMzYsMjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzY3M0FCNyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8cGF0aCBkPSJNMTYsMjYgUTI0LDE4IDMyLDI2IiBmaWxsPSIjNjczQUI3IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPGxpbmUgeDE9IjI0IiB5MT0iMjYiIHgyPSIyNCIgeTI9IjM4IiBzdHJva2U9IiM2NzNBQjciIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik0yMCwzOCBRMjQsNDIgMjgsMzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwQkNENCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iNDgiIHk9IjMwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFhMDUzMyI+VU1CUkVMTEE8L3RleHQ+Cjwvc3ZnPgo="
-    alt="Umbrella"
-    
-    
-    loading="lazy"
-    
-/>
-
-</li>
-            
-        </ul>
-        
-    </div>
-</section>
-
-
-    
-        
-        
-        
-
-<section class="fit-qualifier py-24">
-    <div class="fit-qualifier-inner section-inner">
-        <div class="section-header">
-            
-
-
-
-<h2 class="section-title">Két dolog akadályoz meg szinte mindenkit abban, hogy eBook-ot készítsen.</h2>
-
-
-            
-
-
-<p class="section-subtitle">Megoldjuk mindkettőt.</p>
-
-
-        </div>
-        <div class="fit-qualifier-grid">
-            
-            <div class="fit-qualifier-column is-positive">
-                <h3 class="fit-qualifier-title">Neked való, ha...</h3>
-                <ul class="fit-qualifier-list">
-                    
-                    <li class="fit-qualifier-item">Van tudásod amit meg akarsz osztani, de nem tudod hogyan kezdj neki</li>
-                    
-                    <li class="fit-qualifier-item">Volt már vázlatod, de sosem lett belőle kész könyv</li>
-                    
-                    <li class="fit-qualifier-item">Szeretnél lead magnetet, de nincs időd megírni</li>
-                    
-                    <li class="fit-qualifier-item">Coach, tanácsadó vagy szakértő vagy aki passzív bevételt akar</li>
-                    
-                    <li class="fit-qualifier-item">Egyszer akarsz fizetni és örökre használni</li>
-                    
-                </ul>
-            </div>
             
             
-            <div class="fit-qualifier-column is-negative">
-                <h3 class="fit-qualifier-title">Nem neked való, ha...</h3>
-                <ul class="fit-qualifier-list">
-                    
-                    <li class="fit-qualifier-item">Kész bestsellert vársz azonnali Amazon-sikerrel</li>
-                    
-                    <li class="fit-qualifier-item">Nem vagy hajlandó 10 percet szánni a beállításra</li>
-                    
-                    <li class="fit-qualifier-item">Teljesen egyedi, manuálisan szerkesztett dizájnt keresel</li>
-                    
-                </ul>
-            </div>
             
-        </div>
-    </div>
-</section>
-
-
-    
-        
-        
-        
 
 <section class="features py-24">
     <div class="features-inner max-w-7xl mx-auto px-8">
         <div class="section-header text-center mb-16">
             <div class="section-eyebrow">
 
-<span class="badge badge-default">Minden egyben</span>
+<span class="badge badge-default">A rendszer logikája</span>
 
 </div>
             
 
 
 
-<h2 class="section-title">Minden amit egy profi eBook-hoz kell — egyetlen platformon</h2>
+<h2 class="section-title">2 igeidő. 3 építőelem. Minden szerkezet.</h2>
 
 
             
 
 
-<p class="section-subtitle">Beállítás nélkül, azonnal.</p>
+<p class="section-subtitle">Amit a tankönyvek tizenkét igeidőnek hívnak, az valójában mindössze három elem kombinációja. Ha megérted a három elemet, bármilyen szerkezetet fel tudsz építeni fejből.</p>
 
 
         </div>
@@ -1584,186 +1664,112 @@ textarea.input, .form-field textarea {
     <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
-    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><polyline points='12 6 12 12 16 14'/></svg>
 </span>
 
 </div>
-    <span class="feature-eyebrow">AI szövegírás</span>
+    <span class="feature-eyebrow">1. pillér</span>
     
 
 
 
-<h3 class="feature-title">SzóMester™ AI — a te hangodban ír</h3>
-
-
-    
-
-
-<p class="feature-text">Válaszolj néhány kérdésre, és az AI megírja a teljes fejezetet pontosan úgy, ahogy te fogalmaznád.</p>
-
-
-    
-    <div class="feature-link">
-
-<a href="#">Tudj meg többet →</a>
-
-</div>
-</div>
-
-
-            
-            
-
-<div class="feature-card">
-    <div class="feature-icon">
-
-<span class="icon" aria-hidden="true">
-    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><rect x='3' y='3' width='18' height='18' rx='2'/><path d='M3 9h18M9 21V9'/></svg>
-</span>
-
-</div>
-    <span class="feature-eyebrow">100+ sablon</span>
-    
-
-
-
-<h3 class="feature-title">Professzionális sablonok minden témához</h3>
+<h3 class="feature-title">Igeidő — Tense</h3>
 
 
     
 
 
-<p class="feature-text">Drag-and-drop szerkesztővel személyre szabható, majd egy kattintással PDF, flipbook vagy webes verzióba exportálható.</p>
-
-
-    
-    
-</div>
-
-
-            
-            
-
-<div class="feature-card">
-    <div class="feature-icon">
-
-<span class="icon" aria-hidden="true">
-    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><path d='M8 12h8M12 8v8'/></svg>
-</span>
-
-</div>
-    <span class="feature-eyebrow">Képek milliói</span>
-    
-
-
-
-<h3 class="feature-title">Beépített jogdíjmentes képtár</h3>
-
-
-    
-
-
-<p class="feature-text">Unsplash és Pixabay keresés közvetlenül az appból, saját média könyvtárral — Photoshop nem kell.</p>
-
-
-    
-    
-</div>
-
-
-            
-            
-
-<div class="feature-card">
-    <div class="feature-icon">
-
-<span class="icon" aria-hidden="true">
-    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polyline points='23 6 13.5 15.5 8.5 10.5 1 18'/><polyline points='17 6 23 6 23 12'/></svg>
-</span>
-
-</div>
-    <span class="feature-eyebrow">Animált flipbook</span>
-    
-
-
-
-<h3 class="feature-title">Interaktív flipbook egy kattintással</h3>
-
-
-    
-
-
-<p class="feature-text">Változtasd PDF-edet interaktív, mobilbarát flipbookká. Védett letöltés ellen, könnyen megosztható.</p>
-
-
-    
-    
-</div>
-
-
-            
-            
-
-<div class="feature-card">
-    <div class="feature-icon">
-
-<span class="icon" aria-hidden="true">
-    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/><polyline points='14 2 14 8 20 8'/></svg>
-</span>
-
-</div>
-    <span class="feature-eyebrow">Import</span>
-    
-
-
-
-<h3 class="feature-title">Importálj meglévő tartalmakat</h3>
-
-
-    
-
-
-<p class="feature-text">Word, Google Docs, PDF, vagy bármely weboldal URL-je — a KönyvSztar mindenből eBook-ot csinál.</p>
-
-
-    
-    
-</div>
-
-
-            
-            
-
-<div class="feature-card">
-    <div class="feature-icon">
-
-<span class="icon" aria-hidden="true">
-    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7'/><path d='M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z'/></svg>
-</span>
-
-</div>
-    <span class="feature-eyebrow">Élethosszig szerkeszthető</span>
-    
-
-
-
-<h3 class="feature-title">Szerkeszd és publikáld újra bármikor</h3>
-
-
-    
-
-
-<p class="feature-text">A tartalmad teljesen szerkeszthető marad. Frissíts egy fejezetet, exportáld újra — korlátlan alkalommal, örökre.</p>
+<p class="feature-text">Az angol igéknek mindössze két alapvető alakjuk van: múlt és nem-múlt. Az igeidőt mindig a szerkezet első eleme hordozza — semmi más. A will és a shall nem jövő idő, hanem modális segédigék.</p>
 
 
     
     <ul class="feature-list">
         
-        <li>Korlátlan PDF projekt</li>
+        <li>Past</li>
         
-        <li>Automatikus tartalomjegyzék</li>
+        <li>Non-past</li>
         
-        <li>900 Google font</li>
+    </ul>
+    
+    
+</div>
+
+
+            
+            
+
+<div class="feature-card">
+    <div class="feature-icon">
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z'/><circle cx='12' cy='12' r='3'/></svg>
+</span>
+
+</div>
+    <span class="feature-eyebrow">2. pillér</span>
+    
+
+
+
+<h3 class="feature-title">Aspektus — Aspect</h3>
+
+
+    
+
+
+<p class="feature-text">Az aspektus nem azt mondja meg, mikor történt valami — hanem azt, hogyan tekintünk rá. Puszta tény? Folyamatban lévő esemény? Vagy két időpontot köt össze a „before logika”?</p>
+
+
+    
+    <ul class="feature-list">
+        
+        <li>Simple — puszta tény</li>
+        
+        <li>Continuous — folyamat közepén</li>
+        
+        <li>Perfect — before logika</li>
+        
+    </ul>
+    
+    
+</div>
+
+
+            
+            
+
+<div class="feature-card">
+    <div class="feature-icon">
+
+<span class="icon" aria-hidden="true">
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/></svg>
+</span>
+
+</div>
+    <span class="feature-eyebrow">3. pillér</span>
+    
+
+
+
+<h3 class="feature-title">Mód — Mood</h3>
+
+
+    
+
+
+<p class="feature-text">A mód a beszélő hozzáállását fejezi ki — nem a világról szóló tény, hanem a beszélőről szóló. A bizonyossága, képessége, kötelezettsége vagy szándéka.</p>
+
+
+    
+    <ul class="feature-list">
+        
+        <li>Can — képesség</li>
+        
+        <li>Must — kötelezettség</li>
+        
+        <li>Will — szándék / jóslat</li>
+        
+        <li>Should — elvárás</li>
         
     </ul>
     
@@ -1779,10 +1785,10 @@ textarea.input, .form-field textarea {
 </section>
 
 
-    
         
-        
-        
+            
+            
+            
 
 <section class="how-it-works py-24">
     <div class="how-it-works-inner max-w-7xl mx-auto px-8 text-center">
@@ -1791,13 +1797,13 @@ textarea.input, .form-field textarea {
 
 
 
-<h2 class="section-title">4 lépés a kész eBook-ig</h2>
+<h2 class="section-title">Három kérdés. Bármilyen szerkezet.</h2>
 
 
             
 
 
-<p class="section-subtitle">Az egész folyamat kevesebb mint 2 perc.</p>
+<p class="section-subtitle">Nem kell igeidőt felidézned a memóriádból. Csak három kérdést kell feltenned — mindig ebben a sorrendben. Ez az egész rendszer.</p>
 
 
         </div>
@@ -1807,32 +1813,24 @@ textarea.input, .form-field textarea {
             <li class="how-it-works-step flex gap-5 items-start text-left">
                 <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">1</span>
                 <div class="how-it-works-content">
-                    <strong>Válaszolj néhány kérdésre</strong>
-                    <p>Add meg a témát, a célközönséget, a hangnemet. Nincs üres lap, nincs prompt engineering. Van már meglévő tartalmad? Importáld Word-ből, Google Docs-ból, PDF-ből vagy URL-ről.</p>
+                    <strong>Kell modális segédige?</strong>
+                    <p>Tényt közölsz, vagy a hozzáállásodat fejezed ki? Képesség, szándék, kötelezettség, lehetőség — ezekhez modális segédige kell. Ha igen, a szerkezet modálissal indul.</p>
                 </div>
             </li>
             
             <li class="how-it-works-step flex gap-5 items-start text-left">
                 <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">2</span>
                 <div class="how-it-works-content">
-                    <strong>Hagyd jóvá a vázlatot és a címet</strong>
-                    <p>A SzóMester™ a te erősségeid köré szervezi a könyvet, majd az erős cím-formulák alapján javaslatokat ad — mert a cím akár 80%-ban meghatározza a sikerét. Bármit módosíthatsz másodpercek alatt.</p>
+                    <strong>Milyen az aspektus?</strong>
+                    <p>Puszta tény (simple)? Folyamatban lévő esemény (continuous)? Vagy két időpont kapcsolódik egymáshoz — a „before logika” (perfect)? Ez a nézőpont kérdése, nem az időé.</p>
                 </div>
             </li>
             
             <li class="how-it-works-step flex gap-5 items-start text-left">
                 <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">3</span>
                 <div class="how-it-works-content">
-                    <strong>Megkapod a teljes kéziratatot azonnal</strong>
-                    <p>Minden fejezet, a te hangodban megírva. Adj hozzá saját sztorikat, generáld újra amit nem szeretsz, szúrj be képeket a beépített könyvtárból.</p>
-                </div>
-            </li>
-            
-            <li class="how-it-works-step flex gap-5 items-start text-left">
-                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">4</span>
-                <div class="how-it-works-content">
-                    <strong>Tervezd meg és publikáld egy kattintással</strong>
-                    <p>Válassz 100+ profi sablon közül, szabj testre drag-and-drop-pal, majd exportáld PDF-ként, flipbookként vagy ágyazd be a weboldaladba. Értékesítsd, oszd meg, vagy gyűjts vele feliratkozókat.</p>
+                    <strong>Múlt vagy nem-múlt?</strong>
+                    <p>Mikor játszódik a cselekvés — vagy milyen messze vagy a valóságtól? A szerkezet első eleme mindig hordozza az igeidőt. Ez az egyetlen morfológiai döntés.</p>
                 </div>
             </li>
             
@@ -1842,65 +1840,157 @@ textarea.input, .form-field textarea {
 </section>
 
 
-    
         
-        
-        
+            
+            
+            
 
-<section class="gallery py-24">
-    <div class="gallery-inner max-w-7xl mx-auto px-8">
+<section class="examples py-24">
+    <div class="examples-inner max-w-7xl mx-auto px-8">
         
         <div class="section-header text-center mb-12">
+            <div class="section-eyebrow">
+
+<span class="badge badge-default">A valóságban</span>
+
+</div>
             
 
 
 
-<h2 class="section-title">100+ profi sablon — minden témához</h2>
+<h2 class="section-title">A nyelv nem memória-játék. Logika.</h2>
+
+
+            
+
+
+<p class="section-subtitle">Nézd meg, hogyan működik a három kérdés valódi mondatokon.</p>
 
 
         </div>
         
         
-        <div class="gallery-grid" data-gallery>
+        <div class="examples-grid grid grid-cols-2 gap-8">
             
-            <div class="gallery-item">
-
-<img
-    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2ODAgNzIwIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjcyMCI+CiAgPCEtLSBQaG9uZSBtb2NrdXAgb3V0ZXIgLS0+CiAgPHJlY3QgeD0iMTYwIiB5PSIwIiB3aWR0aD0iMzYwIiBoZWlnaHQ9IjcyMCIgZmlsbD0iIzFhMDUzMyIgcng9IjUyIi8+CiAgPHJlY3QgeD0iMTY4IiB5PSI4IiB3aWR0aD0iMzQ0IiBoZWlnaHQ9IjcwNCIgZmlsbD0iIzI0MGE0NSIgcng9IjQ2Ii8+CiAgPCEtLSBOb3RjaCAtLT4KICA8cmVjdCB4PSIyODAiIHk9IjE4IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMWEwNTMzIiByeD0iMTQiLz4KICA8IS0tIFNjcmVlbiAtLT4KICA8cmVjdCB4PSIxODAiIHk9IjU2IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjYxNiIgZmlsbD0iIzBkMDAyMCIgcng9IjMyIi8+CiAgPCEtLSBTdGF0dXMgYmFyIC0tPgogIDxyZWN0IHg9IjE4OCIgeT0iNjYiIHdpZHRoPSIzMDQiIGhlaWdodD0iMjQiIGZpbGw9IiMwZDAwMjAiLz4KICA8dGV4dCB4PSIxOTgiIHk9IjgyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIj45OjQxPC90ZXh0PgogIDx0ZXh0IHg9IjQ1NiIgeT0iODIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNykiIHRleHQtYW5jaG9yPSJlbmQiPuKXj+KXj+KXjzwvdGV4dD4KICA8IS0tIEFwcCBoZWFkZXIgLS0+CiAgPHJlY3QgeD0iMTg4IiB5PSI5NiIgd2lkdGg9IjMwNCIgaGVpZ2h0PSI1NiIgZmlsbD0iIzE1MDAzMCIvPgogIDx0ZXh0IHg9IjM0MCIgeT0iMTMwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1vYmlsZUNvbW1hbmQ8L3RleHQ+CiAgPCEtLSBIZXJvIGNhcmQgLS0+CiAgPHJlY3QgeD0iMTk2IiB5PSIxNjQiIHdpZHRoPSIyODgiIGhlaWdodD0iMTQ4IiBmaWxsPSIjNjczQUI3IiByeD0iMjAiLz4KICA8cmVjdCB4PSIxOTYiIHk9IjE2NCIgd2lkdGg9IjI4OCIgaGVpZ2h0PSIxNDgiIGZpbGw9InVybCgjZzEpIiByeD0iMjAiLz4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZzEiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzY3M0FCNyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwMEJDRDQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcyIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMCI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM2NzNBQjciIHN0b3Atb3BhY2l0eT0iMC44Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAwQkNENCIgc3RvcC1vcGFjaXR5PSIwLjgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDx0ZXh0IHg9IjIxNiIgeT0iMjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjgpIj5FZ3llbmxlZzwvdGV4dD4KICA8dGV4dCB4PSIyMTYiIHk9IjIzMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIj4kMjQsODMxLjUwPC90ZXh0PgogIDx0ZXh0IHg9IjIxNiIgeT0iMjU2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIj4rJDEsMjQwLjAwICg1LjIlKSBtYTwvdGV4dD4KICA8cmVjdCB4PSIyMTYiIHk9IjI3MiIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIyOCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjE1KSIgcng9IjE0Ii8+CiAgPHRleHQgeD0iMjY2IiB5PSIyOTEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UsOpc3psZXRlazwvdGV4dD4KICA8IS0tIFF1aWNrIGFjdGlvbnMgLS0+CiAgPHRleHQgeD0iMTk2IiB5PSIzMzgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuOSkiPkd5b3JzIG3FsXZlbGV0ZWs8L3RleHQ+CiAgPHJlY3QgeD0iMTk2IiB5PSIzNTAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgZmlsbD0iIzFlMDg0MCIgcng9IjE2Ii8+CiAgPHRleHQgeD0iMjI4IiB5PSIzNzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5OkPC90ZXh0PgogIDx0ZXh0IHg9IjIyOCIgeT0iNDA0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Lw7xsZMOpczwvdGV4dD4KICA8cmVjdCB4PSIyNzIiIHk9IjM1MCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMWUwODQwIiByeD0iMTYiLz4KICA8dGV4dCB4PSIzMDQiIHk9IjM3NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfk6U8L3RleHQ+CiAgPHRleHQgeD0iMzA0IiB5PSI0MDQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNykiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZvZ2Fkw6FzPC90ZXh0PgogIDxyZWN0IHg9IjM0OCIgeT0iMzUwIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIGZpbGw9IiMxZTA4NDAiIHJ4PSIxNiIvPgogIDx0ZXh0IHg9IjM4MCIgeT0iMzc2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+SszwvdGV4dD4KICA8dGV4dCB4PSIzODAiIHk9IjQwNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC43KSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+S8OhcnR5YTwvdGV4dD4KICA8cmVjdCB4PSI0MjQiIHk9IjM1MCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMWUwODQwIiByeD0iMTYiLz4KICA8dGV4dCB4PSI0NTYiIHk9IjM3NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfk4o8L3RleHQ+CiAgPHRleHQgeD0iNDU2IiB5PSI0MDQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNykiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJpcG9ydDwvdGV4dD4KICA8IS0tIFRyYW5zYWN0aW9ucyAtLT4KICA8dGV4dCB4PSIxOTYiIHk9IjQ0MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC45KSI+VHJhbnpha2Npw7NrPC90ZXh0PgogIDxyZWN0IHg9IjE5NiIgeT0iNDUyIiB3aWR0aD0iMjg4IiBoZWlnaHQ9IjUyIiBmaWxsPSIjMWUwODQwIiByeD0iMTIiLz4KICA8cmVjdCB4PSIyMDgiIHk9IjQ2NCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4IiBmaWxsPSJ1cmwoI2cyKSIgcng9IjgiLz4KICA8dGV4dCB4PSIyMjIiIHk9IjQ4MyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5uSPC90ZXh0PgogIDx0ZXh0IHg9IjI0OCIgeT0iNDcyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0id2hpdGUiPk9ubGluZSB2w6Fzw6FybMOhczwvdGV4dD4KICA8dGV4dCB4PSIyNDgiIHk9IjQ4OCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC41KSI+TWEsIDE0OjMyPC90ZXh0PgogIDx0ZXh0IHg9IjQ3NiIgeT0iNDgwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2U1MzgzNSIgdGV4dC1hbmNob3I9ImVuZCI+LSQ0OC45OTwvdGV4dD4KICA8cmVjdCB4PSIxOTYiIHk9IjUxMiIgd2lkdGg9IjI4OCIgaGVpZ2h0PSI1MiIgZmlsbD0iIzFlMDg0MCIgcng9IjEyIi8+CiAgPHJlY3QgeD0iMjA4IiB5PSI1MjQiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyOCIgZmlsbD0idXJsKCNnMikiIHJ4PSI4Ii8+CiAgPHRleHQgeD0iMjIyIiB5PSI1NDMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+SsDwvdGV4dD4KICA8dGV4dCB4PSIyNDgiIHk9IjUzMiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IndoaXRlIj5GaXpldMOpcyDDqXJrZXpldHQ8L3RleHQ+CiAgPHRleHQgeD0iMjQ4IiB5PSI1NDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNSkiPlRlZ25hcCwgMDk6MTU8L3RleHQ+CiAgPHRleHQgeD0iNDc2IiB5PSI1NDAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjNGFkZTgwIiB0ZXh0LWFuY2hvcj0iZW5kIj4rJDEsMjAwLjAwPC90ZXh0PgogIDxyZWN0IHg9IjE5NiIgeT0iNTcyIiB3aWR0aD0iMjg4IiBoZWlnaHQ9IjUyIiBmaWxsPSIjMWUwODQwIiByeD0iMTIiLz4KICA8cmVjdCB4PSIyMDgiIHk9IjU4NCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4IiBmaWxsPSJ1cmwoI2cyKSIgcng9IjgiLz4KICA8dGV4dCB4PSIyMjIiIHk9IjYwMyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7imJU8L3RleHQ+CiAgPHRleHQgeD0iMjQ4IiB5PSI1OTIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSJ3aGl0ZSI+S8OhdsOpesOzPC90ZXh0PgogIDx0ZXh0IHg9IjI0OCIgeT0iNjA4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjUpIj5UZWduYXAsIDA4OjQ0PC90ZXh0PgogIDx0ZXh0IHg9IjQ3NiIgeT0iNjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2U1MzgzNSIgdGV4dC1hbmNob3I9ImVuZCI+LSQ1LjQwPC90ZXh0PgogIDwhLS0gTmF2IGJhciAtLT4KICA8cmVjdCB4PSIxODAiIHk9IjYzMiIgd2lkdGg9IjMyMCIgaGVpZ2h0PSI1NiIgZmlsbD0iIzE1MDAzMCIvPgogIDx0ZXh0IHg9IjIzMiIgeT0iNjY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+PoDwvdGV4dD4KICA8dGV4dCB4PSIzMDQiIHk9IjY2NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfk4g8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMzc2IiBjeT0iNjUyIiByPSIyMiIgZmlsbD0idXJsKCNnMSkiLz4KICA8dGV4dCB4PSIzNzYiIHk9IjY2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPu+8izwvdGV4dD4KICA8dGV4dCB4PSI0NDgiIHk9IjY2NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfkrM8L3RleHQ+CiAgPHRleHQgeD0iNDU2IiB5PSI2NjQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwIj54PC90ZXh0PgogIDx0ZXh0IHg9IjQ4MCIgeT0iNjY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+RpDwvdGV4dD4KICA8IS0tIEhvbWUgaW5kaWNhdG9yIC0tPgogIDxyZWN0IHg9IjMwMCIgeT0iNjk4IiB3aWR0aD0iODAiIGhlaWdodD0iNCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjMpIiByeD0iMiIvPgo8L3N2Zz4K"
-    alt="Business sablon"
-    
-    
-    loading="lazy"
-    
-/>
-
-</div>
             
-            <div class="gallery-item">
 
-<img
-    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2ODAgNzIwIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjcyMCI+CiAgPCEtLSBQaG9uZSBtb2NrdXAgb3V0ZXIgLS0+CiAgPHJlY3QgeD0iMTYwIiB5PSIwIiB3aWR0aD0iMzYwIiBoZWlnaHQ9IjcyMCIgZmlsbD0iIzFhMDUzMyIgcng9IjUyIi8+CiAgPHJlY3QgeD0iMTY4IiB5PSI4IiB3aWR0aD0iMzQ0IiBoZWlnaHQ9IjcwNCIgZmlsbD0iIzI0MGE0NSIgcng9IjQ2Ii8+CiAgPCEtLSBOb3RjaCAtLT4KICA8cmVjdCB4PSIyODAiIHk9IjE4IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMWEwNTMzIiByeD0iMTQiLz4KICA8IS0tIFNjcmVlbiAtLT4KICA8cmVjdCB4PSIxODAiIHk9IjU2IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjYxNiIgZmlsbD0iIzBkMDAyMCIgcng9IjMyIi8+CiAgPCEtLSBTdGF0dXMgYmFyIC0tPgogIDxyZWN0IHg9IjE4OCIgeT0iNjYiIHdpZHRoPSIzMDQiIGhlaWdodD0iMjQiIGZpbGw9IiMwZDAwMjAiLz4KICA8dGV4dCB4PSIxOTgiIHk9IjgyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIj45OjQxPC90ZXh0PgogIDx0ZXh0IHg9IjQ1NiIgeT0iODIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNykiIHRleHQtYW5jaG9yPSJlbmQiPuKXj+KXj+KXjzwvdGV4dD4KICA8IS0tIEFwcCBoZWFkZXIgLS0+CiAgPHJlY3QgeD0iMTg4IiB5PSI5NiIgd2lkdGg9IjMwNCIgaGVpZ2h0PSI1NiIgZmlsbD0iIzE1MDAzMCIvPgogIDx0ZXh0IHg9IjM0MCIgeT0iMTMwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1vYmlsZUNvbW1hbmQ8L3RleHQ+CiAgPCEtLSBIZXJvIGNhcmQgLS0+CiAgPHJlY3QgeD0iMTk2IiB5PSIxNjQiIHdpZHRoPSIyODgiIGhlaWdodD0iMTQ4IiBmaWxsPSIjNjczQUI3IiByeD0iMjAiLz4KICA8cmVjdCB4PSIxOTYiIHk9IjE2NCIgd2lkdGg9IjI4OCIgaGVpZ2h0PSIxNDgiIGZpbGw9InVybCgjZzEpIiByeD0iMjAiLz4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZzEiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzY3M0FCNyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwMEJDRDQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcyIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMCI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM2NzNBQjciIHN0b3Atb3BhY2l0eT0iMC44Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAwQkNENCIgc3RvcC1vcGFjaXR5PSIwLjgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDx0ZXh0IHg9IjIxNiIgeT0iMjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjgpIj5FZ3llbmxlZzwvdGV4dD4KICA8dGV4dCB4PSIyMTYiIHk9IjIzMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIj4kMjQsODMxLjUwPC90ZXh0PgogIDx0ZXh0IHg9IjIxNiIgeT0iMjU2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIj4rJDEsMjQwLjAwICg1LjIlKSBtYTwvdGV4dD4KICA8cmVjdCB4PSIyMTYiIHk9IjI3MiIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIyOCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjE1KSIgcng9IjE0Ii8+CiAgPHRleHQgeD0iMjY2IiB5PSIyOTEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UsOpc3psZXRlazwvdGV4dD4KICA8IS0tIFF1aWNrIGFjdGlvbnMgLS0+CiAgPHRleHQgeD0iMTk2IiB5PSIzMzgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuOSkiPkd5b3JzIG3FsXZlbGV0ZWs8L3RleHQ+CiAgPHJlY3QgeD0iMTk2IiB5PSIzNTAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgZmlsbD0iIzFlMDg0MCIgcng9IjE2Ii8+CiAgPHRleHQgeD0iMjI4IiB5PSIzNzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5OkPC90ZXh0PgogIDx0ZXh0IHg9IjIyOCIgeT0iNDA0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Lw7xsZMOpczwvdGV4dD4KICA8cmVjdCB4PSIyNzIiIHk9IjM1MCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMWUwODQwIiByeD0iMTYiLz4KICA8dGV4dCB4PSIzMDQiIHk9IjM3NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfk6U8L3RleHQ+CiAgPHRleHQgeD0iMzA0IiB5PSI0MDQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNykiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZvZ2Fkw6FzPC90ZXh0PgogIDxyZWN0IHg9IjM0OCIgeT0iMzUwIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIGZpbGw9IiMxZTA4NDAiIHJ4PSIxNiIvPgogIDx0ZXh0IHg9IjM4MCIgeT0iMzc2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+SszwvdGV4dD4KICA8dGV4dCB4PSIzODAiIHk9IjQwNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC43KSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+S8OhcnR5YTwvdGV4dD4KICA8cmVjdCB4PSI0MjQiIHk9IjM1MCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMWUwODQwIiByeD0iMTYiLz4KICA8dGV4dCB4PSI0NTYiIHk9IjM3NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfk4o8L3RleHQ+CiAgPHRleHQgeD0iNDU2IiB5PSI0MDQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNykiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJpcG9ydDwvdGV4dD4KICA8IS0tIFRyYW5zYWN0aW9ucyAtLT4KICA8dGV4dCB4PSIxOTYiIHk9IjQ0MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC45KSI+VHJhbnpha2Npw7NrPC90ZXh0PgogIDxyZWN0IHg9IjE5NiIgeT0iNDUyIiB3aWR0aD0iMjg4IiBoZWlnaHQ9IjUyIiBmaWxsPSIjMWUwODQwIiByeD0iMTIiLz4KICA8cmVjdCB4PSIyMDgiIHk9IjQ2NCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4IiBmaWxsPSJ1cmwoI2cyKSIgcng9IjgiLz4KICA8dGV4dCB4PSIyMjIiIHk9IjQ4MyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5uSPC90ZXh0PgogIDx0ZXh0IHg9IjI0OCIgeT0iNDcyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0id2hpdGUiPk9ubGluZSB2w6Fzw6FybMOhczwvdGV4dD4KICA8dGV4dCB4PSIyNDgiIHk9IjQ4OCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC41KSI+TWEsIDE0OjMyPC90ZXh0PgogIDx0ZXh0IHg9IjQ3NiIgeT0iNDgwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2U1MzgzNSIgdGV4dC1hbmNob3I9ImVuZCI+LSQ0OC45OTwvdGV4dD4KICA8cmVjdCB4PSIxOTYiIHk9IjUxMiIgd2lkdGg9IjI4OCIgaGVpZ2h0PSI1MiIgZmlsbD0iIzFlMDg0MCIgcng9IjEyIi8+CiAgPHJlY3QgeD0iMjA4IiB5PSI1MjQiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyOCIgZmlsbD0idXJsKCNnMikiIHJ4PSI4Ii8+CiAgPHRleHQgeD0iMjIyIiB5PSI1NDMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+SsDwvdGV4dD4KICA8dGV4dCB4PSIyNDgiIHk9IjUzMiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IndoaXRlIj5GaXpldMOpcyDDqXJrZXpldHQ8L3RleHQ+CiAgPHRleHQgeD0iMjQ4IiB5PSI1NDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNSkiPlRlZ25hcCwgMDk6MTU8L3RleHQ+CiAgPHRleHQgeD0iNDc2IiB5PSI1NDAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjNGFkZTgwIiB0ZXh0LWFuY2hvcj0iZW5kIj4rJDEsMjAwLjAwPC90ZXh0PgogIDxyZWN0IHg9IjE5NiIgeT0iNTcyIiB3aWR0aD0iMjg4IiBoZWlnaHQ9IjUyIiBmaWxsPSIjMWUwODQwIiByeD0iMTIiLz4KICA8cmVjdCB4PSIyMDgiIHk9IjU4NCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4IiBmaWxsPSJ1cmwoI2cyKSIgcng9IjgiLz4KICA8dGV4dCB4PSIyMjIiIHk9IjYwMyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7imJU8L3RleHQ+CiAgPHRleHQgeD0iMjQ4IiB5PSI1OTIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSJ3aGl0ZSI+S8OhdsOpesOzPC90ZXh0PgogIDx0ZXh0IHg9IjI0OCIgeT0iNjA4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjUpIj5UZWduYXAsIDA4OjQ0PC90ZXh0PgogIDx0ZXh0IHg9IjQ3NiIgeT0iNjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2U1MzgzNSIgdGV4dC1hbmNob3I9ImVuZCI+LSQ1LjQwPC90ZXh0PgogIDwhLS0gTmF2IGJhciAtLT4KICA8cmVjdCB4PSIxODAiIHk9IjYzMiIgd2lkdGg9IjMyMCIgaGVpZ2h0PSI1NiIgZmlsbD0iIzE1MDAzMCIvPgogIDx0ZXh0IHg9IjIzMiIgeT0iNjY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+PoDwvdGV4dD4KICA8dGV4dCB4PSIzMDQiIHk9IjY2NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfk4g8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMzc2IiBjeT0iNjUyIiByPSIyMiIgZmlsbD0idXJsKCNnMSkiLz4KICA8dGV4dCB4PSIzNzYiIHk9IjY2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPu+8izwvdGV4dD4KICA8dGV4dCB4PSI0NDgiIHk9IjY2NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfkrM8L3RleHQ+CiAgPHRleHQgeD0iNDU2IiB5PSI2NjQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwIj54PC90ZXh0PgogIDx0ZXh0IHg9IjQ4MCIgeT0iNjY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+RpDwvdGV4dD4KICA8IS0tIEhvbWUgaW5kaWNhdG9yIC0tPgogIDxyZWN0IHg9IjMwMCIgeT0iNjk4IiB3aWR0aD0iODAiIGhlaWdodD0iNCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjMpIiByeD0iMiIvPgo8L3N2Zz4K"
-    alt="Coach sablon"
+<div class="example-block">
+    <span class="example-label">Hirtelen döntés</span>
+    <p class="example-sentence">I'll have a cappuccino.</p>
     
+    <ul class="example-analysis">
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">will</code>
+            <span class="example-desc">szándék — az éppen megszületett döntés (Mood)</span>
+        </li>
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">simple</code>
+            <span class="example-desc">egyetlen, lezárt cselekvés (Aspect)</span>
+        </li>
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">non-past</code>
+            <span class="example-desc">most, a jelen pillanatban (Tense)</span>
+        </li>
+        
+    </ul>
     
-    loading="lazy"
-    
-/>
-
+    <p class="example-note">A will azért van ott, mert szándékot fejez ki — nem azért, mert „jövő idő”.</p>
 </div>
+
+
             
-            <div class="gallery-item">
+            
 
-<img
-    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2ODAgNzIwIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjcyMCI+CiAgPCEtLSBQaG9uZSBtb2NrdXAgb3V0ZXIgLS0+CiAgPHJlY3QgeD0iMTYwIiB5PSIwIiB3aWR0aD0iMzYwIiBoZWlnaHQ9IjcyMCIgZmlsbD0iIzFhMDUzMyIgcng9IjUyIi8+CiAgPHJlY3QgeD0iMTY4IiB5PSI4IiB3aWR0aD0iMzQ0IiBoZWlnaHQ9IjcwNCIgZmlsbD0iIzI0MGE0NSIgcng9IjQ2Ii8+CiAgPCEtLSBOb3RjaCAtLT4KICA8cmVjdCB4PSIyODAiIHk9IjE4IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMWEwNTMzIiByeD0iMTQiLz4KICA8IS0tIFNjcmVlbiAtLT4KICA8cmVjdCB4PSIxODAiIHk9IjU2IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjYxNiIgZmlsbD0iIzBkMDAyMCIgcng9IjMyIi8+CiAgPCEtLSBTdGF0dXMgYmFyIC0tPgogIDxyZWN0IHg9IjE4OCIgeT0iNjYiIHdpZHRoPSIzMDQiIGhlaWdodD0iMjQiIGZpbGw9IiMwZDAwMjAiLz4KICA8dGV4dCB4PSIxOTgiIHk9IjgyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIj45OjQxPC90ZXh0PgogIDx0ZXh0IHg9IjQ1NiIgeT0iODIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNykiIHRleHQtYW5jaG9yPSJlbmQiPuKXj+KXj+KXjzwvdGV4dD4KICA8IS0tIEFwcCBoZWFkZXIgLS0+CiAgPHJlY3QgeD0iMTg4IiB5PSI5NiIgd2lkdGg9IjMwNCIgaGVpZ2h0PSI1NiIgZmlsbD0iIzE1MDAzMCIvPgogIDx0ZXh0IHg9IjM0MCIgeT0iMTMwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1vYmlsZUNvbW1hbmQ8L3RleHQ+CiAgPCEtLSBIZXJvIGNhcmQgLS0+CiAgPHJlY3QgeD0iMTk2IiB5PSIxNjQiIHdpZHRoPSIyODgiIGhlaWdodD0iMTQ4IiBmaWxsPSIjNjczQUI3IiByeD0iMjAiLz4KICA8cmVjdCB4PSIxOTYiIHk9IjE2NCIgd2lkdGg9IjI4OCIgaGVpZ2h0PSIxNDgiIGZpbGw9InVybCgjZzEpIiByeD0iMjAiLz4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZzEiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzY3M0FCNyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwMEJDRDQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcyIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMCI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM2NzNBQjciIHN0b3Atb3BhY2l0eT0iMC44Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAwQkNENCIgc3RvcC1vcGFjaXR5PSIwLjgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDx0ZXh0IHg9IjIxNiIgeT0iMjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjgpIj5FZ3llbmxlZzwvdGV4dD4KICA8dGV4dCB4PSIyMTYiIHk9IjIzMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIj4kMjQsODMxLjUwPC90ZXh0PgogIDx0ZXh0IHg9IjIxNiIgeT0iMjU2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIj4rJDEsMjQwLjAwICg1LjIlKSBtYTwvdGV4dD4KICA8cmVjdCB4PSIyMTYiIHk9IjI3MiIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIyOCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjE1KSIgcng9IjE0Ii8+CiAgPHRleHQgeD0iMjY2IiB5PSIyOTEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UsOpc3psZXRlazwvdGV4dD4KICA8IS0tIFF1aWNrIGFjdGlvbnMgLS0+CiAgPHRleHQgeD0iMTk2IiB5PSIzMzgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuOSkiPkd5b3JzIG3FsXZlbGV0ZWs8L3RleHQ+CiAgPHJlY3QgeD0iMTk2IiB5PSIzNTAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgZmlsbD0iIzFlMDg0MCIgcng9IjE2Ii8+CiAgPHRleHQgeD0iMjI4IiB5PSIzNzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5OkPC90ZXh0PgogIDx0ZXh0IHg9IjIyOCIgeT0iNDA0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Lw7xsZMOpczwvdGV4dD4KICA8cmVjdCB4PSIyNzIiIHk9IjM1MCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMWUwODQwIiByeD0iMTYiLz4KICA8dGV4dCB4PSIzMDQiIHk9IjM3NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfk6U8L3RleHQ+CiAgPHRleHQgeD0iMzA0IiB5PSI0MDQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNykiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZvZ2Fkw6FzPC90ZXh0PgogIDxyZWN0IHg9IjM0OCIgeT0iMzUwIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIGZpbGw9IiMxZTA4NDAiIHJ4PSIxNiIvPgogIDx0ZXh0IHg9IjM4MCIgeT0iMzc2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+SszwvdGV4dD4KICA8dGV4dCB4PSIzODAiIHk9IjQwNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC43KSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+S8OhcnR5YTwvdGV4dD4KICA8cmVjdCB4PSI0MjQiIHk9IjM1MCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMWUwODQwIiByeD0iMTYiLz4KICA8dGV4dCB4PSI0NTYiIHk9IjM3NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfk4o8L3RleHQ+CiAgPHRleHQgeD0iNDU2IiB5PSI0MDQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNykiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJpcG9ydDwvdGV4dD4KICA8IS0tIFRyYW5zYWN0aW9ucyAtLT4KICA8dGV4dCB4PSIxOTYiIHk9IjQ0MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC45KSI+VHJhbnpha2Npw7NrPC90ZXh0PgogIDxyZWN0IHg9IjE5NiIgeT0iNDUyIiB3aWR0aD0iMjg4IiBoZWlnaHQ9IjUyIiBmaWxsPSIjMWUwODQwIiByeD0iMTIiLz4KICA8cmVjdCB4PSIyMDgiIHk9IjQ2NCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4IiBmaWxsPSJ1cmwoI2cyKSIgcng9IjgiLz4KICA8dGV4dCB4PSIyMjIiIHk9IjQ4MyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5uSPC90ZXh0PgogIDx0ZXh0IHg9IjI0OCIgeT0iNDcyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0id2hpdGUiPk9ubGluZSB2w6Fzw6FybMOhczwvdGV4dD4KICA8dGV4dCB4PSIyNDgiIHk9IjQ4OCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC41KSI+TWEsIDE0OjMyPC90ZXh0PgogIDx0ZXh0IHg9IjQ3NiIgeT0iNDgwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2U1MzgzNSIgdGV4dC1hbmNob3I9ImVuZCI+LSQ0OC45OTwvdGV4dD4KICA8cmVjdCB4PSIxOTYiIHk9IjUxMiIgd2lkdGg9IjI4OCIgaGVpZ2h0PSI1MiIgZmlsbD0iIzFlMDg0MCIgcng9IjEyIi8+CiAgPHJlY3QgeD0iMjA4IiB5PSI1MjQiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyOCIgZmlsbD0idXJsKCNnMikiIHJ4PSI4Ii8+CiAgPHRleHQgeD0iMjIyIiB5PSI1NDMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+SsDwvdGV4dD4KICA8dGV4dCB4PSIyNDgiIHk9IjUzMiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IndoaXRlIj5GaXpldMOpcyDDqXJrZXpldHQ8L3RleHQ+CiAgPHRleHQgeD0iMjQ4IiB5PSI1NDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuNSkiPlRlZ25hcCwgMDk6MTU8L3RleHQ+CiAgPHRleHQgeD0iNDc2IiB5PSI1NDAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjNGFkZTgwIiB0ZXh0LWFuY2hvcj0iZW5kIj4rJDEsMjAwLjAwPC90ZXh0PgogIDxyZWN0IHg9IjE5NiIgeT0iNTcyIiB3aWR0aD0iMjg4IiBoZWlnaHQ9IjUyIiBmaWxsPSIjMWUwODQwIiByeD0iMTIiLz4KICA8cmVjdCB4PSIyMDgiIHk9IjU4NCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4IiBmaWxsPSJ1cmwoI2cyKSIgcng9IjgiLz4KICA8dGV4dCB4PSIyMjIiIHk9IjYwMyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7imJU8L3RleHQ+CiAgPHRleHQgeD0iMjQ4IiB5PSI1OTIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSJ3aGl0ZSI+S8OhdsOpesOzPC90ZXh0PgogIDx0ZXh0IHg9IjI0OCIgeT0iNjA4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjUpIj5UZWduYXAsIDA4OjQ0PC90ZXh0PgogIDx0ZXh0IHg9IjQ3NiIgeT0iNjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2U1MzgzNSIgdGV4dC1hbmNob3I9ImVuZCI+LSQ1LjQwPC90ZXh0PgogIDwhLS0gTmF2IGJhciAtLT4KICA8cmVjdCB4PSIxODAiIHk9IjYzMiIgd2lkdGg9IjMyMCIgaGVpZ2h0PSI1NiIgZmlsbD0iIzE1MDAzMCIvPgogIDx0ZXh0IHg9IjIzMiIgeT0iNjY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+PoDwvdGV4dD4KICA8dGV4dCB4PSIzMDQiIHk9IjY2NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfk4g8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMzc2IiBjeT0iNjUyIiByPSIyMiIgZmlsbD0idXJsKCNnMSkiLz4KICA8dGV4dCB4PSIzNzYiIHk9IjY2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPu+8izwvdGV4dD4KICA8dGV4dCB4PSI0NDgiIHk9IjY2NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfkrM8L3RleHQ+CiAgPHRleHQgeD0iNDU2IiB5PSI2NjQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwIj54PC90ZXh0PgogIDx0ZXh0IHg9IjQ4MCIgeT0iNjY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+RpDwvdGV4dD4KICA8IS0tIEhvbWUgaW5kaWNhdG9yIC0tPgogIDxyZWN0IHg9IjMwMCIgeT0iNjk4IiB3aWR0aD0iODAiIGhlaWdodD0iNCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjMpIiByeD0iMiIvPgo8L3N2Zz4K"
-    alt="Recept sablon"
+<div class="example-block">
+    <span class="example-label">Tervezett esemény</span>
+    <p class="example-sentence">I'm meeting you at three.</p>
     
+    <ul class="example-analysis">
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">—</code>
+            <span class="example-desc">nincs modális segédige — tényt közlünk</span>
+        </li>
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">continuous</code>
+            <span class="example-desc">a találkozó folyamata már megindult (Aspect)</span>
+        </li>
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">non-past</code>
+            <span class="example-desc">a cselekvés nincs a múltba tolva (Tense)</span>
+        </li>
+        
+    </ul>
     
-    loading="lazy"
-    
-/>
-
+    <p class="example-note">Nem „jövő idő” — a continuous azt fejezi ki, hogy az esemény már zajlik a terveidben.</p>
 </div>
+
+
+            
+            
+
+<div class="example-block">
+    <span class="example-label">Before logika</span>
+    <p class="example-sentence">I've never been there.</p>
+    
+    <ul class="example-analysis">
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">—</code>
+            <span class="example-desc">nincs modális segédige — tényt közlünk</span>
+        </li>
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">perfect</code>
+            <span class="example-desc">a múlt tapasztalat a jelenhez kapcsolódik (Aspect)</span>
+        </li>
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">non-past</code>
+            <span class="example-desc">a kapcsolat most, a jelen pillanatban él (Tense)</span>
+        </li>
+        
+    </ul>
+    
+    <p class="example-note">A perfect nem „befejezett” — azt jelenti: valami megtörtént a múltban, és annak köze van a mosthoz.</p>
+</div>
+
+
+            
+            
+
+<div class="example-block">
+    <span class="example-label">Folyamat a múltban</span>
+    <p class="example-sentence">She was reading when I called.</p>
+    
+    <ul class="example-analysis">
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">—</code>
+            <span class="example-desc">nincs modális segédige</span>
+        </li>
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">continuous</code>
+            <span class="example-desc">belehelyezkedünk az olvasás folyamatába (Aspect)</span>
+        </li>
+        
+        <li class="example-analysis-item">
+            <code class="example-tag">past</code>
+            <span class="example-desc">a cselekvés a múltba van tolva (Tense)</span>
+        </li>
+        
+    </ul>
+    
+    <p class="example-note">Az I called simple past — puszta tény. A was reading continuous — belülről látjuk a folyamatot.</p>
+</div>
+
+
             
         </div>
         
@@ -1908,10 +1998,239 @@ textarea.input, .form-field textarea {
 </section>
 
 
+        
+            
+            
+            
+
+<section class="quotes py-24">
+    <div class="quotes-inner max-w-7xl mx-auto px-8">
+        
+        <div class="section-header text-center mb-12">
+            <div class="section-eyebrow">
+
+<span class="badge badge-default">A tudományos valóság</span>
+
+</div>
+            
+
+
+
+<h2 class="section-title">Nem a mi véleményünk. A nyelvészet álláspontja.</h2>
+
+
+            
+
+
+<p class="section-subtitle">A modern leíró nyelvészet — amelyet a Cambridge-i Egyetem alapművei is megerősítenek — régóta tudja, amit a hagyományos oktatás nem tanít.</p>
+
+
+        </div>
+        
+        
+        <div class="quotes-list">
+            
+            
+
+<figure class="quote-block">
+    <blockquote class="quote-block-text">English has two primary tense categories, preterite and present, marked by verb inflection.</blockquote>
     
+    <figcaption class="quote-block-cite">Huddleston, R., & Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press. (Ch. 3, §4)</figcaption>
+    
+</figure>
+
+
+            
+            
+
+<figure class="quote-block">
+    <blockquote class="quote-block-text">...it is easy to see that English has no future tense: will and shall belong grammatically with must, may, and can, and are modal auxiliaries, not tense auxiliaries.</blockquote>
+    
+    <figcaption class="quote-block-cite">Huddleston, R., & Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press. (§2.4)</figcaption>
+    
+</figure>
+
+
+            
+            
+
+<figure class="quote-block">
+    <blockquote class="quote-block-text">Aspects are different ways of viewing the internal temporal constituency of a situation.</blockquote>
+    
+    <figcaption class="quote-block-cite">Comrie, B. (1976). Aspect. Cambridge University Press. (p. 3)</figcaption>
+    
+</figure>
+
+
+            
+            
+
+<figure class="quote-block">
+    <blockquote class="quote-block-text">The modal verbs indicate the speaker's assessment of whether the state of affairs is simply the case, necessarily the case, or possibly the case.</blockquote>
+    
+    <figcaption class="quote-block-cite">Yule, G. (1998). Explaining English Grammar. Oxford University Press. (p. 89)</figcaption>
+    
+</figure>
+
+
+            
+            
+
+<figure class="quote-block quote-block--accent">
+    <blockquote class="quote-block-text">Tense + (Modal) + (Perfect) + (Progressive) + Verb — Tense occurs only once in the main verb constituent; it affects the form of the first word in the main verb.</blockquote>
+    
+    <figcaption class="quote-block-cite">Morenberg, M. (1991). Doing Grammar. Oxford University Press. (p. 69)</figcaption>
+    
+</figure>
+
+
+            
+        </div>
         
+    </div>
+</section>
+
+
         
+            
+            
+            
+
+<section class="fit-qualifier py-24">
+    <div class="fit-qualifier-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
+            
+
+
+
+<h2 class="section-title">Kinek szól — és kinek nem.</h2>
+
+
+            
+
+
+<p class="section-subtitle">Már ismered az alapformákat. Tanultad az igeidőket. És mégis megállsz egy mondat előtt. Pontosan ezt oldja meg ez a rendszer.</p>
+
+
+        </div>
+        <div class="fit-qualifier-grid grid grid-cols-2 gap-8">
+            
+            <div class="fit-qualifier-column is-positive">
+                <h3 class="fit-qualifier-title">Neked való, ha...</h3>
+                <ul class="fit-qualifier-list">
+                    
+                    <li class="fit-qualifier-item">Ismered a formákat, de a használatuk még nem automatikus</li>
+                    
+                    <li class="fit-qualifier-item">Tudod a szabályt, mégis elbizonytalanodsz megszólalás előtt</li>
+                    
+                    <li class="fit-qualifier-item">Tiszta mentális modellt szeretnél, nem újabb szabályokat</li>
+                    
+                    <li class="fit-qualifier-item">B1 vagy annál magasabb szinten tanulsz angolul</li>
+                    
+                    <li class="fit-qualifier-item">Tanárként logikusabb magyarázatot keresel az igeidőkre</li>
+                    
+                    <li class="fit-qualifier-item">Autodidaktaként saját tempódban szeretnél haladni</li>
+                    
+                </ul>
+            </div>
+            
+            
+            <div class="fit-qualifier-column is-negative">
+                <h3 class="fit-qualifier-title">Nem neked való, ha...</h3>
+                <ul class="fit-qualifier-list">
+                    
+                    <li class="fit-qualifier-item">Teljesen kezdő vagy — még az alapszókincs hiányzik</li>
+                    
+                    <li class="fit-qualifier-item">Kész bestsellert vársz Amazon-sikerrel</li>
+                    
+                    <li class="fit-qualifier-item">Csak egy újabb igeidő-táblázatot keresel</li>
+                    
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+
         
+            
+            
+            
+
+<section class="instructor-profiles py-24">
+    <div class="instructor-profiles-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
+            
+
+
+
+<h2 class="section-title">A szerzőről</h2>
+
+
+            
+
+
+<p class="section-subtitle">Fejlesztőmérnök, aki mérnöki logikával közelített az angol igeidőkhöz — és megtalálta azt, amit a tankönyvek elfednek.</p>
+
+
+        </div>
+        
+        <div class="instructor-profiles-grid grid grid-cols-3 gap-8">
+            
+            <div class="instructor-card">
+                <div class="instructor-photo">
+
+<img
+    src="assets/bakocs-gyorgy.jpg"
+    alt="Bakocs György"
+    
+    
+    loading="lazy"
+    
+/>
+
+</div>
+                <div class="instructor-info">
+                    
+
+<span class="badge badge-brand">Szerző</span>
+
+
+                    <h3 class="instructor-name">Bakocs György</h3>
+                    <p class="instructor-title">Fejlesztőmérnök · Nyelvtanár · TEFL-minősített</p>
+                    
+
+
+<p class="instructor-bio">Közel három évtized fejlesztőmérnöki munka. Majdnem egy évtized Malajziában, ahol az angol nem tantárgy volt, hanem mindennapi valóság — a munka, az élet és a gyereknevelés nyelve. TEFL-képesítés megszerzése, majd egy Instagram- és YouTube-csatorna, ahol TV-sorozatok alapján mutatta be az angol idiómákat. Majd egy kérdés, amely újra és újra felmerült: miért nehezíti meg a hagyományos tizenkét igeidős modell a tanulást, ahelyett hogy segítene? Ez a könyv — és a videókurzus — a válasz.</p>
+
+
+                    
+                    <ul class="instructor-credentials">
+                        
+                        <li>~30 év fejlesztőmérnöki tapasztalat</li>
+                        
+                        <li>Közel 1 évtized Malajziában — napi angol nyelvhasználat</li>
+                        
+                        <li>TEFL-minősítés (Teaching English as a Foreign Language)</li>
+                        
+                        <li>Instagram & YouTube csatorna — angol idiómák TV-sorozatokból</li>
+                        
+                    </ul>
+                    
+                </div>
+            </div>
+            
+        </div>
+        
+    </div>
+</section>
+
+
+        
+            
+            
+            
 
 <section class="testimonials py-24">
     <div class="testimonials-inner max-w-7xl mx-auto px-8">
@@ -1920,13 +2239,13 @@ textarea.input, .form-field textarea {
 
 
 
-<h2 class="section-title">Ők már elkészítették az eBook-jukat</h2>
+<h2 class="section-title">Mit mondanak azok, akik már olvasták</h2>
 
 
             
 
 
-<p class="section-subtitle">Valódi vásárlók, valódi eredmények.</p>
+<p class="section-subtitle">Valódi visszajelzések B1+ tanulóktól, tanároktól és autodidaktáktól.</p>
 
 
         </div>
@@ -1935,7 +2254,7 @@ textarea.input, .form-field textarea {
             
             
 
-<div class="testimonial-card">
+<div class="testimonial-card is-featured">
     <div class="testimonial-rating">
 
 
@@ -1946,33 +2265,22 @@ textarea.input, .form-field textarea {
         
 
 
-<p>Fizettem a €27-et, választottam egy témát, 2 óra alatt elkészítettem az eBook-ot, és feltöltöttem Amazonra. Egyszerű folyamat — nagyon elégedett vagyok!</p>
+<p>Évek óta tudtam a szabályokat, de soha nem voltam biztos benne, hogy melyiket mikor kell használni. Ez a könyv végre megmagyarázta a miértet. Most már nem keresgelek — építek.</p>
 
 
     </blockquote>
     <div class="testimonial-author">
-        <div class="testimonial-avatar">
-
-<img
-    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MiA2MiIgd2lkdGg9IjYyIiBoZWlnaHQ9IjYyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYXYxIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM2NzNBQjciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDBCQ0Q0Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjMxIiByPSIzMSIgZmlsbD0idXJsKCNhdjEpIi8+CiAgPGNpcmNsZSBjeD0iMzEiIGN5PSIyNCIgcj0iMTEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC45KSIvPgogIDxlbGxpcHNlIGN4PSIzMSIgY3k9IjU2IiByeD0iMTgiIHJ5PSIxMyIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIi8+Cjwvc3ZnPgo="
-    alt="Kovács Péter"
-    
-    
-    loading="lazy"
-    
-/>
-
-</div>
+        
         <div class="testimonial-meta">
             
 
 
 
-<h4 class="testimonial-name">Kovács Péter</h4>
+<h4 class="testimonial-name">Kovács Ildikó</h4>
 
 
-            <span class="testimonial-position">Kindle kiadó</span>
-            <span class="testimonial-company">Hitelesített vásárló</span>
+            <span class="testimonial-position">B2 szintű tanuló</span>
+            <span class="testimonial-company">Olvasói visszajelzés</span>
         </div>
     </div>
 </div>
@@ -1992,33 +2300,22 @@ textarea.input, .form-field textarea {
         
 
 
-<p>Néhány napja vettem a €27-es csomagot és az értéke exponenciálisan meghaladja az árat. Már 3 PDF eBook-ot készítettem — nagyon intuitív, és a közösség is fantasztikusan támogató.</p>
+<p>Angoltanárként teljesen új szemszögből látom az igei szerkezeteket. A három pillér nem csak egyszerűbb — pontosabb is. Mostantól így tanítom.</p>
 
 
     </blockquote>
     <div class="testimonial-author">
-        <div class="testimonial-avatar">
-
-<img
-    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MiA2MiIgd2lkdGg9IjYyIiBoZWlnaHQ9IjYyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYXYyIiB4MT0iMCIgeTE9IjEiIHgyPSIxIiB5Mj0iMCI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMEJDRDQiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNjczQUI3Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjMxIiByPSIzMSIgZmlsbD0idXJsKCNhdjIpIi8+CiAgPGNpcmNsZSBjeD0iMzEiIGN5PSIyNCIgcj0iMTEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC45KSIvPgogIDxlbGxpcHNlIGN4PSIzMSIgY3k9IjU2IiByeD0iMTgiIHJ5PSIxMyIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjcpIi8+Cjwvc3ZnPgo="
-    alt="Nagy Anna"
-    
-    
-    loading="lazy"
-    
-/>
-
-</div>
+        
         <div class="testimonial-meta">
             
 
 
 
-<h4 class="testimonial-name">Nagy Anna</h4>
+<h4 class="testimonial-name">Szabó Péter</h4>
 
 
-            <span class="testimonial-position">Első könyves szerző</span>
-            <span class="testimonial-company">Hitelesített vásárló</span>
+            <span class="testimonial-position">Általános iskolai angoltanár</span>
+            <span class="testimonial-company">Olvasói visszajelzés</span>
         </div>
     </div>
 </div>
@@ -2038,7 +2335,7 @@ textarea.input, .form-field textarea {
         
 
 
-<p>4 nap alatt elkészítettem az első könyvemet. 50+ éves holistikus életvezetési tanácsadóként csodálatos élmény volt — az eBook gyönyörű és azonnal publikálható!</p>
+<p>A videókurzust egy délután végignéztem, és többet értett meg az agyam, mint öt év tanulás alatt. A „before logika” egy mondat alatt leesett — a perfect azonnal érthető lett.</p>
 
 
     </blockquote>
@@ -2049,11 +2346,46 @@ textarea.input, .form-field textarea {
 
 
 
-<h4 class="testimonial-name">Dr. Molnár Éva</h4>
+<h4 class="testimonial-name">Nagy Gábor</h4>
 
 
-            <span class="testimonial-position">Holistikus életvezetési tanácsadó</span>
-            <span class="testimonial-company">Hitelesített vásárló</span>
+            <span class="testimonial-position">IT szakember, önálló tanuló</span>
+            <span class="testimonial-company">Olvasói visszajelzés</span>
+        </div>
+    </div>
+</div>
+
+
+            
+            
+
+<div class="testimonial-card">
+    <div class="testimonial-rating">
+
+
+<span class="rating" aria-label="5 / 5 csillag"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></span>
+
+</div>
+    <blockquote class="testimonial-quote">
+        
+
+
+<p>Fejlesztőmérnökként azonnal megragadott a mérnöki megközelítés. Három elem, fix sorrend, te döntöd el a bemeneteket. Végre van egy rendszer, amit ért az agyam.</p>
+
+
+    </blockquote>
+    <div class="testimonial-author">
+        
+        <div class="testimonial-meta">
+            
+
+
+
+<h4 class="testimonial-name">Tóth Zsuzsa</h4>
+
+
+            <span class="testimonial-position">Szoftverfejlesztő</span>
+            <span class="testimonial-company">Olvasói visszajelzés</span>
         </div>
     </div>
 </div>
@@ -2066,127 +2398,86 @@ textarea.input, .form-field textarea {
 </section>
 
 
+        
+            
+            
+            
+
+<section class="hero py-24">
+    <div class="hero-inner max-w-7xl mx-auto px-8 grid grid-cols-2 gap-16 items-center">
+        <div class="hero-content flex flex-col gap-6">
+            <div class="hero-eyebrow">
+
+<span class="badge badge-default">Könyv + Videókurzus</span>
+
+</div>
+            
+
+
+
+<h2 class="hero-title">Kevesebb szabály. Több megértés.</h2>
+
+
+            
+
+
+<p class="hero-subtitle">A könyv elmagyarázza a logikát. A videókurzus vizuálisan is rögzíti. Együtt végleg felváltják az évek alatt felgyülemlett szabálymagolást.</p>
+
+
+            
+            
+            <div class="hero-actions flex gap-4 flex-wrap mt-2">
+                
+
+
+
+<a href="#pricing"
+   class="btn btn-primary"
+   >
+    Megnézem az árakat
+</a>
+
+
+
+                
+
+
+
+<a href="#book"
+   class="btn btn-secondary"
+   >
+    A könyvről
+</a>
+
+
+
+            </div>
+            
+        </div>
+        
+        <div class="hero-media">
+            
+
+<img
+    src="assets/2tenses-book.png"
+    alt="2 Tenses könyv borító"
     
-        
-        
-        
-
-<section class="bonuses py-24">
-    <div class="bonuses-inner section-inner">
-        <div class="section-header">
-            <div class="section-eyebrow">
-
-<span class="badge badge-brand">Csak ehhez az ajánlathoz</span>
-
-</div>
-            
+    
+    loading="lazy"
+    
+/>
 
 
-
-<h2 class="section-title">5 exkluzív bónusz — ingyen jár hozzá</h2>
-
-
-            
-
-
-<p class="section-subtitle">Az ajánlat értéke önmagában több mint €1 000 — te €27-et fizetsz érte.</p>
-
-
-        </div>
-        
-        <div class="bonuses-list">
-            
-            
-
-<div class="bonus-item">
-    <div class="bonus-number">1</div>
-    <div class="bonus-content">
-        <div class="bonus-header">
-            <strong class="bonus-title">Kereskedelmi licenc</strong>
-            <span class="bonus-value">€497 értékű</span>
-        </div>
-        <p class="bonus-description">Készíts eBook-okat ügyfeleid számára és értékesítsd őket — teljes joggal.</p>
-    </div>
-</div>
-
-
-            
-            
-
-<div class="bonus-item">
-    <div class="bonus-number">2</div>
-    <div class="bonus-content">
-        <div class="bonus-header">
-            <strong class="bonus-title">Heti élő coaching hívások</strong>
-            <span class="bonus-value">€197/hó értékű</span>
-        </div>
-        <p class="bonus-description">Élő Q&A a csapattal minden héten — kérdezz, tanulj, fejlődj.</p>
-    </div>
-</div>
-
-
-            
-            
-
-<div class="bonus-item">
-    <div class="bonus-number">3</div>
-    <div class="bonus-content">
-        <div class="bonus-header">
-            <strong class="bonus-title">Szerző weboldal útmutató</strong>
-            <span class="bonus-value">€250 értékű</span>
-        </div>
-        <p class="bonus-description">Lépésről lépésre: hogyan építs profi szerzői weboldalt és szerezz olvasókat.</p>
-    </div>
-</div>
-
-
-            
-            
-
-<div class="bonus-item">
-    <div class="bonus-number">4</div>
-    <div class="bonus-content">
-        <div class="bonus-header">
-            <strong class="bonus-title">Tartalom marketing eBook</strong>
-            <span class="bonus-value">€47 értékű</span>
-        </div>
-        <p class="bonus-description">Hogyan forgasd a tartalmadat vásárlókká — bevált rendszer.</p>
-    </div>
-</div>
-
-
-            
-            
-
-<div class="bonus-item">
-    <div class="bonus-number">5</div>
-    <div class="bonus-content">
-        <div class="bonus-header">
-            <strong class="bonus-title">Privát közösség — 40 000+ tag</strong>
-            <span class="bonus-value">€97/hó értékű</span>
-        </div>
-        <p class="bonus-description">Csatlakozz a világ legnagyobb eBook-írói közösségéhez. Tippek, visszajelzések, inspiráció.</p>
-    </div>
-</div>
-
-
-            
-        </div>
-        
-        
-        <div class="bonuses-total">
-            <span class="bonuses-total-label">Összesen €1 088+ értékű bónusz — mind ingyenes</span>
-            <span class="bonuses-total-value">€0</span>
         </div>
         
     </div>
 </section>
 
 
-    
         
-        
-        
+            
+            
+            
 
 <section class="pricing py-24">
     <div class="pricing-inner max-w-7xl mx-auto px-8 text-center">
@@ -2195,13 +2486,13 @@ textarea.input, .form-field textarea {
 
 
 
-<h2 class="section-title">KönyvSztar AI — élethosszig szóló hozzáférés</h2>
+<h2 class="section-title">Egyszerű árak, semmi meglepetés</h2>
 
 
             
 
 
-<p class="section-subtitle">Fizess egyszer. Használd örökre. Nincs előfizetés.</p>
+<p class="section-subtitle">Egyszeri fizetés. Nincs előfizetés. A tartalom a tiéd marad.</p>
 
 
         </div>
@@ -2217,25 +2508,243 @@ textarea.input, .form-field textarea {
 
 
 
-<h3 class="pricing-title">Starter</h3>
+<h3 class="pricing-title">Könyv</h3>
 
 
         
     </div>
     <div class="pricing-price">
         
-        <span class="pricing-amount">Ingyenes</span>
-        
-        
+        <span class="pricing-amount"
+            
+            >4 990 Ft</span>
+        <span class="pricing-period"
+            >egyszeri</span>
+        <span class="pricing-note"
+            >digitális PDF formátum</span>
     </div>
     
     <ul class="pricing-features">
         
-        <li>3 eBook projekt</li>
+        <li>2 Tenses könyv (digitális PDF)</li>
         
-        <li>5 AI generálás/hó</li>
+        <li>Letölthető, bárhol olvasható</li>
         
-        <li>10 sablon</li>
+        <li>Egyszeri vásárlás — örök hozzáférés</li>
+        
+        <li>Teljes elméleti keret és példák</li>
+        
+        <li>80/20 elvű felépítés</li>
+        
+    </ul>
+    
+    <div class="pricing-action">
+        
+
+
+
+<a href="/book/checkout"
+   class="btn btn-secondary"
+   >
+    Megrendelem a könyvet
+</a>
+
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="pricing-card is-featured">
+    <div class="pricing-header-row">
+        
+
+
+
+<h3 class="pricing-title">Könyv + Videókurzus</h3>
+
+
+        
+
+<span class="badge badge-brand">Legjobb ár</span>
+
+
+    </div>
+    <div class="pricing-price">
+        <span class="pricing-original">19 990 Ft</span>
+        <span class="pricing-amount"
+            
+            >17 990 Ft</span>
+        <span class="pricing-period"
+            >egyszeri</span>
+        <span class="pricing-note"
+            >könyv + teljes kurzus</span>
+    </div>
+    
+    <ul class="pricing-features">
+        
+        <li>2 Tenses könyv (digitális PDF)</li>
+        
+        <li>Teljes videókurzus — 13 videó, ~100 perc</li>
+        
+        <li>Tense / Aspect / Mood vizuálisan bemutatva</li>
+        
+        <li>Mondatelemzés és mondatépítés gyakorlatban</li>
+        
+        <li>Egyszeri vásárlás — örök hozzáférés</li>
+        
+    </ul>
+    
+    <div class="pricing-action">
+        
+
+
+
+<a href="/bundle/checkout"
+   class="btn btn-primary"
+   >
+    Megrendelem a csomagot
+</a>
+
+
+
+    </div>
+</div>
+
+
+            
+            
+
+<div class="pricing-card">
+    <div class="pricing-header-row">
+        
+
+
+
+<h3 class="pricing-title">Videókurzus</h3>
+
+
+        
+    </div>
+    <div class="pricing-price">
+        
+        <span class="pricing-amount"
+            
+            >15 000 Ft</span>
+        <span class="pricing-period"
+            >egyszeri</span>
+        <span class="pricing-note"
+            >13 videó, ~100 perc</span>
+    </div>
+    
+    <ul class="pricing-features">
+        
+        <li>Teljes videókurzus — 13 videó</li>
+        
+        <li>Kb. 100 perc strukturált anyag</li>
+        
+        <li>Tense / Aspect / Mood vizuálisan</li>
+        
+        <li>Mondatelemzés és mondatépítés</li>
+        
+        <li>Egyszeri vásárlás — örök hozzáférés</li>
+        
+    </ul>
+    
+    <div class="pricing-action">
+        
+
+
+
+<a href="/course/checkout"
+   class="btn btn-secondary"
+   >
+    Megrendelem a kurzust
+</a>
+
+
+
+    </div>
+</div>
+
+
+            
+        </div>
+        
+    </div>
+</section>
+
+
+        
+            
+            
+            
+
+<section class="pricing py-24">
+    <div class="pricing-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
+            
+
+
+
+<h2 class="section-title">2 Tenses App — előfizetéses hozzáférés</h2>
+
+
+            
+
+
+<p class="section-subtitle">Gyakorolj naponta. Mondatról mondatra. Bármikor lemondható.</p>
+
+
+        </div>
+        
+        <div class="pricing-toggle inline-flex items-center gap-4 my-8" data-pricing-toggle>
+            <span>Havi</span>
+            <button class="toggle-switch" role="switch" aria-checked="false"></button>
+            <span>Éves</span>
+        </div>
+        
+        
+        <div class="pricing-grid grid grid-cols-3 gap-6 mt-8 text-left">
+            
+            
+
+<div class="pricing-card">
+    <div class="pricing-header-row">
+        
+
+
+
+<h3 class="pricing-title">Ingyenes</h3>
+
+
+        
+    </div>
+    <div class="pricing-price">
+        
+        <span class="pricing-amount"
+            data-price-monthly="0 Ft"
+            data-price-annual="0 Ft">0 Ft</span>
+        <span class="pricing-period"
+            >/hó</span>
+        <span class="pricing-note"
+            >Bankkártya nélkül</span>
+    </div>
+    
+    <ul class="pricing-features">
+        
+        <li>Napi 1 új mondat</li>
+        
+        <li>Alap magyarázatok</li>
+        
+        <li>Hirdetések</li>
+        
+        <li>Kedvencek mentése nem elérhető</li>
+        
+        <li>Ismétlő mondatok nem elérhetők</li>
         
     </ul>
     
@@ -2259,97 +2768,41 @@ textarea.input, .form-field textarea {
             
             
 
-<div class="pricing-card is-featured">
-    <div class="pricing-header-row">
-        
-
-
-
-<h3 class="pricing-title">Lifetime Deal</h3>
-
-
-        
-
-<span class="badge badge-brand">Legjobb érték</span>
-
-
-    </div>
-    <div class="pricing-price">
-        <span class="pricing-original">€324/év</span>
-        <span class="pricing-amount">€27</span>
-        
-        <span class="pricing-note">egyszeri fizetés, örökre</span>
-    </div>
-    
-    <ul class="pricing-features">
-        
-        <li>Korlátlan PDF projekt és eBook</li>
-        
-        <li>SzóMester™ AI (kreditek benne)</li>
-        
-        <li>100+ profi sablon</li>
-        
-        <li>Import: Word, PDF, URL, Google Docs</li>
-        
-        <li>Animált flipbook (10 egyszerre)</li>
-        
-        <li>Beépített képszerkesztő</li>
-        
-        <li>900 Google font</li>
-        
-        <li>Mind az 5 bónusz (€1 088+ értékű)</li>
-        
-        <li>Örökös frissítések</li>
-        
-        <li>24/7 chat support</li>
-        
-    </ul>
-    
-    <div class="pricing-action">
-        
-
-
-
-<a href="#offer"
-   class="btn btn-primary"
-   >
-    Élethosszig szóló hozzáférés — €27
-</a>
-
-
-
-    </div>
-</div>
-
-
-            
-            
-
 <div class="pricing-card">
     <div class="pricing-header-row">
         
 
 
 
-<h3 class="pricing-title">Csapat</h3>
+<h3 class="pricing-title">Alap</h3>
 
 
         
     </div>
     <div class="pricing-price">
         
-        <span class="pricing-amount">Egyedi</span>
-        
-        
+        <span class="pricing-amount"
+            data-price-monthly="3 990 Ft"
+            data-price-annual="2 990 Ft">3 990 Ft</span>
+        <span class="pricing-period"
+            data-period-monthly="/hó" data-period-annual="/hó">/hó</span>
+        <span class="pricing-note"
+            data-note-monthly="Bármikor lemondható" data-note-annual="35 880 Ft/év — 25% megtakarítás">Bármikor lemondható</span>
     </div>
     
     <ul class="pricing-features">
         
-        <li>Minden ami Lifetime-ban</li>
+        <li>Teljes hozzáférés az apphoz</li>
         
-        <li>5-20 felhasználó</li>
+        <li>Több ezer interaktív mondat</li>
         
-        <li>Dedikált support</li>
+        <li>A1–C2 szintekhez igazítva</li>
+        
+        <li>Lépésről lépésre vezető magyarázatok</li>
+        
+        <li>Hirdetésmentes</li>
+        
+        <li>Bármikor lemondható</li>
         
     </ul>
     
@@ -2358,10 +2811,10 @@ textarea.input, .form-field textarea {
 
 
 
-<a href="/contact"
+<a href="/subscribe/basic"
    class="btn btn-secondary"
    >
-    Kapcsolatfelvétel
+    Előfizetek
 </a>
 
 
@@ -2371,61 +2824,78 @@ textarea.input, .form-field textarea {
 
 
             
-        </div>
+            
+
+<div class="pricing-card is-featured">
+    <div class="pricing-header-row">
         
+
+
+
+<h3 class="pricing-title">Pro</h3>
+
+
+        
+
+<span class="badge badge-brand">Legjobb ár</span>
+
+
     </div>
-</section>
-
-
+    <div class="pricing-price">
+        
+        <span class="pricing-amount"
+            data-price-monthly="7 990 Ft"
+            data-price-annual="5 990 Ft">7 990 Ft</span>
+        <span class="pricing-period"
+            data-period-monthly="/hó" data-period-annual="/hó">/hó</span>
+        <span class="pricing-note"
+            data-note-monthly="Bármikor lemondható" data-note-annual="71 880 Ft/év — 25% megtakarítás">Bármikor lemondható</span>
+    </div>
     
+    <ul class="pricing-features">
         
+        <li>Minden ami Alapban</li>
         
+        <li>Háromféle kontextus minden mondathoz</li>
+        
+        <li>Haladó elemzési módok</li>
+        
+        <li>Exportálható saját szójegyzetlista</li>
+        
+        <li>Prioritásos email support</li>
+        
+        <li>Bármikor lemondható</li>
+        
+    </ul>
+    
+    <div class="pricing-action">
         
 
-<section class="guarantee py-24">
-    <div class="guarantee-inner section-inner">
-        
-        <div class="guarantee-seal" aria-hidden="true">
-            <span class="guarantee-seal-text">30 nap</span>
-            <span class="guarantee-seal-label">Garancia</span>
-        </div>
-        
-        <div class="guarantee-content">
-            
 
 
-
-<h2 class="section-title">Próbálj ki mindent 30 napig. Ha nem tetszik, visszaadjuk a pénzed.</h2>
-
-
-            
-
-
-<p class="section-subtitle">Használd az AI-t, fedezd fel a sablonokat, csatlakozz egy coaching híváshoz, töltsd le az eBook-odat. Ha bármilyen okból nem megfelelő, csak jelezd és visszautaljuk a befizetett összeget — kérdések nélkül, stressz nélkül, nyomás nélkül.</p>
-
-
-            <p class="guarantee-days">30</p>
-            <div class="section-actions">
-
-
-
-<a href="#offer"
+<a href="/subscribe/pro"
    class="btn btn-primary"
    >
-    Igen, kipróbálom kockázat nélkül
+    Előfizetek Pro-ra
 </a>
 
 
+
+    </div>
 </div>
+
+
+            
         </div>
+        
     </div>
 </section>
 
 
-    
         
-        
-        
+            
+            
+            
 
 <section class="faq py-24">
     <div class="faq-inner max-w-7xl mx-auto px-8">
@@ -2438,11 +2908,6 @@ textarea.input, .form-field textarea {
 
 
             
-
-
-<p class="section-subtitle">Mindent megválaszolunk.</p>
-
-
         </div>
         
         <div class="faq-list max-w-3xl mx-auto" data-accordion>
@@ -2451,14 +2916,14 @@ textarea.input, .form-field textarea {
 
 <div class="accordion-item" data-accordion-item>
     <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-1">
-        Kié a szerzői jog az általam készített eBook-okhoz?
+        Mi a különbség a hagyományos és a 2 Tenses megközelítés között?
         <span class="accordion-icon" aria-hidden="true"></span>
     </button>
     <div class="accordion-body" id="accordion-1" hidden>
         
 
 
-<p>Teljesen a tied. Amit a KönyvSztar AI-val létrehozol, az a te szellemi tulajdonod — felhasználhatod, értékesítheted, átadhatod ügyfélnek.</p>
+<p>A hagyományos modell 12 (vagy 16) különálló igeidőt tanít, amelyeket külön-külön kell megjegyezni. A 2 Tenses megközelítés megmutatja, hogy ezek valójában nem igeidők, hanem igei szerkezetek — mindössze három elem (Tense, Aspect, Mood) kombinációi. Ha a három elemet megérted, bármilyen szerkezetet fel tudsz építeni fejből, táblázat nélkül.</p>
 
 
     </div>
@@ -2470,14 +2935,14 @@ textarea.input, .form-field textarea {
 
 <div class="accordion-item" data-accordion-item>
     <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-2">
-        Ez tényleg egyszeri fizetés?
+        Kell hozzá előzetes angoltudás?
         <span class="accordion-icon" aria-hidden="true"></span>
     </button>
     <div class="accordion-body" id="accordion-2" hidden>
         
 
 
-<p>Igen. €27-et fizetsz egyszer és örökre hozzáférsz — beleértve az összes jövőbeli frissítést is. Nincs havi díj, nincs meglepetés számla.</p>
+<p>A könyv és a kurzus B1 körüli szinthez ideális — tehát már ismered az alapvető formákat, de a használatuk még nem automatikus. Kezdőknek is hasznos lehet az elméleti keret, de a legtöbbet az húzza ki belőle, aki már találkozott az igeidőkkel, és most szeretné megérteni a logikájukat.</p>
 
 
     </div>
@@ -2489,14 +2954,14 @@ textarea.input, .form-field textarea {
 
 <div class="accordion-item" data-accordion-item>
     <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-3">
-        Kell AI krediteket vásárolnom a SzóMester™ használatához?
+        Mi van benne a videókurzusban?
         <span class="accordion-icon" aria-hidden="true"></span>
     </button>
     <div class="accordion-body" id="accordion-3" hidden>
         
 
 
-<p>Nem. Az Lifetime csomagban AI kreditek is benne vannak. Minden generálás, újraírás és fejezet a kreditkeretből megy — neked csak alkotni kell.</p>
+<p>13 videó, összesen kb. 100 perc. A kurzus a szemléletváltástól indul (miért hamis a 12 igeidős modell?), végigmegy a három pillér részletes bemutatásán (Tense, Aspect, Mood), majd mondatelemzéssel és mondatépítési gyakorlatokkal zárja. Minden videó kb. 4-10 perces, tömör és lényegre törő.</p>
 
 
     </div>
@@ -2508,14 +2973,14 @@ textarea.input, .form-field textarea {
 
 <div class="accordion-item" data-accordion-item>
     <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-4">
-        Hány eBook-ot készíthetek?
+        Hogyan kapom meg a könyvet vásárlás után?
         <span class="accordion-icon" aria-hidden="true"></span>
     </button>
     <div class="accordion-body" id="accordion-4" hidden>
         
 
 
-<p>Korlátlan számút. A Lifetime csomag korlátlan PDF projektet és exportálást tartalmaz — nincs mennyiségi határ.</p>
+<p>A sikeres vásárlás után azonnal letölthető PDF formátumban kapod meg a könyvet. A letöltési linket emailben is elküldjük a megadott email-címre.</p>
 
 
     </div>
@@ -2527,14 +2992,14 @@ textarea.input, .form-field textarea {
 
 <div class="accordion-item" data-accordion-item>
     <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-5">
-        Kell hozzá valamilyen szerkesztői vagy technikai tudás?
+        A könyv és a kurzus ugyanazt tartalmazza?
         <span class="accordion-icon" aria-hidden="true"></span>
     </button>
     <div class="accordion-body" id="accordion-5" hidden>
         
 
 
-<p>Egyáltalán nem. Ha tudsz kérdésekre válaszolni és kattintani, máris tudsz eBook-ot készíteni a KönyvSztar AI-val.</p>
+<p>Nem — kiegészítik egymást. A könyv elmélyül a részletekben: tudományos alap, részletes magyarázatok, példák és a saját tempódban való feldolgozás lehetősége. A videókurzus vizuálisan, lépésről lépésre mutatja be az igei szerkezetek felépítését — más feldolgozási módot kínál, nem ismétlést.</p>
 
 
     </div>
@@ -2546,52 +3011,14 @@ textarea.input, .form-field textarea {
 
 <div class="accordion-item" data-accordion-item>
     <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-6">
-        Frissíthetem az eBook-omat a publikálás után?
+        Van visszatérítési garancia?
         <span class="accordion-icon" aria-hidden="true"></span>
     </button>
     <div class="accordion-body" id="accordion-6" hidden>
         
 
 
-<p>Igen, korlátlan alkalommal. A tartalmad teljesen szerkeszthető marad — frissíts, exportálj újra, publikálj újra bármikor.</p>
-
-
-    </div>
-</div>
-
-
-            
-            
-
-<div class="accordion-item" data-accordion-item>
-    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-7">
-        Mi van, ha elakadok?
-        <span class="accordion-icon" aria-hidden="true"></span>
-    </button>
-    <div class="accordion-body" id="accordion-7" hidden>
-        
-
-
-<p>24/7 élő chat support vár rád az appban (valódi emberek), plusz heti live coaching hívásokhoz is hozzáférsz a bónusz részeként.</p>
-
-
-    </div>
-</div>
-
-
-            
-            
-
-<div class="accordion-item" data-accordion-item>
-    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-8">
-        Mi van, ha mégsem nekem való?
-        <span class="accordion-icon" aria-hidden="true"></span>
-    </button>
-    <div class="accordion-body" id="accordion-8" hidden>
-        
-
-
-<p>30 nap visszatérítési garancia — kérdések nélkül. Próbáld ki, ha nem tetszik, visszaadjuk az összeget.</p>
+<p>Igen. Ha a vásárlástól számított 14 napon belül nem vagy elégedett, visszatérítjük a teljes összeget — kérdések nélkül. Írj nekünk egy emailt és visszautaljuk.</p>
 
 
     </div>
@@ -2605,10 +3032,10 @@ textarea.input, .form-field textarea {
 </section>
 
 
-    
         
-        
-        
+            
+            
+            
 
 <section class="lead-form py-24">
     <div class="lead-form-inner max-w-2xl mx-auto px-8 text-center">
@@ -2617,13 +3044,13 @@ textarea.input, .form-field textarea {
 
 
 
-<h2 class="section-title">Maradj értesülve — ingyenes tippek eBook szerzőknek</h2>
+<h2 class="section-title">Értesülj elsőként az újdonságokról</h2>
 
 
             
 
 
-<p class="section-subtitle">Hetente egy email. Semmi spam. Bármikor leiratkozhatsz.</p>
+<p class="section-subtitle">Feliratkozók elsőként értesülnek az új tartalmakról, fejlesztésekről és akciókról.</p>
 
 
         </div>
@@ -2683,7 +3110,7 @@ textarea.input, .form-field textarea {
             
             
             <button type="submit" class="btn btn-primary w-full">
-                Feliratkozom — ingyen
+                Feliratkozom
             </button>
             
         </form>
@@ -2691,41 +3118,10 @@ textarea.input, .form-field textarea {
 </section>
 
 
-    
         
-        
-        
-
-<section class="countdown-banner py-12">
-    <div class="countdown-inner max-w-7xl mx-auto px-8 flex flex-wrap items-center justify-center gap-8">
-        
-        <p class="countdown-text">Az élethosszig szóló ajánlat korlátozott ideig elérhető!</p>
-        <div class="countdown-timer flex flex-wrap justify-center gap-5" data-countdown="2026-12-31T23:59:59">
-            <span class="flex flex-col items-center" data-countdown-days>--</span><em>nap</em>
-            <span class="flex flex-col items-center" data-countdown-hours>--</span><em>óra</em>
-            <span class="flex flex-col items-center" data-countdown-minutes>--</span><em>perc</em>
-            <span class="flex flex-col items-center" data-countdown-seconds>--</span><em>mp</em>
-        </div>
-        
-
-
-
-<a href="#offer"
-   class="btn btn-primary"
-   >
-    Igen, kérem a Lifetime hozzáférést — €27
-</a>
-
-
-
-    </div>
-</section>
-
-
-    
-        
-        
-        
+            
+            
+            
 
 <footer class="footer py-16">
     <div class="footer-inner max-w-7xl mx-auto px-8 grid grid-cols-[auto_1fr_auto] gap-16 items-start">
@@ -2733,8 +3129,8 @@ textarea.input, .form-field textarea {
             
 
 <img
-    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgNDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iNDAiPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJsZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjNjczQUI3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAwQkNENCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMCIgeT0iNCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJ1cmwoI2xnKSIgcng9IjkiLz4KICA8dGV4dCB4PSI4IiB5PSIyNyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIj5NPC90ZXh0PgogIDx0ZXh0IHg9IjQwIiB5PSIyNyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxYTA1MzMiPk1vYmlsZTx0c3BhbiBmaWxsPSIjNjczQUI3Ij5DbWQ8L3RzcGFuPjwvdGV4dD4KPC9zdmc+Cg=="
-    alt="KönyvSztar AI"
+    src="assets/2tenses-logo.svg"
+    alt="2 Tenses"
     
     
     loading="lazy"
@@ -2742,30 +3138,30 @@ textarea.input, .form-field textarea {
 />
 
 
-            <p class="footer-copyright">© 2026 KönyvSztar AI — PageOneCreative Kft. Minden jog fenntartva.</p>
+            <p class="footer-copyright">© 2026 2 Tenses — Bakocs György. Minden jog fenntartva.</p>
         </div>
         
         <nav class="footer-nav flex gap-16" aria-label="Footer navigation">
             
             <div class="footer-group">
-                <strong class="footer-group-title">Termék</strong>
+                <strong class="footer-group-title">Tartalom</strong>
                 <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
                     
                     <li>
 
-<a href="#features">Funkciók</a>
+<a href="#system">A rendszer</a>
 
 </li>
                     
                     <li>
 
-<a href="#pricing">Árak</a>
+<a href="#course">Videókurzus</a>
 
 </li>
                     
                     <li>
 
-<a href="/templates">Sablonok</a>
+<a href="#book">Könyv</a>
 
 </li>
                     
@@ -2773,24 +3169,24 @@ textarea.input, .form-field textarea {
             </div>
             
             <div class="footer-group">
-                <strong class="footer-group-title">Cég</strong>
+                <strong class="footer-group-title">Vásárlás</strong>
                 <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
                     
                     <li>
 
-<a href="/about">Rólunk</a>
+<a href="#pricing">Árlista</a>
 
 </li>
                     
                     <li>
 
-<a href="/blog">Blog</a>
+<a href="/book/checkout">Könyv megrendelése</a>
 
 </li>
                     
                     <li>
 
-<a href="/support">Support</a>
+<a href="/bundle/checkout">Csomag megrendelése</a>
 
 </li>
                     
@@ -2798,12 +3194,12 @@ textarea.input, .form-field textarea {
             </div>
             
             <div class="footer-group">
-                <strong class="footer-group-title">Jogi</strong>
+                <strong class="footer-group-title">Egyéb</strong>
                 <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
                     
                     <li>
 
-<a href="/terms">ÁSZF</a>
+<a href="/contact">Kapcsolat</a>
 
 </li>
                     
@@ -2815,7 +3211,7 @@ textarea.input, .form-field textarea {
                     
                     <li>
 
-<a href="/cookies">Cookie</a>
+<a href="/terms">ÁSZF</a>
 
 </li>
                     
@@ -2828,7 +3224,7 @@ textarea.input, .form-field textarea {
         <ul class="footer-social flex gap-3 list-none p-0">
             
             <li>
-                <a href="https://www.youtube.com/watch?v=dYuWqNMtQaY" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                <a href="https://youtube.com" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
                     
 
 <span class="icon" aria-hidden="true">
@@ -2840,23 +3236,11 @@ textarea.input, .form-field textarea {
             </li>
             
             <li>
-                <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
                     
 
 <span class="icon" aria-hidden="true">
-    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z'/></svg>
-</span>
-
-
-                </a>
-            </li>
-            
-            <li>
-                <a href="https://linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-                    
-
-<span class="icon" aria-hidden="true">
-    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z'/><rect x='2' y='9' width='4' height='12'/><circle cx='4' cy='4' r='2'/></svg>
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><rect x='2' y='2' width='20' height='20' rx='5' ry='5'/><path d='M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z'/><line x1='17.5' y1='6.5' x2='17.51' y2='6.5'/></svg>
 </span>
 
 
@@ -2869,38 +3253,53 @@ textarea.input, .form-field textarea {
 </footer>
 
 
-    
-    </main>
+        
+        </main>
+    </div>
     <script>(function () {
     var navToggle = document.querySelector('[data-nav-toggle]');
     if (!navToggle) return;
+
+    var navbar = navToggle.closest('.navbar');
+
     navToggle.addEventListener('click', function () {
         var expanded = this.getAttribute('aria-expanded') === 'true';
         this.setAttribute('aria-expanded', String(!expanded));
+        if (navbar) navbar.toggleAttribute('data-open');
+    });
+
+    document.addEventListener('click', function (e) {
+        if (navbar && navbar.hasAttribute('data-open') && !navbar.contains(e.target)) {
+            navbar.removeAttribute('data-open');
+            navToggle.setAttribute('aria-expanded', 'false');
+        }
     });
 }());
 
 (function () {
-    var accordion = document.querySelector('[data-accordion]');
-    if (!accordion) return;
+    document.querySelectorAll('[data-accordion]').forEach(function (accordion) {
+        accordion.addEventListener('click', function (e) {
+            var trigger = e.target.closest('.accordion-trigger');
+            if (!trigger) return;
 
-    accordion.addEventListener('click', function (e) {
-        var trigger = e.target.closest('[data-accordion-item] .accordion-item__trigger');
-        if (!trigger) return;
+            var item = trigger.closest('[data-accordion-item]');
+            if (!item) return;
 
-        var item = trigger.closest('[data-accordion-item]');
-        var body = item.querySelector('.accordion-item__body');
-        var expanded = trigger.getAttribute('aria-expanded') === 'true';
+            var body = item.querySelector('.accordion-body');
+            var expanded = trigger.getAttribute('aria-expanded') === 'true';
 
-        accordion.querySelectorAll('[data-accordion-item]').forEach(function (el) {
-            el.querySelector('.accordion-item__trigger').setAttribute('aria-expanded', 'false');
-            el.querySelector('.accordion-item__body').hidden = true;
+            accordion.querySelectorAll('.accordion-trigger').forEach(function (t) {
+                t.setAttribute('aria-expanded', 'false');
+            });
+            accordion.querySelectorAll('.accordion-body').forEach(function (b) {
+                b.hidden = true;
+            });
+
+            if (!expanded) {
+                trigger.setAttribute('aria-expanded', 'true');
+                body.hidden = false;
+            }
         });
-
-        if (!expanded) {
-            trigger.setAttribute('aria-expanded', 'true');
-            body.hidden = false;
-        }
     });
 }());
 
@@ -2933,54 +3332,90 @@ textarea.input, .form-field textarea {
 }());
 
 (function () {
-    var container = document.querySelector('[data-pricing-toggle]');
-    if (!container) return;
+    document.querySelectorAll('[data-pricing-toggle]').forEach(function (container) {
+        var switchBtn = container.querySelector('.toggle-switch');
+        if (!switchBtn) return;
 
-    var switchBtn = container.querySelector('.toggle-switch');
-    if (!switchBtn) return;
+        var section = container.closest('section') || document.body;
 
-    switchBtn.addEventListener('click', function () {
-        var annual = this.getAttribute('aria-checked') === 'true';
-        this.setAttribute('aria-checked', String(!annual));
-        document.querySelectorAll('[data-price-monthly]').forEach(function (el) {
-            el.hidden = !annual;
-        });
-        document.querySelectorAll('[data-price-annual]').forEach(function (el) {
-            el.hidden = annual;
+        switchBtn.addEventListener('click', function () {
+            var toAnnual = this.getAttribute('aria-checked') !== 'true';
+            this.setAttribute('aria-checked', String(toAnnual));
+
+            section.querySelectorAll('.pricing-amount[data-price-monthly]').forEach(function (el) {
+                el.textContent = el.getAttribute(toAnnual ? 'data-price-annual' : 'data-price-monthly');
+            });
+
+            section.querySelectorAll('.pricing-period[data-period-monthly]').forEach(function (el) {
+                el.textContent = el.getAttribute(toAnnual ? 'data-period-annual' : 'data-period-monthly');
+            });
+
+            section.querySelectorAll('.pricing-note[data-note-monthly]').forEach(function (el) {
+                el.textContent = el.getAttribute(toAnnual ? 'data-note-annual' : 'data-note-monthly');
+            });
+
+            section.querySelectorAll('.pricing-original[data-original-price-annual]').forEach(function (el) {
+                if (!el.getAttribute('data-original-price-monthly')) {
+                    el.setAttribute('data-original-price-monthly', el.textContent);
+                }
+                el.textContent = el.getAttribute(toAnnual ? 'data-original-price-annual' : 'data-original-price-monthly');
+            });
         });
     });
 }());
 
 (function () {
-    var gallery = document.querySelector('[data-gallery].gallery__slider');
+    var gallery = document.querySelector('[data-gallery]');
     if (!gallery) return;
 
-    var items = gallery.querySelectorAll('.gallery__item');
-    var current = 0;
+    var items = gallery.querySelectorAll('.gallery-item img');
+    if (!items.length) return;
 
-    function show(index) {
-        items.forEach(function (el, i) { el.hidden = i !== index; });
+    var overlay = document.createElement('div');
+    overlay.className = 'gallery-overlay';
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('role', 'dialog');
+    overlay.hidden = true;
+
+    var img = document.createElement('img');
+    img.className = 'gallery-overlay-img';
+
+    var closeBtn = document.createElement('button');
+    closeBtn.className = 'gallery-overlay-close';
+    closeBtn.setAttribute('aria-label', 'Bezárás');
+    closeBtn.textContent = '×';
+
+    overlay.appendChild(closeBtn);
+    overlay.appendChild(img);
+    document.body.appendChild(overlay);
+
+    function open(src, alt) {
+        img.src = src;
+        img.alt = alt || '';
+        overlay.hidden = false;
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
     }
 
-    var prev = document.createElement('button');
-    prev.textContent = '‹';
-    prev.className = 'gallery__prev';
-    prev.addEventListener('click', function () {
-        current = (current - 1 + items.length) % items.length;
-        show(current);
+    function close() {
+        overlay.hidden = true;
+        document.body.style.overflow = '';
+    }
+
+    items.forEach(function (item) {
+        item.style.cursor = 'zoom-in';
+        item.addEventListener('click', function () {
+            open(this.src, this.alt);
+        });
     });
 
-    var next = document.createElement('button');
-    next.textContent = '›';
-    next.className = 'gallery__next';
-    next.addEventListener('click', function () {
-        current = (current + 1) % items.length;
-        show(current);
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) close();
     });
-
-    gallery.appendChild(prev);
-    gallery.appendChild(next);
-    show(0);
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !overlay.hidden) close();
+    });
 }());
 
 </script>

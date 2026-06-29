@@ -4,12 +4,12 @@
 {% macro render(data) %}
 {% if data %}
 <section class="fit-qualifier py-24">
-    <div class="fit-qualifier-inner section-inner">
-        <div class="section-header">
+    <div class="fit-qualifier-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
-        <div class="fit-qualifier-grid">
+        <div class="fit-qualifier-grid grid grid-cols-2 gap-8">
             {% if data.yes %}
             <div class="fit-qualifier-column is-positive">
                 {% if data.yes.heading %}<h3 class="fit-qualifier-title">{{ data.yes.heading }}</h3>{% endif %}

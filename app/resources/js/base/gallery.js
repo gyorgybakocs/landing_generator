@@ -1,31 +1,53 @@
 (function () {
-    var gallery = document.querySelector('[data-gallery].gallery__slider');
+    var gallery = document.querySelector('[data-gallery]');
     if (!gallery) return;
 
-    var items = gallery.querySelectorAll('.gallery__item');
-    var current = 0;
+    var items = gallery.querySelectorAll('.gallery-item img');
+    if (!items.length) return;
 
-    function show(index) {
-        items.forEach(function (el, i) { el.hidden = i !== index; });
+    var overlay = document.createElement('div');
+    overlay.className = 'gallery-overlay';
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('role', 'dialog');
+    overlay.hidden = true;
+
+    var img = document.createElement('img');
+    img.className = 'gallery-overlay-img';
+
+    var closeBtn = document.createElement('button');
+    closeBtn.className = 'gallery-overlay-close';
+    closeBtn.setAttribute('aria-label', 'Bezárás');
+    closeBtn.textContent = '×';
+
+    overlay.appendChild(closeBtn);
+    overlay.appendChild(img);
+    document.body.appendChild(overlay);
+
+    function open(src, alt) {
+        img.src = src;
+        img.alt = alt || '';
+        overlay.hidden = false;
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
     }
 
-    var prev = document.createElement('button');
-    prev.textContent = '‹';
-    prev.className = 'gallery__prev';
-    prev.addEventListener('click', function () {
-        current = (current - 1 + items.length) % items.length;
-        show(current);
+    function close() {
+        overlay.hidden = true;
+        document.body.style.overflow = '';
+    }
+
+    items.forEach(function (item) {
+        item.style.cursor = 'zoom-in';
+        item.addEventListener('click', function () {
+            open(this.src, this.alt);
+        });
     });
 
-    var next = document.createElement('button');
-    next.textContent = '›';
-    next.className = 'gallery__next';
-    next.addEventListener('click', function () {
-        current = (current + 1) % items.length;
-        show(current);
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) close();
     });
-
-    gallery.appendChild(prev);
-    gallery.appendChild(next);
-    show(0);
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !overlay.hidden) close();
+    });
 }());

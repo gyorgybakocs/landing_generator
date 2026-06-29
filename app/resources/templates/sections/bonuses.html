@@ -6,14 +6,14 @@
 {% macro render(data) %}
 {% if data %}
 <section class="bonuses py-24">
-    <div class="bonuses-inner section-inner">
-        <div class="section-header">
+    <div class="bonuses-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
             {% if data.eyebrow %}<div class="section-eyebrow">{{ render_badge(data.eyebrow) }}</div>{% endif %}
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
         {% if data.entries %}
-        <div class="bonuses-list">
+        <div class="bonuses-list grid grid-cols-2 gap-6">
             {% for item in data.entries %}
             {{ render_bonus_item(item, loop.index) }}
             {% endfor %}

@@ -119,3 +119,8 @@ strong {
     height: 1.5rem;
     fill: currentColor;
 }
+.page-wrapper {
+    max-width: 90rem;
+    margin-inline: auto;
+    overflow: hidden;
+}

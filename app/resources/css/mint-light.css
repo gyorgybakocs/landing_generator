@@ -18,5 +18,6 @@
 @import "./components/mint-light/pricing.css";
 @import "./components/mint-light/media.css";
 @import "./components/mint-light/footer.css";
+@import "./components/mint-light/callouts.css";
 
 @source "/app/resources/templates";

@@ -16,5 +16,6 @@
 @import "./components/mobile-command-purple-cyan/pricing.css";
 @import "./components/mobile-command-purple-cyan/media.css";
 @import "./components/mobile-command-purple-cyan/footer.css";
+@import "./components/mobile-command-purple-cyan/callouts.css";
 
 @source "/app/resources/templates";

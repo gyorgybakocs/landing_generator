@@ -16,5 +16,6 @@
 @import "./components/whitepace-productivity-blue/pricing.css";
 @import "./components/whitepace-productivity-blue/media.css";
 @import "./components/whitepace-productivity-blue/footer.css";
+@import "./components/whitepace-productivity-blue/callouts.css";
 
 @source "/app/resources/templates";

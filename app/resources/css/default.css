@@ -17,5 +17,6 @@
 @import "./components/pricing.css";
 @import "./components/media.css";
 @import "./components/footer.css";
+@import "./components/callouts.css";
 
 @source "/app/resources/templates";

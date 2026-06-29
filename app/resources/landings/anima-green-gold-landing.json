@@ -1,370 +1,468 @@
 {
   "page_config": {
-    "title": "KönyvSztar AI — eBook írva és tervezve €27-ért",
-    "description": "Készíts profi eBook-ot 2 perc alatt AI segítségével. Írás és dizájn nélkül. Egyszeri fizetés, élethosszig.",
+    "title": "2 Tenses — Az igazság az angol igeidőkről",
+    "description": "Tizenkét igeidőt tanítottak neked. Valójában kettő van. A többi csak három logikus építőelem kombinációja. Könyv és videókurzus.",
     "lang": "hu",
     "inline_assets": true
   },
   "sections": [
     {
-      "type": "hero",
-      "eyebrow": { "text": "Lifetime ajánlat — csak korlátozott ideig!", "style": "brand" },
-      "heading": { "text": "Profi eBook-od megírva és megtervezve 2 perc alatt — anélkül, hogy egyetlen szót le kellene írnod", "tag": "h1" },
-      "subheading": {
-        "text": "Válaszolj néhány kérdésre. A beépített AI (SzóMester™) megírja a vázlatot pontosan a te hangodban — aztán 100+ sablon megtervezi. Írástudás nem kell. Dizájn nem kell. Havi előfizetés nem kell."
+      "type": "navbar",
+      "logo": {
+        "url": "/",
+        "image": { "src": "assets/2tenses-logo.svg", "alt": "2 Tenses", "lazy": false }
       },
-      "social_proof": "A világ vezető eBook-készítő platformja — 450 000+ szerzőnek segítettünk már",
-      "primary_cta": { "text": "Élethosszig szóló hozzáférés — €27", "url": "#offer", "style": "primary" },
-      "secondary_cta": { "text": "Megnézem hogyan működik", "url": "#how", "style": "secondary" },
+      "nav_items": [
+        { "link": { "text": "A rendszer", "url": "#system" } },
+        { "link": { "text": "Videókurzus", "url": "#course" } },
+        { "link": { "text": "Könyv", "url": "#book" } },
+        { "link": { "text": "Árak", "url": "#pricing" } }
+      ],
+      "cta": { "text": "Megnézem az árakat", "url": "#pricing", "style": "primary" }
+    },
+    {
+      "type": "hero",
+      "eyebrow": { "text": "2 Tenses", "style": "brand" },
+      "heading": { "text": "Az igazság az angol igeidőkről", "tag": "h1" },
+      "subheading": {
+        "text": "Tizenkét igeidőt tanítottak neked. Valójában kettő van. A többi csak három logikus építőelem kombinációja — és ha ezt egyszer megérted, soha többé nem kell táblázatból keresgélned."
+      },
+      "primary_cta": { "text": "Vásárlási opciók", "url": "#pricing", "style": "primary" },
+      "secondary_cta": { "text": "Megnézem a rendszert", "url": "#system", "style": "secondary" },
       "media": {
         "type": "video",
         "src": "https://www.youtube.com/embed/dYuWqNMtQaY",
-        "title": "KönyvSztar AI bemutató"
+        "title": "2 Tenses — Az angol igeidők valódi logikája"
       }
     },
     {
       "type": "stats",
       "entries": [
-        { "value": "450 000", "suffix": "+", "label": "elégedett szerző", "sublabel": "világszerte", "animated": false },
-        { "value": "1,9M", "suffix": "+", "label": "kiadott eBook", "sublabel": "platformunkon", "animated": false },
-        { "value": "83", "label": "ország", "sublabel": "ahol használják", "animated": false },
-        { "value": "40 000", "suffix": "+", "label": "tagú közösség", "sublabel": "privát csoportban", "animated": false }
+        { "value": "2", "label": "valódi igeidő", "sublabel": "az angol nyelvben — nem 12" },
+        { "value": "3", "label": "logikai építőelem", "sublabel": "amiből minden szerkezet felépül" },
+        { "value": "72", "suffix": "%", "label": "tanulót blokkol", "sublabel": "a grammatikai hibáktól való félelem" },
+        { "value": "80", "suffix": "%", "label": "hétköznapi angolt ad", "sublabel": "az egyszerű jelen és múlt idő" }
       ]
-    },
-    {
-      "type": "logos",
-      "heading": { "text": "Megbíznak bennünk", "tag": "h3" },
-      "entries": [
-        { "src": "logos/acme.svg", "alt": "Acme Corp" },
-        { "src": "logos/globex.svg", "alt": "Globex" },
-        { "src": "logos/initech.svg", "alt": "Initech" },
-        { "src": "logos/umbrella.svg", "alt": "Umbrella" }
-      ]
-    },
-    {
-      "type": "fit_qualifier",
-      "heading": { "text": "Két dolog akadályoz meg szinte mindenkit abban, hogy eBook-ot készítsen.", "tag": "h2" },
-      "subheading": { "text": "Megoldjuk mindkettőt." },
-      "yes": {
-        "heading": "Neked való, ha...",
-        "entries": [
-          "Van tudásod amit meg akarsz osztani, de nem tudod hogyan kezdj neki",
-          "Volt már vázlatod, de sosem lett belőle kész könyv",
-          "Szeretnél lead magnetet, de nincs időd megírni",
-          "Coach, tanácsadó vagy szakértő vagy aki passzív bevételt akar",
-          "Egyszer akarsz fizetni és örökre használni"
-        ]
-      },
-      "no": {
-        "heading": "Nem neked való, ha...",
-        "entries": [
-          "Kész bestsellert vársz azonnali Amazon-sikerrel",
-          "Nem vagy hajlandó 10 percet szánni a beállításra",
-          "Teljesen egyedi, manuálisan szerkesztett dizájnt keresel"
-        ]
-      }
     },
     {
       "type": "features",
-      "eyebrow": { "text": "Minden egyben", "style": "default" },
-      "heading": { "text": "Minden amit egy profi eBook-hoz kell — egyetlen platformon", "tag": "h2" },
-      "subheading": { "text": "Beállítás nélkül, azonnal." },
+      "eyebrow": { "text": "A rendszer logikája", "style": "default" },
+      "heading": { "text": "2 igeidő. 3 építőelem. Minden szerkezet.", "tag": "h2" },
+      "subheading": { "text": "Amit a tankönyvek tizenkét igeidőnek hívnak, az valójában mindössze három elem kombinációja. Ha megérted a három elemet, bármilyen szerkezetet fel tudsz építeni fejből." },
       "entries": [
         {
-          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>" },
-          "eyebrow": "AI szövegírás",
-          "heading": { "text": "SzóMester™ AI — a te hangodban ír", "tag": "h3" },
-          "paragraph": { "text": "Válaszolj néhány kérdésre, és az AI megírja a teljes fejezetet pontosan úgy, ahogy te fogalmaznád." },
-          "link": { "text": "Tudj meg többet →", "url": "#" }
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><polyline points='12 6 12 12 16 14'/></svg>" },
+          "eyebrow": "1. pillér",
+          "heading": { "text": "Igeidő — Tense", "tag": "h3" },
+          "paragraph": { "text": "Az angol igéknek mindössze két alapvető alakjuk van: múlt és nem-múlt. Az igeidőt mindig a szerkezet első eleme hordozza — semmi más. A will és a shall nem jövő idő, hanem modális segédigék." },
+          "list": ["Past", "Non-past"]
         },
         {
-          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><rect x='3' y='3' width='18' height='18' rx='2'/><path d='M3 9h18M9 21V9'/></svg>" },
-          "eyebrow": "100+ sablon",
-          "heading": { "text": "Professzionális sablonok minden témához", "tag": "h3" },
-          "paragraph": { "text": "Drag-and-drop szerkesztővel személyre szabható, majd egy kattintással PDF, flipbook vagy webes verzióba exportálható." }
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z'/><circle cx='12' cy='12' r='3'/></svg>" },
+          "eyebrow": "2. pillér",
+          "heading": { "text": "Aspektus — Aspect", "tag": "h3" },
+          "paragraph": { "text": "Az aspektus nem azt mondja meg, mikor történt valami — hanem azt, hogyan tekintünk rá. Puszta tény? Folyamatban lévő esemény? Vagy két időpontot köt össze a „before logika”?" },
+          "list": ["Simple — puszta tény", "Continuous — folyamat közepén", "Perfect — before logika"]
         },
         {
-          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><path d='M8 12h8M12 8v8'/></svg>" },
-          "eyebrow": "Képek milliói",
-          "heading": { "text": "Beépített jogdíjmentes képtár", "tag": "h3" },
-          "paragraph": { "text": "Unsplash és Pixabay keresés közvetlenül az appból, saját média könyvtárral — Photoshop nem kell." }
-        },
-        {
-          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polyline points='23 6 13.5 15.5 8.5 10.5 1 18'/><polyline points='17 6 23 6 23 12'/></svg>" },
-          "eyebrow": "Animált flipbook",
-          "heading": { "text": "Interaktív flipbook egy kattintással", "tag": "h3" },
-          "paragraph": { "text": "Változtasd PDF-edet interaktív, mobilbarát flipbookká. Védett letöltés ellen, könnyen megosztható." }
-        },
-        {
-          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/><polyline points='14 2 14 8 20 8'/></svg>" },
-          "eyebrow": "Import",
-          "heading": { "text": "Importálj meglévő tartalmakat", "tag": "h3" },
-          "paragraph": { "text": "Word, Google Docs, PDF, vagy bármely weboldal URL-je — a KönyvSztar mindenből eBook-ot csinál." }
-        },
-        {
-          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7'/><path d='M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z'/></svg>" },
-          "eyebrow": "Élethosszig szerkeszthető",
-          "heading": { "text": "Szerkeszd és publikáld újra bármikor", "tag": "h3" },
-          "paragraph": { "text": "A tartalmad teljesen szerkeszthető marad. Frissíts egy fejezetet, exportáld újra — korlátlan alkalommal, örökre." },
-          "list": ["Korlátlan PDF projekt", "Automatikus tartalomjegyzék", "900 Google font"]
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/></svg>" },
+          "eyebrow": "3. pillér",
+          "heading": { "text": "Mód — Mood", "tag": "h3" },
+          "paragraph": { "text": "A mód a beszélő hozzáállását fejezi ki — nem a világról szóló tény, hanem a beszélőről szóló. A bizonyossága, képessége, kötelezettsége vagy szándéka." },
+          "list": ["Can — képesség", "Must — kötelezettség", "Will — szándék / jóslat", "Should — elvárás"]
         }
       ]
     },
     {
       "type": "how_it_works",
-      "heading": { "text": "4 lépés a kész eBook-ig", "tag": "h2" },
-      "subheading": { "text": "Az egész folyamat kevesebb mint 2 perc." },
+      "heading": { "text": "Három kérdés. Bármilyen szerkezet.", "tag": "h2" },
+      "subheading": { "text": "Nem kell igeidőt felidézned a memóriádból. Csak három kérdést kell feltenned — mindig ebben a sorrendben. Ez az egész rendszer." },
       "steps": [
         {
-          "title": "Válaszolj néhány kérdésre",
-          "description": "Add meg a témát, a célközönséget, a hangnemet. Nincs üres lap, nincs prompt engineering. Van már meglévő tartalmad? Importáld Word-ből, Google Docs-ból, PDF-ből vagy URL-ről."
+          "title": "Kell modális segédige?",
+          "description": "Tényt közölsz, vagy a hozzáállásodat fejezed ki? Képesség, szándék, kötelezettség, lehetőség — ezekhez modális segédige kell. Ha igen, a szerkezet modálissal indul."
         },
         {
-          "title": "Hagyd jóvá a vázlatot és a címet",
-          "description": "A SzóMester™ a te erősségeid köré szervezi a könyvet, majd az erős cím-formulák alapján javaslatokat ad — mert a cím akár 80%-ban meghatározza a sikerét. Bármit módosíthatsz másodpercek alatt."
+          "title": "Milyen az aspektus?",
+          "description": "Puszta tény (simple)? Folyamatban lévő esemény (continuous)? Vagy két időpont kapcsolódik egymáshoz — a „before logika” (perfect)? Ez a nézőpont kérdése, nem az időé."
         },
         {
-          "title": "Megkapod a teljes kéziratatot azonnal",
-          "description": "Minden fejezet, a te hangodban megírva. Adj hozzá saját sztorikat, generáld újra amit nem szeretsz, szúrj be képeket a beépített könyvtárból."
-        },
-        {
-          "title": "Tervezd meg és publikáld egy kattintással",
-          "description": "Válassz 100+ profi sablon közül, szabj testre drag-and-drop-pal, majd exportáld PDF-ként, flipbookként vagy ágyazd be a weboldaladba. Értékesítsd, oszd meg, vagy gyűjts vele feliratkozókat."
+          "title": "Múlt vagy nem-múlt?",
+          "description": "Mikor játszódik a cselekvés — vagy milyen messze vagy a valóságtól? A szerkezet első eleme mindig hordozza az igeidőt. Ez az egyetlen morfológiai döntés."
         }
       ]
     },
     {
-      "type": "gallery_screenshots",
-      "heading": { "text": "100+ profi sablon — minden témához", "tag": "h2" },
-      "layout": "grid",
+      "type": "examples",
+      "eyebrow": { "text": "A valóságban", "style": "default" },
+      "heading": { "text": "A nyelv nem memória-játék. Logika.", "tag": "h2" },
+      "subheading": { "text": "Nézd meg, hogyan működik a három kérdés valódi mondatokon." },
       "entries": [
-        { "src": "hero.svg", "alt": "Business sablon" },
-        { "src": "hero.svg", "alt": "Coach sablon" },
-        { "src": "hero.svg", "alt": "Recept sablon" }
+        {
+          "label": "Hirtelen döntés",
+          "sentence": "I'll have a cappuccino.",
+          "analysis": [
+            { "tag": "will", "desc": "szándék — az éppen megszületett döntés (Mood)" },
+            { "tag": "simple", "desc": "egyetlen, lezárt cselekvés (Aspect)" },
+            { "tag": "non-past", "desc": "most, a jelen pillanatban (Tense)" }
+          ],
+          "note": "A will azért van ott, mert szándékot fejez ki — nem azért, mert „jövő idő”."
+        },
+        {
+          "label": "Tervezett esemény",
+          "sentence": "I'm meeting you at three.",
+          "analysis": [
+            { "tag": "—", "desc": "nincs modális segédige — tényt közlünk" },
+            { "tag": "continuous", "desc": "a találkozó folyamata már megindult (Aspect)" },
+            { "tag": "non-past", "desc": "a cselekvés nincs a múltba tolva (Tense)" }
+          ],
+          "note": "Nem „jövő idő” — a continuous azt fejezi ki, hogy az esemény már zajlik a terveidben."
+        },
+        {
+          "label": "Before logika",
+          "sentence": "I've never been there.",
+          "analysis": [
+            { "tag": "—", "desc": "nincs modális segédige — tényt közlünk" },
+            { "tag": "perfect", "desc": "a múlt tapasztalat a jelenhez kapcsolódik (Aspect)" },
+            { "tag": "non-past", "desc": "a kapcsolat most, a jelen pillanatban él (Tense)" }
+          ],
+          "note": "A perfect nem „befejezett” — azt jelenti: valami megtörtént a múltban, és annak köze van a mosthoz."
+        },
+        {
+          "label": "Folyamat a múltban",
+          "sentence": "She was reading when I called.",
+          "analysis": [
+            { "tag": "—", "desc": "nincs modális segédige" },
+            { "tag": "continuous", "desc": "belehelyezkedünk az olvasás folyamatába (Aspect)" },
+            { "tag": "past", "desc": "a cselekvés a múltba van tolva (Tense)" }
+          ],
+          "note": "Az I called simple past — puszta tény. A was reading continuous — belülről látjuk a folyamatot."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "eyebrow": { "text": "A tudományos valóság", "style": "default" },
+      "heading": { "text": "Nem a mi véleményünk. A nyelvészet álláspontja.", "tag": "h2" },
+      "subheading": { "text": "A modern leíró nyelvészet — amelyet a Cambridge-i Egyetem alapművei is megerősítenek — régóta tudja, amit a hagyományos oktatás nem tanít." },
+      "entries": [
+        {
+          "text": "English has two primary tense categories, preterite and present, marked by verb inflection.",
+          "cite": "Huddleston, R., & Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press. (Ch. 3, §4)"
+        },
+        {
+          "text": "...it is easy to see that English has no future tense: will and shall belong grammatically with must, may, and can, and are modal auxiliaries, not tense auxiliaries.",
+          "cite": "Huddleston, R., & Pullum, G. K. (2002). The Cambridge Grammar of the English Language. Cambridge University Press. (§2.4)"
+        },
+        {
+          "text": "Aspects are different ways of viewing the internal temporal constituency of a situation.",
+          "cite": "Comrie, B. (1976). Aspect. Cambridge University Press. (p. 3)"
+        },
+        {
+          "text": "The modal verbs indicate the speaker's assessment of whether the state of affairs is simply the case, necessarily the case, or possibly the case.",
+          "cite": "Yule, G. (1998). Explaining English Grammar. Oxford University Press. (p. 89)"
+        },
+        {
+          "text": "Tense + (Modal) + (Perfect) + (Progressive) + Verb — Tense occurs only once in the main verb constituent; it affects the form of the first word in the main verb.",
+          "cite": "Morenberg, M. (1991). Doing Grammar. Oxford University Press. (p. 69)",
+          "style": "accent"
+        }
+      ]
+    },
+    {
+      "type": "fit_qualifier",
+      "heading": { "text": "Kinek szól — és kinek nem.", "tag": "h2" },
+      "subheading": { "text": "Már ismered az alapformákat. Tanultad az igeidőket. És mégis megállsz egy mondat előtt. Pontosan ezt oldja meg ez a rendszer." },
+      "yes": {
+        "heading": "Neked való, ha...",
+        "entries": [
+          "Ismered a formákat, de a használatuk még nem automatikus",
+          "Tudod a szabályt, mégis elbizonytalanodsz megszólalás előtt",
+          "Tiszta mentális modellt szeretnél, nem újabb szabályokat",
+          "B1 vagy annál magasabb szinten tanulsz angolul",
+          "Tanárként logikusabb magyarázatot keresel az igeidőkre",
+          "Autodidaktaként saját tempódban szeretnél haladni"
+        ]
+      },
+      "no": {
+        "heading": "Nem neked való, ha...",
+        "entries": [
+          "Teljesen kezdő vagy — még az alapszókincs hiányzik",
+          "Kész bestsellert vársz Amazon-sikerrel",
+          "Csak egy újabb igeidő-táblázatot keresel"
+        ]
+      }
+    },
+    {
+      "type": "instructor_profiles",
+      "heading": { "text": "A szerzőről", "tag": "h2" },
+      "subheading": { "text": "Fejlesztőmérnök, aki mérnöki logikával közelített az angol igeidőkhöz — és megtalálta azt, amit a tankönyvek elfednek." },
+      "entries": [
+        {
+          "photo": { "src": "assets/bakocs-gyorgy.jpg", "alt": "Bakocs György" },
+          "badge": { "text": "Szerző", "style": "brand" },
+          "name": "Bakocs György",
+          "title": "Fejlesztőmérnök · Nyelvtanár · TEFL-minősített",
+          "bio": { "text": "Közel három évtized fejlesztőmérnöki munka. Majdnem egy évtized Malajziában, ahol az angol nem tantárgy volt, hanem mindennapi valóság — a munka, az élet és a gyereknevelés nyelve. TEFL-képesítés megszerzése, majd egy Instagram- és YouTube-csatorna, ahol TV-sorozatok alapján mutatta be az angol idiómákat. Majd egy kérdés, amely újra és újra felmerült: miért nehezíti meg a hagyományos tizenkét igeidős modell a tanulást, ahelyett hogy segítene? Ez a könyv — és a videókurzus — a válasz." },
+          "credentials": [
+            "~30 év fejlesztőmérnöki tapasztalat",
+            "Közel 1 évtized Malajziában — napi angol nyelvhasználat",
+            "TEFL-minősítés (Teaching English as a Foreign Language)",
+            "Instagram & YouTube csatorna — angol idiómák TV-sorozatokból"
+          ]
+        }
       ]
     },
     {
       "type": "testimonials",
-      "heading": { "text": "Ők már elkészítették az eBook-jukat", "tag": "h2" },
-      "subheading": { "text": "Valódi vásárlók, valódi eredmények." },
+      "heading": { "text": "Mit mondanak azok, akik már olvasták", "tag": "h2" },
+      "subheading": { "text": "Valódi visszajelzések B1+ tanulóktól, tanároktól és autodidaktáktól." },
       "entries": [
         {
+          "featured": true,
           "rating": { "score": 5 },
-          "quote": { "text": "Fizettem a €27-et, választottam egy témát, 2 óra alatt elkészítettem az eBook-ot, és feltöltöttem Amazonra. Egyszerű folyamat — nagyon elégedett vagyok!" },
-          "avatar": { "src": "avatars/kovacs.svg", "alt": "Kovács Péter" },
-          "name": { "text": "Kovács Péter", "tag": "h4" },
-          "position": "Kindle kiadó",
-          "company": "Hitelesített vásárló"
+          "quote": { "text": "Évek óta tudtam a szabályokat, de soha nem voltam biztos benne, hogy melyiket mikor kell használni. Ez a könyv végre megmagyarázta a miértet. Most már nem keresgelek — építek." },
+          "name": { "text": "Kovács Ildikó", "tag": "h4" },
+          "position": "B2 szintű tanuló",
+          "company": "Olvasói visszajelzés"
         },
         {
           "rating": { "score": 5 },
-          "quote": { "text": "Néhány napja vettem a €27-es csomagot és az értéke exponenciálisan meghaladja az árat. Már 3 PDF eBook-ot készítettem — nagyon intuitív, és a közösség is fantasztikusan támogató." },
-          "avatar": { "src": "avatars/nagy.svg", "alt": "Nagy Anna" },
-          "name": { "text": "Nagy Anna", "tag": "h4" },
-          "position": "Első könyves szerző",
-          "company": "Hitelesített vásárló"
+          "quote": { "text": "Angoltanárként teljesen új szemszögből látom az igei szerkezeteket. A három pillér nem csak egyszerűbb — pontosabb is. Mostantól így tanítom." },
+          "name": { "text": "Szabó Péter", "tag": "h4" },
+          "position": "Általános iskolai angoltanár",
+          "company": "Olvasói visszajelzés"
         },
         {
           "rating": { "score": 5 },
-          "quote": { "text": "4 nap alatt elkészítettem az első könyvemet. 50+ éves holistikus életvezetési tanácsadóként csodálatos élmény volt — az eBook gyönyörű és azonnal publikálható!" },
-          "name": { "text": "Dr. Molnár Éva", "tag": "h4" },
-          "position": "Holistikus életvezetési tanácsadó",
-          "company": "Hitelesített vásárló"
+          "quote": { "text": "A videókurzust egy délután végignéztem, és többet értett meg az agyam, mint öt év tanulás alatt. A „before logika” egy mondat alatt leesett — a perfect azonnal érthető lett." },
+          "name": { "text": "Nagy Gábor", "tag": "h4" },
+          "position": "IT szakember, önálló tanuló",
+          "company": "Olvasói visszajelzés"
+        },
+        {
+          "rating": { "score": 5 },
+          "quote": { "text": "Fejlesztőmérnökként azonnal megragadott a mérnöki megközelítés. Három elem, fix sorrend, te döntöd el a bemeneteket. Végre van egy rendszer, amit ért az agyam." },
+          "name": { "text": "Tóth Zsuzsa", "tag": "h4" },
+          "position": "Szoftverfejlesztő",
+          "company": "Olvasói visszajelzés"
         }
       ]
     },
     {
-      "type": "bonuses",
-      "eyebrow": { "text": "Csak ehhez az ajánlathoz", "style": "brand" },
-      "heading": { "text": "5 exkluzív bónusz — ingyen jár hozzá", "tag": "h2" },
-      "subheading": { "text": "Az ajánlat értéke önmagában több mint €1 000 — te €27-et fizetsz érte." },
-      "entries": [
-        {
-          "title": "Kereskedelmi licenc",
-          "value": "€497 értékű",
-          "description": "Készíts eBook-okat ügyfeleid számára és értékesítsd őket — teljes joggal."
-        },
-        {
-          "title": "Heti élő coaching hívások",
-          "value": "€197/hó értékű",
-          "description": "Élő Q&A a csapattal minden héten — kérdezz, tanulj, fejlődj."
-        },
-        {
-          "title": "Szerző weboldal útmutató",
-          "value": "€250 értékű",
-          "description": "Lépésről lépésre: hogyan építs profi szerzői weboldalt és szerezz olvasókat."
-        },
-        {
-          "title": "Tartalom marketing eBook",
-          "value": "€47 értékű",
-          "description": "Hogyan forgasd a tartalmadat vásárlókká — bevált rendszer."
-        },
-        {
-          "title": "Privát közösség — 40 000+ tag",
-          "value": "€97/hó értékű",
-          "description": "Csatlakozz a világ legnagyobb eBook-írói közösségéhez. Tippek, visszajelzések, inspiráció."
-        }
-      ],
-      "total": {
-        "label": "Összesen €1 088+ értékű bónusz — mind ingyenes",
-        "value": "€0"
+      "type": "hero",
+      "eyebrow": { "text": "Könyv + Videókurzus", "style": "default" },
+      "heading": { "text": "Kevesebb szabály. Több megértés.", "tag": "h2" },
+      "subheading": { "text": "A könyv elmagyarázza a logikát. A videókurzus vizuálisan is rögzíti. Együtt végleg felváltják az évek alatt felgyülemlett szabálymagolást." },
+      "primary_cta": { "text": "Megnézem az árakat", "url": "#pricing", "style": "primary" },
+      "media": {
+        "type": "image",
+        "src": "assets/2tenses-book.png",
+        "alt": "2 Tenses könyv borító",
+        "lazy": true
       }
     },
     {
       "type": "pricing_table",
-      "heading": { "text": "KönyvSztar AI — élethosszig szóló hozzáférés", "tag": "h2" },
-      "subheading": { "text": "Fizess egyszer. Használd örökre. Nincs előfizetés." },
+      "heading": { "text": "Egyszerű árak, semmi meglepetés", "tag": "h2" },
+      "subheading": { "text": "Egyszeri fizetés. Nincs előfizetés. A tartalom a tiéd marad." },
       "entries": [
         {
-          "heading": { "text": "Starter", "tag": "h3" },
-          "price": "Ingyenes",
-          "features": ["3 eBook projekt", "5 AI generálás/hó", "10 sablon"],
-          "cta": { "text": "Kipróbálom ingyen", "url": "/register", "style": "secondary" }
+          "heading": { "text": "Könyv", "tag": "h3" },
+          "price": "4 990 Ft",
+          "period": "egyszeri",
+          "note": "digitális PDF formátum",
+          "features": [
+            "2 Tenses könyv (digitális PDF)",
+            "Letölthető, bárhol olvasható",
+            "Egyszeri vásárlás — örök hozzáférés",
+            "Teljes elméleti keret és példák",
+            "80/20 elvű felépítés"
+          ],
+          "cta": { "text": "Megrendelem a könyvet", "url": "/book/checkout", "style": "secondary" }
         },
         {
-          "heading": { "text": "Lifetime Deal", "tag": "h3" },
-          "badge": { "text": "Legjobb érték", "style": "brand" },
-          "original_price": "€324/év",
-          "price": "€27",
-          "note": "egyszeri fizetés, örökre",
+          "heading": { "text": "Könyv + Videókurzus", "tag": "h3" },
+          "badge": { "text": "Legjobb ár", "style": "brand" },
+          "original_price": "19 990 Ft",
+          "price": "17 990 Ft",
+          "period": "egyszeri",
+          "note": "könyv + teljes kurzus",
           "featured": true,
           "features": [
-            "Korlátlan PDF projekt és eBook",
-            "SzóMester™ AI (kreditek benne)",
-            "100+ profi sablon",
-            "Import: Word, PDF, URL, Google Docs",
-            "Animált flipbook (10 egyszerre)",
-            "Beépített képszerkesztő",
-            "900 Google font",
-            "Mind az 5 bónusz (€1 088+ értékű)",
-            "Örökös frissítések",
-            "24/7 chat support"
+            "2 Tenses könyv (digitális PDF)",
+            "Teljes videókurzus — 13 videó, ~100 perc",
+            "Tense / Aspect / Mood vizuálisan bemutatva",
+            "Mondatelemzés és mondatépítés gyakorlatban",
+            "Egyszeri vásárlás — örök hozzáférés"
           ],
-          "cta": { "text": "Élethosszig szóló hozzáférés — €27", "url": "#offer", "style": "primary" }
+          "cta": { "text": "Megrendelem a csomagot", "url": "/bundle/checkout", "style": "primary" }
         },
         {
-          "heading": { "text": "Csapat", "tag": "h3" },
-          "price": "Egyedi",
-          "features": ["Minden ami Lifetime-ban", "5-20 felhasználó", "Dedikált support"],
-          "cta": { "text": "Kapcsolatfelvétel", "url": "/contact", "style": "secondary" }
+          "heading": { "text": "Videókurzus", "tag": "h3" },
+          "price": "15 000 Ft",
+          "period": "egyszeri",
+          "note": "13 videó, ~100 perc",
+          "features": [
+            "Teljes videókurzus — 13 videó",
+            "Kb. 100 perc strukturált anyag",
+            "Tense / Aspect / Mood vizuálisan",
+            "Mondatelemzés és mondatépítés",
+            "Egyszeri vásárlás — örök hozzáférés"
+          ],
+          "cta": { "text": "Megrendelem a kurzust", "url": "/course/checkout", "style": "secondary" }
         }
       ]
     },
     {
-      "type": "guarantee_block",
-      "seal_text": "30 nap",
-      "seal_label": "Garancia",
-      "heading": { "text": "Próbálj ki mindent 30 napig. Ha nem tetszik, visszaadjuk a pénzed.", "tag": "h2" },
-      "text": { "text": "Használd az AI-t, fedezd fel a sablonokat, csatlakozz egy coaching híváshoz, töltsd le az eBook-odat. Ha bármilyen okból nem megfelelő, csak jelezd és visszautaljuk a befizetett összeget — kérdések nélkül, stressz nélkül, nyomás nélkül." },
-      "days": 30,
-      "cta": { "text": "Igen, kipróbálom kockázat nélkül", "url": "#offer", "style": "primary" }
+      "type": "pricing_table",
+      "heading": { "text": "2 Tenses App — előfizetéses hozzáférés", "tag": "h2" },
+      "subheading": { "text": "Gyakorolj naponta. Mondatról mondatra. Bármikor lemondható." },
+      "toggle": {
+        "monthly_label": "Havi",
+        "annual_label": "Éves",
+        "annual_badge": "-25%"
+      },
+      "entries": [
+        {
+          "heading": { "text": "Ingyenes", "tag": "h3" },
+          "price_monthly": "0 Ft",
+          "price_annual": "0 Ft",
+          "period": "/hó",
+          "note": "Bankkártya nélkül",
+          "features": [
+            "Napi 1 új mondat",
+            "Alap magyarázatok",
+            "Hirdetések",
+            "Kedvencek mentése nem elérhető",
+            "Ismétlő mondatok nem elérhetők"
+          ],
+          "cta": { "text": "Kipróbálom ingyen", "url": "/register", "style": "secondary" }
+        },
+        {
+          "heading": { "text": "Alap", "tag": "h3" },
+          "price_monthly": "3 990 Ft",
+          "price_annual": "2 990 Ft",
+          "period": "/hó",
+          "period_annual": "/hó",
+          "note": "Bármikor lemondható",
+          "note_annual": "35 880 Ft/év — 25% megtakarítás",
+          "features": [
+            "Teljes hozzáférés az apphoz",
+            "Több ezer interaktív mondat",
+            "A1–C2 szintekhez igazítva",
+            "Lépésről lépésre vezető magyarázatok",
+            "Hirdetésmentes",
+            "Bármikor lemondható"
+          ],
+          "cta": { "text": "Előfizetek", "url": "/subscribe/basic", "style": "secondary" }
+        },
+        {
+          "heading": { "text": "Pro", "tag": "h3" },
+          "badge": { "text": "Legjobb ár", "style": "brand" },
+          "price_monthly": "7 990 Ft",
+          "price_annual": "5 990 Ft",
+          "period": "/hó",
+          "period_annual": "/hó",
+          "note": "Bármikor lemondható",
+          "note_annual": "71 880 Ft/év — 25% megtakarítás",
+          "featured": true,
+          "features": [
+            "Minden ami Alapban",
+            "Háromféle kontextus minden mondathoz",
+            "Haladó elemzési módok",
+            "Exportálható saját szójegyzetlista",
+            "Prioritásos email support",
+            "Bármikor lemondható"
+          ],
+          "cta": { "text": "Előfizetek Pro-ra", "url": "/subscribe/pro", "style": "primary" }
+        }
+      ]
     },
     {
       "type": "faq",
       "heading": { "text": "Gyakori kérdések", "tag": "h2" },
-      "subheading": { "text": "Mindent megválaszolunk." },
       "entries": [
         {
-          "question": "Kié a szerzői jog az általam készített eBook-okhoz?",
-          "answer": { "text": "Teljesen a tied. Amit a KönyvSztar AI-val létrehozol, az a te szellemi tulajdonod — felhasználhatod, értékesítheted, átadhatod ügyfélnek." }
+          "question": "Mi a különbség a hagyományos és a 2 Tenses megközelítés között?",
+          "answer": { "text": "A hagyományos modell 12 (vagy 16) különálló igeidőt tanít, amelyeket külön-külön kell megjegyezni. A 2 Tenses megközelítés megmutatja, hogy ezek valójában nem igeidők, hanem igei szerkezetek — mindössze három elem (Tense, Aspect, Mood) kombinációi. Ha a három elemet megérted, bármilyen szerkezetet fel tudsz építeni fejből, táblázat nélkül." }
         },
         {
-          "question": "Ez tényleg egyszeri fizetés?",
-          "answer": { "text": "Igen. €27-et fizetsz egyszer és örökre hozzáférsz — beleértve az összes jövőbeli frissítést is. Nincs havi díj, nincs meglepetés számla." }
+          "question": "Kell hozzá előzetes angoltudás?",
+          "answer": { "text": "A könyv és a kurzus B1 körüli szinthez ideális — tehát már ismered az alapvető formákat, de a használatuk még nem automatikus. Kezdőknek is hasznos lehet az elméleti keret, de a legtöbbet az húzza ki belőle, aki már találkozott az igeidőkkel, és most szeretné megérteni a logikájukat." }
         },
         {
-          "question": "Kell AI krediteket vásárolnom a SzóMester™ használatához?",
-          "answer": { "text": "Nem. Az Lifetime csomagban AI kreditek is benne vannak. Minden generálás, újraírás és fejezet a kreditkeretből megy — neked csak alkotni kell." }
+          "question": "Mi van benne a videókurzusban?",
+          "answer": { "text": "13 videó, összesen kb. 100 perc. A kurzus a szemléletváltástól indul (miért hamis a 12 igeidős modell?), végigmegy a három pillér részletes bemutatásán (Tense, Aspect, Mood), majd mondatelemzéssel és mondatépítési gyakorlatokkal zárja. Minden videó kb. 4-10 perces, tömör és lényegre törő." }
         },
         {
-          "question": "Hány eBook-ot készíthetek?",
-          "answer": { "text": "Korlátlan számút. A Lifetime csomag korlátlan PDF projektet és exportálást tartalmaz — nincs mennyiségi határ." }
+          "question": "Hogyan kapom meg a könyvet vásárlás után?",
+          "answer": { "text": "A sikeres vásárlás után azonnal letölthető PDF formátumban kapod meg a könyvet. A letöltési linket emailben is elküldjük a megadott email-címre." }
         },
         {
-          "question": "Kell hozzá valamilyen szerkesztői vagy technikai tudás?",
-          "answer": { "text": "Egyáltalán nem. Ha tudsz kérdésekre válaszolni és kattintani, máris tudsz eBook-ot készíteni a KönyvSztar AI-val." }
+          "question": "A könyv és a kurzus ugyanazt tartalmazza?",
+          "answer": { "text": "Nem — kiegészítik egymást. A könyv elmélyül a részletekben: tudományos alap, részletes magyarázatok, példák és a saját tempódban való feldolgozás lehetősége. A videókurzus vizuálisan, lépésről lépésre mutatja be az igei szerkezetek felépítését — más feldolgozási módot kínál, nem ismétlést." }
         },
         {
-          "question": "Frissíthetem az eBook-omat a publikálás után?",
-          "answer": { "text": "Igen, korlátlan alkalommal. A tartalmad teljesen szerkeszthető marad — frissíts, exportálj újra, publikálj újra bármikor." }
-        },
-        {
-          "question": "Mi van, ha elakadok?",
-          "answer": { "text": "24/7 élő chat support vár rád az appban (valódi emberek), plusz heti live coaching hívásokhoz is hozzáférsz a bónusz részeként." }
-        },
-        {
-          "question": "Mi van, ha mégsem nekem való?",
-          "answer": { "text": "30 nap visszatérítési garancia — kérdések nélkül. Próbáld ki, ha nem tetszik, visszaadjuk az összeget." }
+          "question": "Van visszatérítési garancia?",
+          "answer": { "text": "Igen. Ha a vásárlástól számított 14 napon belül nem vagy elégedett, visszatérítjük a teljes összeget — kérdések nélkül. Írj nekünk egy emailt és visszautaljuk." }
         }
       ]
     },
     {
       "type": "lead_capture_form",
-      "heading": { "text": "Maradj értesülve — ingyenes tippek eBook szerzőknek", "tag": "h2" },
-      "subheading": { "text": "Hetente egy email. Semmi spam. Bármikor leiratkozhatsz." },
+      "heading": { "text": "Értesülj elsőként az újdonságokról", "tag": "h2" },
+      "subheading": { "text": "Feliratkozók elsőként értesülnek az új tartalmakról, fejlesztésekről és akciókról." },
       "action": "/api/subscribe",
       "method": "post",
       "fields": [
         { "label": "Neved", "name": "name", "type": "text", "placeholder": "Pl. Kovács Péter", "required": true },
         { "label": "Email címed", "name": "email", "type": "email", "placeholder": "peter@pelda.hu", "required": true }
       ],
-      "submit": { "text": "Feliratkozom — ingyen", "style": "primary" }
-    },
-    {
-      "type": "countdown_banner",
-      "text": "Az élethosszig szóló ajánlat korlátozott ideig elérhető!",
-      "deadline": "2026-12-31T23:59:59",
-      "labels": { "days": "nap", "hours": "óra", "minutes": "perc", "seconds": "mp" },
-      "cta": { "text": "Igen, kérem a Lifetime hozzáférést — €27", "url": "#offer", "style": "primary" }
+      "submit": { "text": "Feliratkozom", "style": "primary" }
     },
     {
       "type": "footer",
-      "logo": { "src": "logo.svg", "alt": "KönyvSztar AI" },
-      "copyright": "© 2026 KönyvSztar AI — PageOneCreative Kft. Minden jog fenntartva.",
+      "logo": { "src": "assets/2tenses-logo.svg", "alt": "2 Tenses" },
+      "copyright": "© 2026 2 Tenses — Bakocs György. Minden jog fenntartva.",
       "link_groups": [
         {
-          "title": "Termék",
+          "title": "Tartalom",
           "links": [
-            { "text": "Funkciók", "url": "#features" },
-            { "text": "Árak", "url": "#pricing" },
-            { "text": "Sablonok", "url": "/templates" }
+            { "text": "A rendszer", "url": "#system" },
+            { "text": "Videókurzus", "url": "#course" },
+            { "text": "Könyv", "url": "#book" }
           ]
         },
         {
-          "title": "Cég",
+          "title": "Vásárlás",
           "links": [
-            { "text": "Rólunk", "url": "/about" },
-            { "text": "Blog", "url": "/blog" },
-            { "text": "Support", "url": "/support" }
+            { "text": "Árlista", "url": "#pricing" },
+            { "text": "Könyv megrendelése", "url": "/book/checkout" },
+            { "text": "Csomag megrendelése", "url": "/bundle/checkout" }
           ]
         },
         {
-          "title": "Jogi",
+          "title": "Egyéb",
           "links": [
-            { "text": "ÁSZF", "url": "/terms" },
+            { "text": "Kapcsolat", "url": "/contact" },
             { "text": "Adatvédelem", "url": "/privacy" },
-            { "text": "Cookie", "url": "/cookies" }
+            { "text": "ÁSZF", "url": "/terms" }
           ]
         }
       ],
       "social": [
         {
           "label": "YouTube",
-          "url": "https://www.youtube.com/watch?v=dYuWqNMtQaY",
+          "url": "https://youtube.com",
           "target": "_blank",
           "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.97C5.12 20 12 20 12 20s6.88 0 8.59-.45a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z'/><polygon points='9.75 15.02 15.5 12 9.75 8.98 9.75 15.02'/></svg>" }
         },
         {
-          "label": "Facebook",
-          "url": "https://facebook.com",
+          "label": "Instagram",
+          "url": "https://instagram.com",
           "target": "_blank",
-          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z'/></svg>" }
-        },
-        {
-          "label": "LinkedIn",
-          "url": "https://linkedin.com",
-          "target": "_blank",
-          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z'/><rect x='2' y='9' width='4' height='12'/><circle cx='4' cy='4' r='2'/></svg>" }
+          "icon": { "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><rect x='2' y='2' width='20' height='20' rx='5' ry='5'/><path d='M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z'/><line x1='17.5' y1='6.5' x2='17.51' y2='6.5'/></svg>" }
         }
       ]
     }

@@ -10,10 +10,14 @@
         {% if data.badge %}{{ render_badge(data.badge) }}{% endif %}
     </div>
     <div class="pricing-price">
-        {% if data.original_price %}<span class="pricing-original">{{ data.original_price }}</span>{% endif %}
-        <span class="pricing-amount">{{ data.price }}</span>
-        {% if data.period %}<span class="pricing-period">{{ data.period }}</span>{% endif %}
-        {% if data.note %}<span class="pricing-note">{{ data.note }}</span>{% endif %}
+        {% if data.original_price %}<span class="pricing-original"{% if data.original_price_annual %} data-price-annual="{{ data.original_price_annual }}"{% endif %}>{{ data.original_price }}</span>{% endif %}
+        <span class="pricing-amount"
+            {% if data.price_monthly %}data-price-monthly="{{ data.price_monthly }}"{% endif %}
+            {% if data.price_annual %}data-price-annual="{{ data.price_annual }}"{% endif %}>{{ data.price_monthly if data.price_monthly else data.price }}</span>
+        {% if data.period %}<span class="pricing-period"
+            {% if data.period_annual %}data-period-monthly="{{ data.period }}" data-period-annual="{{ data.period_annual }}"{% endif %}>{{ data.period }}</span>{% endif %}
+        {% if data.note %}<span class="pricing-note"
+            {% if data.note_annual %}data-note-monthly="{{ data.note }}" data-note-annual="{{ data.note_annual }}"{% endif %}>{{ data.note }}</span>{% endif %}
     </div>
     {% if data.features %}
     <ul class="pricing-features">

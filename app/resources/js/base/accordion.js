@@ -1,23 +1,26 @@
 (function () {
-    var accordion = document.querySelector('[data-accordion]');
-    if (!accordion) return;
+    document.querySelectorAll('[data-accordion]').forEach(function (accordion) {
+        accordion.addEventListener('click', function (e) {
+            var trigger = e.target.closest('.accordion-trigger');
+            if (!trigger) return;
 
-    accordion.addEventListener('click', function (e) {
-        var trigger = e.target.closest('[data-accordion-item] .accordion-item__trigger');
-        if (!trigger) return;
+            var item = trigger.closest('[data-accordion-item]');
+            if (!item) return;
 
-        var item = trigger.closest('[data-accordion-item]');
-        var body = item.querySelector('.accordion-item__body');
-        var expanded = trigger.getAttribute('aria-expanded') === 'true';
+            var body = item.querySelector('.accordion-body');
+            var expanded = trigger.getAttribute('aria-expanded') === 'true';
 
-        accordion.querySelectorAll('[data-accordion-item]').forEach(function (el) {
-            el.querySelector('.accordion-item__trigger').setAttribute('aria-expanded', 'false');
-            el.querySelector('.accordion-item__body').hidden = true;
+            accordion.querySelectorAll('.accordion-trigger').forEach(function (t) {
+                t.setAttribute('aria-expanded', 'false');
+            });
+            accordion.querySelectorAll('.accordion-body').forEach(function (b) {
+                b.hidden = true;
+            });
+
+            if (!expanded) {
+                trigger.setAttribute('aria-expanded', 'true');
+                body.hidden = false;
+            }
         });
-
-        if (!expanded) {
-            trigger.setAttribute('aria-expanded', 'true');
-            body.hidden = false;
-        }
     });
 }());

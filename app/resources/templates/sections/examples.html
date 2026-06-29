@@ -1,0 +1,27 @@
+{% from "atomic/heading.html" import render as render_heading %}
+{% from "atomic/paragraph.html" import render as render_paragraph %}
+{% from "atomic/badge.html" import render as render_badge %}
+{% from "molecules/example_block.html" import render as render_example_block %}
+
+{% macro render(data) %}
+{% if data %}
+<section class="examples py-24">
+    <div class="examples-inner max-w-7xl mx-auto px-8">
+        {% if data.eyebrow or data.heading or data.subheading %}
+        <div class="section-header text-center mb-12">
+            {% if data.eyebrow %}<div class="section-eyebrow">{{ render_badge(data.eyebrow) }}</div>{% endif %}
+            {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
+            {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
+        </div>
+        {% endif %}
+        {% if data.entries %}
+        <div class="examples-grid grid grid-cols-2 gap-8">
+            {% for item in data.entries %}
+            {{ render_example_block(item) }}
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

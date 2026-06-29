@@ -1,0 +1,19 @@
+{% macro render(data) %}
+{% if data %}
+<div class="example-block">
+    {% if data.label %}<span class="example-label">{{ data.label }}</span>{% endif %}
+    {% if data.sentence %}<p class="example-sentence">{{ data.sentence }}</p>{% endif %}
+    {% if data.analysis %}
+    <ul class="example-analysis">
+        {% for item in data.analysis %}
+        <li class="example-analysis-item">
+            <code class="example-tag">{{ item.tag }}</code>
+            <span class="example-desc">{{ item.desc }}</span>
+        </li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    {% if data.note %}<p class="example-note">{{ data.note }}</p>{% endif %}
+</div>
+{% endif %}
+{% endmacro %}

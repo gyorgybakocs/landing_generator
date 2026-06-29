@@ -18,5 +18,6 @@
 @import "./components/anima-green-gold-landing/pricing.css";
 @import "./components/anima-green-gold-landing/media.css";
 @import "./components/anima-green-gold-landing/footer.css";
+@import "./components/anima-green-gold-landing/callouts.css";
 
 @source "/app/resources/templates";

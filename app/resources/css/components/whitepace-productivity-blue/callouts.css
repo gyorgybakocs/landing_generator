@@ -1,0 +1,130 @@
+/* WHITEPACE PRODUCTIVITY BLUE: CALLOUTS */
+
+/* Quote block — flat design, nincs árnyék, tiszta kék border */
+
+.quote-block {
+    margin: 0;
+    padding: var(--space-5) var(--space-6);
+    border-left: 4px solid var(--color-brand);
+    background: var(--color-surface-muted);
+    border-radius: 0 var(--radius-card) var(--radius-card) 0;
+}
+
+.quote-block--accent {
+    border-left-color: var(--color-accent);
+}
+
+.quote-block-text {
+    font-style: italic;
+    color: var(--color-text);
+    line-height: var(--leading-body);
+    font-size: var(--text-body-lg);
+}
+
+.quote-block-cite {
+    display: block;
+    margin-top: var(--space-3);
+    font-size: var(--text-body-sm);
+    color: var(--color-text-muted);
+    font-style: normal;
+}
+
+/* Quotes section */
+
+.quotes {
+    background: var(--color-bg);
+}
+
+.quotes-list {
+    display: grid;
+    gap: var(--space-4);
+    max-width: var(--container-narrow);
+    margin-inline: auto;
+}
+
+/* Example block — flat, árnyék nélkül, csak border */
+
+.example-block {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: var(--space-6);
+    display: grid;
+    gap: var(--space-4);
+}
+
+.example-label {
+    font-size: var(--text-body-xs);
+    font-weight: var(--font-weight-semibold);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    color: var(--color-brand);
+}
+
+.example-sentence {
+    font-size: var(--text-h3);
+    font-weight: var(--font-weight-bold);
+    font-style: italic;
+    color: var(--color-text);
+    line-height: var(--leading-title);
+}
+
+.example-analysis {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: var(--space-2);
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--space-4);
+}
+
+.example-analysis-item {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-3);
+}
+
+/* Kék tintás tag — SaaS tisztaság */
+.example-tag {
+    font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+    font-size: var(--text-body-sm);
+    background: var(--color-surface-muted);
+    border: 1px solid var(--color-brand);
+    border-radius: var(--radius-md);
+    padding: 0.1em 0.5em;
+    color: var(--color-brand);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.example-desc {
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+}
+
+.example-note {
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--space-3);
+    margin: 0;
+}
+
+/* Examples section */
+
+.examples {
+    background: var(--color-bg);
+}
+
+.examples-grid {
+    display: grid;
+    gap: var(--grid-gap);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 900px) {
+    .examples-grid {
+        grid-template-columns: 1fr;
+    }
+}
