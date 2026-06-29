@@ -13,4 +13,4 @@ up:
 	docker compose --env-file $(ENV_FILE) -f docker-compose.yaml up
 down:
 	docker compose  --env-file $(ENV_FILE) -f docker-compose.yaml down --remove-orphans
-restart: down up
+restart: down upd

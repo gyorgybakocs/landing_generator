@@ -83,7 +83,13 @@ strong {
 .faq-inner,
 .lead-form-inner,
 .countdown-inner,
-.footer-inner {
+.footer-inner,
+.bonuses-inner,
+.examples-inner,
+.fit-qualifier-inner,
+.guarantee-inner,
+.instructor-profiles-inner,
+.quotes-inner {
     width: min(100% - (var(--container-padding) * 2), var(--container-max));
     margin-inline: auto;
 }
@@ -118,9 +124,4 @@ strong {
     width: 1.5rem;
     height: 1.5rem;
     fill: currentColor;
-}
-.page-wrapper {
-    max-width: 90rem;
-    margin-inline: auto;
-    overflow: hidden;
 }

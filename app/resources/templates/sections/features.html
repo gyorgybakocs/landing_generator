@@ -6,13 +6,15 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="features py-24">
+<section class="features py-16{% if data.background %} bg-{{ data.background }}{% endif %}">
     <div class="features-inner max-w-7xl mx-auto px-8">
-        <div class="section-header text-center mb-16">
+        {% if data.eyebrow or data.heading or data.subheading %}
+        <div class="section-header text-center mb-12">
             {% if data.eyebrow %}<div class="section-eyebrow">{{ render_badge(data.eyebrow) }}</div>{% endif %}
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
+        {% endif %}
         {% if data.entries %}
         <div class="features-grid grid grid-cols-3 gap-8">
             {% for item in data.entries %}

@@ -3,7 +3,7 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="gallery py-24">
+<section class="gallery py-16{% if data.background %} bg-{{ data.background }}{% endif %}">
     <div class="gallery-inner max-w-7xl mx-auto px-8">
         {% if data.heading %}
         <div class="section-header text-center mb-12">

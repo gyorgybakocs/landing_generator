@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72">
-  <circle cx="36" cy="36" r="36" fill="#e5f4f2"/>
-  <circle cx="36" cy="28" r="13" fill="rgba(0,147,121,0.2)"/>
-  <ellipse cx="36" cy="66" rx="20" ry="14" fill="rgba(0,147,121,0.15)"/>
-  <text x="36" y="34" font-family="sans-serif" font-size="14" font-weight="700" fill="#009379" text-anchor="middle">NA</text>
-</svg>

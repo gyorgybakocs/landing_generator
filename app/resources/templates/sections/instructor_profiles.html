@@ -1,21 +1,24 @@
 {% from "atomic/heading.html" import render as render_heading %}
 {% from "atomic/paragraph.html" import render as render_paragraph %}
-{% from "atomic/image.html" import render as render_image %}
+{% from "atomic/avatar.html" import render as render_avatar %}
 {% from "atomic/badge.html" import render as render_badge %}
 
 {% macro render(data) %}
 {% if data %}
-<section class="instructor-profiles py-24">
+<section class="instructor-profiles py-16{% if data.background %} bg-{{ data.background }}{% endif %}">
     <div class="instructor-profiles-inner max-w-7xl mx-auto px-8">
+        {% if data.eyebrow or data.heading or data.subheading %}
         <div class="section-header text-center mb-12">
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
+        {% endif %}
         {% if data.entries %}
-        <div class="instructor-profiles-grid grid grid-cols-3 gap-8">
+        {% set count = data.entries | length %}
+        <div class="instructor-profiles-grid grid gap-8 {% if count == 1 %}grid-cols-1 max-w-2xl mx-auto{% elif count == 2 %}grid-cols-2{% else %}grid-cols-3{% endif %}">
             {% for instructor in data.entries %}
             <div class="instructor-card">
-                {% if instructor.photo %}<div class="instructor-photo">{{ render_image(instructor.photo) }}</div>{% endif %}
+                {% if instructor.photo %}<div class="instructor-photo">{{ render_avatar(instructor.photo) }}</div>{% endif %}
                 <div class="instructor-info">
                     {% if instructor.badge %}{{ render_badge(instructor.badge) }}{% endif %}
                     {% if instructor.name %}<h3 class="instructor-name">{{ instructor.name }}</h3>{% endif %}

@@ -1,0 +1,11 @@
+/* DEFAULT COMPONENT: AVATAR */
+
+.avatar {
+    display: block;
+    width: 9rem;
+    height: 9rem;
+    border-radius: var(--radius-card);
+    object-fit: cover;
+    object-position: top;
+    flex-shrink: 0;
+}

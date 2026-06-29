@@ -5,7 +5,7 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="quotes py-24">
+<section class="quotes py-16{% if data.background %} bg-{{ data.background }}{% endif %}">
     <div class="quotes-inner max-w-7xl mx-auto px-8">
         {% if data.eyebrow or data.heading or data.subheading %}
         <div class="section-header text-center mb-12">

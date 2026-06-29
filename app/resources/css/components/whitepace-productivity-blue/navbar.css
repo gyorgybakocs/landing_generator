@@ -89,6 +89,10 @@
         display: inline-flex;
     }
 
+    .navbar-cta {
+        display: none;
+    }
+
     .navbar-nav {
         display: none;
     }

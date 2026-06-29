@@ -3,7 +3,7 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="countdown-banner py-12">
+<section class="countdown-banner py-12{% if data.background %} bg-{{ data.background }}{% endif %}">
     <div class="countdown-inner max-w-7xl mx-auto px-8 flex flex-wrap items-center justify-center gap-8">
         {% if data.heading %}{{ render_heading(data.heading, 'countdown-title') }}{% endif %}
         {% if data.text %}<p class="countdown-text">{{ data.text }}</p>{% endif %}

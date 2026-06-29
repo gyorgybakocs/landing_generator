@@ -1,9 +1,15 @@
 {% macro render(data) %}
 {% if data and data.src %}
+{% set src = data.src
+    | replace('https://www.youtube.com/watch?v=', 'https://www.youtube.com/embed/')
+    | replace('https://youtu.be/', 'https://www.youtube.com/embed/')
+%}
 <div class="video-embed{% if data.class %} {{ data.class }}{% endif %}">
     <iframe
-        src="{{ data.src }}"
+        src="{{ src }}"
         title="{{ data.title | default('') }}"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowfullscreen
         loading="lazy"
         {% if data.width %}width="{{ data.width }}"{% endif %}

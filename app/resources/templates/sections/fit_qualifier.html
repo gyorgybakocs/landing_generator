@@ -3,12 +3,14 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="fit-qualifier py-24">
+<section class="fit-qualifier py-16{% if data.background %} bg-{{ data.background }}{% endif %}">
     <div class="fit-qualifier-inner max-w-7xl mx-auto px-8">
+        {% if data.eyebrow or data.heading or data.subheading %}
         <div class="section-header text-center mb-12">
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
+        {% endif %}
         <div class="fit-qualifier-grid grid grid-cols-2 gap-8">
             {% if data.yes %}
             <div class="fit-qualifier-column is-positive">

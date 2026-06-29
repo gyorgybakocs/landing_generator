@@ -41,3 +41,8 @@
     background: rgb(220 38 38 / 0.12);
     color: var(--color-danger);
 }
+
+.badge-brand {
+    background: color-mix(in srgb, var(--color-brand) 15%, transparent);
+    color: var(--color-brand);
+}

@@ -6,7 +6,6 @@ section {
 }
 
 .hero {
-    min-height: 42rem;
     background: var(--color-hero-bg);
     color: var(--color-text);
     overflow: hidden;
@@ -65,10 +64,22 @@ section {
     box-shadow: var(--shadow-media);
 }
 
-.hero-media img,
+.hero-media:has(img) {
+    width: fit-content;
+    margin-inline: auto;
+}
+
 .hero-media iframe,
 .hero-media .video-embed {
+    display: block;
     width: 100%;
+}
+
+.hero-media img {
+    display: block;
+    max-height: 28rem;
+    height: auto;
+    width: auto;
 }
 
 .features,
@@ -83,9 +94,34 @@ section {
 .bonuses,
 .guarantee,
 .fit-qualifier,
-.instructor-profiles {
+.instructor-profiles,
+.quotes,
+.examples {
     background: var(--color-bg);
 }
+
+.stats,
+.logos,
+.features,
+.how-it-works,
+.gallery,
+.testimonials,
+.bonuses,
+.pricing,
+.guarantee,
+.faq,
+.lead-form,
+.fit-qualifier,
+.instructor-profiles,
+.quotes,
+.examples {
+    padding-block: 4rem;
+}
+
+section.bg-surface { background: var(--color-surface); }
+section.bg-muted   { background: var(--color-surface-muted); }
+section.bg-dark    { background: var(--color-surface-inverse); color: var(--color-text-inverse); }
+section.bg-brand   { background: var(--color-brand); color: var(--color-text-inverse); }
 
 .features-grid,
 .stats-grid,
@@ -101,8 +137,7 @@ section {
 
 .features-grid,
 .pricing-grid,
-.how-it-works-steps,
-.instructor-profiles-grid {
+.how-it-works-steps {
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
@@ -113,7 +148,12 @@ section {
     grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.stats-grid,
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--grid-gap);
+}
+
 .logos-list {
     display: flex;
     flex-wrap: wrap;
@@ -152,24 +192,41 @@ section {
     gap: var(--space-2);
 }
 
+.how-it-works-content p {
+    text-align: justify;
+}
+
 .bonuses-inner,
-.guarantee-inner,
-.fit-qualifier-inner,
-.instructor-profiles-inner {
+.guarantee-inner {
     display: grid;
     gap: var(--space-12);
 }
 
-.guarantee-inner,
-.fit-qualifier-grid,
-.instructor-card {
+.instructor-profiles-inner {
+    display: grid;
+}
+
+.instructor-profiles-grid {
+    margin-top: 5rem;
+}
+
+.fit-qualifier-inner {
+    display: grid;
+}
+
+.guarantee-inner {
     display: grid;
     gap: var(--grid-gap);
     align-items: center;
 }
 
+.fit-qualifier-grid {
+    display: grid;
+    gap: var(--grid-gap);
+    align-items: stretch;
+}
+
 .fit-qualifier-column,
-.instructor-card,
 .guarantee-seal,
 .guarantee-badge,
 .bonuses-total {
@@ -178,6 +235,24 @@ section {
     border-radius: var(--radius-card);
     box-shadow: var(--shadow-card);
     padding: var(--space-8);
+}
+
+.instructor-card {
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-card-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    padding: var(--space-8);
+    padding-top: 5rem;
+    position: relative;
+    text-align: center;
+}
+
+.fit-qualifier-column {
+    display: grid;
+    align-content: start;
+    gap: var(--space-4);
+    height: 100%;
 }
 
 .fit-qualifier-column.is-positive {
@@ -210,10 +285,69 @@ section {
     color: var(--color-text-muted);
 }
 
-.guarantee-content,
+.fit-qualifier-item {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.fit-qualifier-item::before {
+    flex-shrink: 0;
+    font-weight: var(--font-weight-bold);
+}
+
+.fit-qualifier-column.is-positive .fit-qualifier-item::before {
+    content: "✓";
+    color: var(--color-success);
+}
+
+.fit-qualifier-column.is-negative .fit-qualifier-item::before {
+    content: "✕";
+    color: var(--color-danger);
+}
+
+.instructor-photo {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 0 4px var(--color-surface), 0 0 0 5px var(--color-card-border);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+    background: var(--color-surface);
+}
+
+.guarantee-content {
+    display: grid;
+    align-items: center;
+    gap: var(--space-4);
+}
+
 .instructor-info {
     display: grid;
+    align-items: center;
+    justify-items: center;
     gap: var(--space-4);
+    position: relative;
+    z-index: 2;
+}
+
+.instructor-bio {
+    text-align: justify;
+}
+
+.instructor-credentials {
+    text-align: left;
+}
+
+.instructor-credentials li {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.instructor-credentials li::before {
+    content: "—";
+    flex-shrink: 0;
+    color: var(--color-brand);
 }
 
 .guarantee-seal {
@@ -303,5 +437,32 @@ section {
     .hero-actions .btn {
         width: 100%;
         flex: none;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 0;
+        padding-block: 2rem;
+    }
+
+    .stats,
+    .logos,
+    .features,
+    .how-it-works,
+    .gallery,
+    .testimonials,
+    .bonuses,
+    .pricing,
+    .guarantee,
+    .faq,
+    .lead-form,
+    .fit-qualifier,
+    .instructor-profiles,
+    .quotes,
+    .examples {
+        padding-block: 2rem;
     }
 }

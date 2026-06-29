@@ -4,12 +4,14 @@
 
 {% macro render(data) %}
 {% if data %}
-<section class="pricing py-24">
+<section class="pricing py-16{% if data.background %} bg-{{ data.background }}{% endif %}">
     <div class="pricing-inner max-w-7xl mx-auto px-8 text-center">
-        <div class="section-header">
+        {% if data.eyebrow or data.heading or data.subheading %}
+        <div class="section-header mb-12">
             {% if data.heading %}{{ render_heading(data.heading, 'section-title') }}{% endif %}
             {% if data.subheading %}{{ render_paragraph(data.subheading, 'section-subtitle') }}{% endif %}
         </div>
+        {% endif %}
         {% if data.toggle %}
         <div class="pricing-toggle inline-flex items-center gap-4 my-8" data-pricing-toggle>
             <span>{{ data.toggle.monthly_label | default('Havi') }}</span>

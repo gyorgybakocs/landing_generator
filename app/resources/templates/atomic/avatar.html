@@ -1,0 +1,10 @@
+{% macro render(data) %}
+{% if data and data.src %}
+<img
+    class="avatar"
+    src="{{ data.src }}"
+    alt="{{ data.alt | default('') }}"
+    loading="{{ 'lazy' if data.lazy | default(true) else 'eager' }}"
+/>
+{% endif %}
+{% endmacro %}

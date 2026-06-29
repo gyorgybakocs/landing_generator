@@ -55,6 +55,10 @@
     color: var(--color-text-muted);
 }
 
+.feature-text {
+    text-align: justify;
+}
+
 .feature-list,
 .pricing-features,
 .team-social {
@@ -94,6 +98,17 @@
 .testimonial-quote,
 .testimonial-quote p {
     color: inherit;
+    text-align: justify;
+}
+
+.testimonial-card.is-featured .testimonial-name {
+    color: var(--color-card-featured-text);
+}
+
+.testimonial-card.is-featured .testimonial-position,
+.testimonial-card.is-featured .testimonial-company {
+    color: var(--color-card-featured-text);
+    opacity: 0.75;
 }
 
 .testimonial-author,
