@@ -1,17 +1,5 @@
 @import "tailwindcss";
 
-@source "/app/resources/templates";
-
-@theme {
-    --color-brand:   #28cb8b;
-    --color-accent:  #2194f3;
-    --color-surface: #ffffff;
-    --color-bg:      #f5f7fa;
-    --color-border:  #d9dbe1;
-    --color-text:    #18191f;
-    --color-muted:   #717171;
-}
-
 @import "./base/mint-light/reset.css";
 @import "./base/mint-light/core.css";
 
@@ -30,3 +18,15 @@
 @import "./components/mint-light/pricing.css";
 @import "./components/mint-light/media.css";
 @import "./components/mint-light/footer.css";
+
+@source "/app/resources/templates";
+
+@theme {
+    --color-brand:   #28cb8b;
+    --color-accent:  #2194f3;
+    --color-surface: #ffffff;
+    --color-bg:      #f5f7fa;
+    --color-border:  #d9dbe1;
+    --color-text:    #18191f;
+    --color-muted:   #717171;
+}

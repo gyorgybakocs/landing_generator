@@ -1,7 +1,5 @@
 @import "tailwindcss";
 
-@source "/app/resources/templates";
-
 @import "./base/reset.css";
 @import "./colors/colors.css";
 @import "./typography/typography.css";
@@ -19,3 +17,5 @@
 @import "./components/pricing.css";
 @import "./components/media.css";
 @import "./components/footer.css";
+
+@source "/app/resources/templates";
