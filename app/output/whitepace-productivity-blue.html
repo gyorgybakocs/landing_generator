@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Készíts profi eBook-ot 2 perc alatt AI segítségével. Írás és dizájn nélkül. Egyszeri fizetés, élethosszig.">
     <title>KönyvSztar AI — eBook írva és tervezve €27-ért</title>
-    <script src="https://cdn.tailwindcss.com"></script>
     <style>/*! tailwindcss v4.3.1 | MIT License | https://tailwindcss.com */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -15,37 +14,35 @@
     'Noto Color Emoji';
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
     monospace;
-    --color-blue-200: oklch(88.2% 0.059 254.128);
-    --color-blue-500: oklch(62.3% 0.214 259.815);
-    --color-blue-900: oklch(37.9% 0.146 265.522);
     --color-neutral-50: oklch(98.5% 0 0);
-    --color-neutral-200: oklch(92.2% 0 0);
-    --color-neutral-600: oklch(43.9% 0 0);
-    --color-neutral-800: oklch(26.9% 0 0);
-    --color-black: #000;
-    --color-white: #fff;
+    --color-neutral-100: oklch(97% 0 0);
+    --color-neutral-300: oklch(87% 0 0);
+    --color-neutral-500: oklch(55.6% 0 0);
+    --color-neutral-700: oklch(37.1% 0 0);
+    --color-neutral-900: oklch(20.5% 0 0);
     --spacing: 0.25rem;
     --container-2xl: 42rem;
     --container-3xl: 48rem;
     --container-7xl: 80rem;
     --text-sm: 0.875rem;
     --text-sm--line-height: calc(1.25 / 0.875);
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --tracking-tight: -0.025em;
-    --radius-xs: 0.125rem;
-    --radius-sm: 0.25rem;
+    --tracking-wide: 0.025em;
     --radius-md: 0.375rem;
     --radius-lg: 0.5rem;
     --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
-    --radius-3xl: 1.5rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
     --color-brand: #4F9CF9;
     --color-accent: #FFD166;
     --color-surface: #ffffff;
+    --color-bg: #F7FAFF;
     --color-border: #E7EEF8;
-    --color-muted: #5C6673;
+    --color-text: #212529;
   }
 }
 @layer base {
@@ -230,9 +227,6 @@
   .mb-16 {
     margin-bottom: calc(var(--spacing) * 16);
   }
-  .ml-2 {
-    margin-left: calc(var(--spacing) * 2);
-  }
   .flex {
     display: flex;
   }
@@ -364,14 +358,13 @@
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
   }
-  .text-muted {
-    color: var(--color-muted);
-  }
 }
 *, *::before, *::after {
   box-sizing: border-box;
 }
 html {
+  min-width: 320px;
+  text-size-adjust: 100%;
   -webkit-text-size-adjust: 100%;
 }
 body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd, ul, ol {
@@ -381,90 +374,97 @@ body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd, ul, ol {
 ul[class], ol[class] {
   list-style: none;
 }
-img, picture, svg, video, canvas {
+body {
+  min-height: 100vh;
+}
+img, picture, svg, video, canvas, iframe {
   display: block;
   max-width: 100%;
 }
 img {
   height: auto;
 }
-input, button, textarea, select {
+button, input, textarea, select {
   font: inherit;
-}
-button, a {
-  -webkit-tap-highlight-color: transparent;
 }
 button {
   cursor: pointer;
-}
-:focus-visible {
-  outline: 3px solid var(--color-focus-ring);
-  outline-offset: 3px;
-}
-html {
-  scroll-behavior: smooth;
-}
-body {
-  min-width: 320px;
-  background-color: var(--color-app-bg);
-  color: var(--color-text-primary);
-  font-family: var(--ff-primary);
-  font-size: var(--fs-body-md);
-  font-weight: var(--fw-regular);
-  line-height: var(--lh-body-md);
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-}
-body::selection {
-  background-color: var(--color-yellow);
-  color: var(--color-blue-900);
 }
 a {
   color: inherit;
   text-decoration: none;
 }
-p {
-  color: var(--color-text-secondary);
-  max-width: 72ch;
+html {
+  scroll-behavior: smooth;
 }
-h1, h2, h3, h4 {
-  color: var(--color-text-primary);
-  letter-spacing: -0.02em;
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+main {
+  overflow: hidden;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-tight);
 }
 h1 {
-  font-size: var(--fs-display);
-  line-height: var(--lh-display);
-  font-weight: var(--fw-bold);
+  font-size: var(--text-h1);
+  line-height: var(--leading-display);
 }
 h2 {
-  font-size: var(--fs-h1);
-  line-height: var(--lh-h1);
-  font-weight: var(--fw-bold);
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
 }
 h3 {
-  font-size: var(--fs-h2);
-  line-height: var(--lh-h2);
-  font-weight: var(--fw-bold);
+  font-size: var(--text-h3);
+  line-height: var(--leading-title);
 }
 h4 {
-  font-size: var(--fs-h3);
-  line-height: var(--lh-h3);
-  font-weight: var(--fw-semibold);
+  font-size: var(--text-h4);
+  line-height: var(--leading-title);
 }
-.container, .navbar__inner, .hero__inner, .features__inner, .how-it-works__inner, .pricing__inner, .pricing-table__inner, .testimonials__inner, .logos__inner, .gallery__inner, .lead-form__inner, .countdown-banner__inner, .faq__inner, .footer__inner {
-  width: min(var(--container-max), calc(100% - (var(--container-padding) * 2)));
+p {
+  color: var(--color-text-muted);
+}
+strong {
+  font-weight: var(--font-weight-bold);
+}
+::selection {
+  background: var(--color-accent);
+  color: var(--color-text);
+}
+:focus-visible {
+  outline: 3px solid var(--color-focus-ring);
+  outline-offset: 3px;
+}
+.container, .section-inner, .navbar-inner, .hero-inner, .features-inner, .how-it-works-inner, .stats-inner, .logos-inner, .gallery-inner, .testimonials-inner, .pricing-inner, .faq-inner, .lead-form-inner, .countdown-inner, .footer-inner {
+  width: min(100% - (var(--container-padding) * 2), var(--container-max));
   margin-inline: auto;
 }
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+.section-header {
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+  text-align: center;
+}
+.section-title {
+  color: var(--color-text);
+}
+.section-subtitle {
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--text-body-lg);
+}
+.section-actions {
+  margin-top: var(--space-8);
 }
 .icon {
   display: inline-flex;
@@ -472,61 +472,75 @@ h4 {
   justify-content: center;
 }
 .icon svg {
-  width: 24px;
-  height: 24px;
+  width: 1.5rem;
+  height: 1.5rem;
   fill: currentColor;
 }
 :root {
-  --color-blue-900: #043873;
-  --color-blue-500: #4F9CF9;
-  --color-blue-200: #A7CEFC;
-  --color-yellow: #FFE492;
-  --color-white: #FFFFFF;
-  --color-black: #212529;
-  --color-neutral-25: #F7FAFF;
-  --color-neutral-50: #F4F8FE;
-  --color-neutral-100: #E7EEF8;
-  --color-neutral-200: #D5E2F2;
-  --color-neutral-400: #9CA8B8;
-  --color-neutral-600: #5C6673;
-  --color-neutral-800: #2D343D;
-  --color-app-bg: var(--color-white);
-  --color-section-bg: var(--color-white);
-  --color-section-bg-soft: var(--color-neutral-50);
-  --color-section-bg-dark: var(--color-blue-900);
-  --color-surface: var(--color-white);
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f7faff;
+  --color-neutral-100: #e7eef8;
+  --color-neutral-300: #d5e2f2;
+  --color-neutral-500: #9ca8b8;
+  --color-neutral-700: #5c6673;
+  --color-neutral-900: #212529;
+  --color-brand-500: #4f9cf9;
+  --color-brand-600: #043873;
+  --color-accent-500: #ffe492;
+  --color-success-500: #16a34a;
+  --color-danger-500: #dc2626;
+  --color-bg: var(--color-neutral-0);
+  --color-surface: var(--color-neutral-0);
   --color-surface-muted: var(--color-neutral-50);
-  --color-surface-blue: var(--color-blue-200);
-  --color-surface-dark: var(--color-blue-900);
-  --color-text-primary: var(--color-black);
-  --color-text-secondary: #4F5965;
-  --color-text-muted: var(--color-neutral-600);
-  --color-text-inverse: var(--color-white);
-  --color-text-on-blue: var(--color-white);
-  --color-text-brand: var(--color-blue-900);
-  --color-link: var(--color-blue-500);
-  --color-link-hover: var(--color-blue-900);
-  --color-focus-ring: rgba(79, 156, 249, 0.45);
-  --color-border-light: #E6EEF8;
-  --color-border-medium: #D8E5F4;
-  --color-border-yellow: var(--color-yellow);
-  --color-button-primary-bg: var(--color-blue-500);
-  --color-button-primary-text: var(--color-white);
-  --color-button-secondary-bg: var(--color-yellow);
-  --color-button-secondary-text: var(--color-blue-900);
-  --color-button-ghost-text: var(--color-white);
+  --color-surface-inverse: var(--color-brand-600);
+  --color-text: var(--color-neutral-900);
+  --color-text-muted: var(--color-neutral-700);
+  --color-text-subtle: var(--color-neutral-500);
+  --color-text-inverse: var(--color-neutral-0);
+  --color-brand: var(--color-brand-500);
+  --color-brand-hover: var(--color-brand-600);
+  --color-accent: var(--color-accent-500);
+  --color-success: var(--color-success-500);
+  --color-danger: var(--color-danger-500);
+  --color-border: var(--color-neutral-300);
+  --color-border-muted: var(--color-neutral-100);
+  --color-link: var(--color-brand);
+  --color-link-hover: var(--color-brand-hover);
+  --color-focus-ring: rgb(79 156 249 / 0.45);
+  --color-button-primary-bg: var(--color-brand);
+  --color-button-primary-bg-hover: var(--color-brand-hover);
+  --color-button-primary-text: var(--color-text-inverse);
+  --color-button-secondary-bg: var(--color-accent);
+  --color-button-secondary-bg-hover: #a7cefc;
+  --color-button-secondary-text: var(--color-brand-hover);
+  --color-button-secondary-border: var(--color-accent);
+  --color-card-bg: var(--color-surface);
+  --color-card-border: var(--color-border-muted);
+  --color-card-featured-bg: var(--color-surface-inverse);
+  --color-card-featured-text: var(--color-text-inverse);
+  --color-hero-bg: var(--color-bg);
+  --color-hero-title: var(--color-text);
+  --color-hero-subtitle: var(--color-text-muted);
+  --color-footer-bg: var(--color-surface-inverse);
+  --color-footer-text: var(--color-text-inverse);
 }
 :root {
-  --radius-xs: 4px;
+  --radius-none: 0;
   --radius-sm: 6px;
   --radius-md: 8px;
   --radius-lg: 10px;
   --radius-xl: 16px;
   --radius-2xl: 24px;
   --radius-full: 9999px;
+  --radius-button: var(--radius-lg);
+  --radius-card: var(--radius-md);
+  --radius-field: var(--radius-lg);
+  --radius-media: var(--radius-2xl);
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.06);
   --shadow-card: 0 4px 50px rgba(0, 0, 0, 0.08);
   --shadow-card-strong: 0 12px 44px rgba(4, 56, 115, 0.18);
   --shadow-button: 0 10px 24px rgba(79, 156, 249, 0.26);
+  --shadow-media: 0 16px 40px rgba(4, 56, 115, 0.16);
   --decor-wave: radial-gradient(ellipse at center, rgba(167, 206, 252, 0.28) 0 1px, transparent 2px);
   --decor-blue-lines: repeating-radial-gradient(circle at 0 50%, rgba(167, 206, 252, 0.18) 0 2px, transparent 2px 18px);
   --decor-yellow-underline: linear-gradient(transparent 62%, var(--color-yellow) 62% 86%, transparent 86%);
@@ -539,672 +553,584 @@ h4 {
   font-display: swap;
 }
 :root {
-  --ff-primary: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --fw-regular: 400;
-  --fw-medium: 500;
-  --fw-semibold: 600;
-  --fw-bold: 700;
-  --fs-display: clamp(44px, 4.2vw, 72px);
-  --fs-h1: clamp(36px, 3.2vw, 64px);
-  --fs-h2: clamp(30px, 2.4vw, 54px);
-  --fs-h3: clamp(22px, 1.6vw, 36px);
-  --fs-body-lg: clamp(18px, 1.05vw, 20px);
-  --fs-body-md: 18px;
-  --fs-body-sm: 16px;
-  --fs-body-xs: 14px;
-  --fs-button: 16px;
-  --fs-nav: 14px;
-  --lh-display: 1.12;
-  --lh-h1: 1.15;
-  --lh-h2: 1.18;
-  --lh-h3: 1.25;
-  --lh-body-lg: 1.6;
-  --lh-body-md: 1.6;
-  --lh-body-sm: 1.55;
-  --lh-body-xs: 1.5;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-heading: var(--font-sans);
+  --font-body: var(--font-sans);
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --text-display: clamp(52px, 5.8vw, 96px);
+  --text-h1: clamp(48px, 5vw, 80px);
+  --text-h2: clamp(36px, 3.6vw, 64px);
+  --text-h3: clamp(28px, 2.2vw, 40px);
+  --text-h4: 24px;
+  --text-body-lg: 22px;
+  --text-body: 18px;
+  --text-body-sm: 16px;
+  --text-body-xs: 14px;
+  --text-button: 18px;
+  --text-nav: 18px;
+  --leading-display: 1.04;
+  --leading-heading: 1.12;
+  --leading-title: 1.22;
+  --leading-body: 1.6;
+  --leading-compact: 1.35;
+  --tracking-tight: -0.035em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
 }
 :root {
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
   --container-max: 1480px;
-  --container-padding: 32px;
-  --grid-gap: 32px;
-  --space-2: 2px;
-  --space-4: 4px;
-  --space-6: 6px;
-  --space-8: 8px;
-  --space-10: 10px;
-  --space-12: 12px;
-  --space-14: 14px;
-  --space-16: 16px;
-  --space-18: 18px;
-  --space-20: 20px;
-  --space-24: 24px;
-  --space-28: 28px;
-  --space-32: 32px;
-  --space-36: 36px;
-  --space-40: 40px;
-  --space-44: 44px;
-  --space-48: 48px;
-  --space-56: 56px;
-  --space-60: 60px;
-  --space-64: 64px;
-  --space-72: 72px;
-  --space-80: 80px;
-  --space-88: 88px;
-  --space-96: 96px;
-  --space-100: 100px;
-  --space-120: 120px;
-  --space-140: 140px;
-}
-@media (max-width: 768px) {
-  :root {
-    --container-padding: 20px;
-    --grid-gap: 24px;
-  }
-}
-@media (max-width: 480px) {
-  :root {
-    --container-padding: 16px;
-    --grid-gap: 16px;
-  }
+  --container-narrow: 1080px;
+  --container-padding: clamp(20px, 5vw, 32px);
+  --section-padding-y: clamp(72px, 8vw, 120px);
+  --grid-gap: clamp(16px, 3vw, 32px);
 }
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-10);
-  min-height: 56px;
-  padding: 0 var(--space-32);
-  border: 0;
-  border-radius: var(--radius-md);
-  font-size: var(--fs-button);
-  font-weight: var(--fw-medium);
+  gap: var(--space-2);
+  min-height: 3rem;
+  padding: 0 var(--space-6);
+  border: 1px solid transparent;
+  border-radius: var(--radius-button);
+  font-size: var(--text-button);
+  font-weight: var(--font-weight-semibold);
   line-height: 1;
   white-space: nowrap;
-  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
 }
 .btn:hover {
   transform: translateY(-1px);
 }
-.btn-primary, .btn-brand {
-  background-color: var(--color-button-primary-bg);
+.btn-primary {
+  background: var(--color-button-primary-bg);
   color: var(--color-button-primary-text);
   box-shadow: var(--shadow-button);
 }
-.btn-primary:hover, .btn-brand:hover {
-  background-color: #3F8BE8;
+.btn-primary:hover {
+  background: var(--color-button-primary-bg-hover);
 }
 .btn-secondary {
-  background-color: var(--color-button-secondary-bg);
+  background: var(--color-button-secondary-bg);
   color: var(--color-button-secondary-text);
+  border-color: var(--color-button-secondary-border);
 }
 .btn-secondary:hover {
-  background-color: #FFD95E;
+  background: var(--color-button-secondary-bg-hover);
 }
-.btn-ghost, .btn-link {
+.btn-ghost {
   min-height: auto;
   padding: 0;
-  background-color: transparent;
+  border-color: transparent;
+  background: transparent;
   color: var(--color-link);
   box-shadow: none;
 }
-.btn-ghost:hover, .btn-link:hover {
+.btn-ghost:hover {
   color: var(--color-link-hover);
   transform: none;
 }
-.section--dark .btn-ghost, .hero .btn-ghost, .footer .btn-ghost {
-  color: var(--color-text-inverse);
+.btn-sm {
+  min-height: 2.375rem;
+  padding-inline: var(--space-4);
+  font-size: var(--text-body-sm);
+}
+.btn-lg {
+  min-height: 3.625rem;
+  padding-inline: var(--space-8);
 }
 .badge {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 28px;
-  padding: 0 var(--space-12);
+  gap: var(--space-1);
+  min-height: 1.75rem;
+  padding: 0 var(--space-3);
   border-radius: var(--radius-full);
-  font-size: var(--fs-body-xs);
-  font-weight: var(--fw-semibold);
+  font-size: var(--text-body-xs);
+  font-weight: var(--font-weight-semibold);
   line-height: 1;
+  white-space: nowrap;
+  background: var(--color-surface-muted);
+  color: var(--color-text-muted);
 }
-.badge-brand {
-  background-color: var(--color-yellow);
-  color: var(--color-blue-900);
+.badge-default,.badge-muted {
+  background: var(--color-surface-muted);
+  color: var(--color-text-muted);
 }
-.badge-blue {
-  background-color: rgba(79, 156, 249, 0.14);
-  color: var(--color-blue-900);
-}
-.badge-light {
-  background-color: var(--color-white);
-  color: var(--color-blue-900);
-}
-.badge-success {
-  background-color: rgba(46, 125, 50, 0.12);
-  color: #2e7d31;
-}
-.navbar {
-  position: absolute;
-  inset: 0 0 auto 0;
-  z-index: 100;
-  background-color: var(--color-blue-900);
+.badge-primary {
+  background: var(--color-brand);
   color: var(--color-text-inverse);
 }
-.navbar__inner {
+.badge-secondary {
+  background: var(--color-accent);
+  color: var(--color-text);
+}
+.badge-success {
+  background: rgb(22 163 74 / .12);
+  color: var(--color-success);
+}
+.badge-danger {
+  background: rgb(220 38 38 / .12);
+  color: var(--color-danger);
+}
+.navbar {
+  position: relative;
+  z-index: 100;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-border-muted);
+}
+.navbar-inner {
+  min-height: 4.5rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 92px;
-  gap: var(--space-32);
+  gap: var(--space-8);
 }
-.navbar__logo {
+.navbar-logo {
   display: inline-flex;
   align-items: center;
-  flex-shrink: 0;
+  gap: var(--space-2);
+  color: var(--color-text);
+  font-weight: var(--font-weight-bold);
 }
-.navbar__logo img {
-  width: auto;
-  height: 34px;
-}
-.navbar__nav {
-  margin-left: auto;
-}
-.navbar__list {
+.navbar-nav,.navbar-list {
   display: flex;
   align-items: center;
-  gap: var(--space-32);
+  gap: var(--space-6);
 }
-.nav-item, .nav-item a {
+.navbar-list {
+  padding: 0;
+  list-style: none;
+}
+.nav-item {
   display: inline-flex;
   align-items: center;
+  gap: var(--space-2);
 }
-.nav-item a {
-  gap: var(--space-8);
-  color: rgba(255, 255, 255, 0.88);
-  font-size: var(--fs-nav);
-  font-weight: var(--fw-medium);
-  transition: color 0.18s ease;
-}
-.nav-item a:hover {
-  color: var(--color-white);
-}
-.navbar__cta {
+.navbar-cta {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-24);
-  flex-shrink: 0;
+  gap: var(--space-4);
 }
-.navbar__cta .btn {
-  min-height: 48px;
-  padding-inline: var(--space-24);
-  font-size: var(--fs-nav);
-}
-.navbar__burger {
+.navbar-burger {
   display: none;
-  width: 44px;
-  height: 44px;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
   border: 0;
-  border-radius: var(--radius-md);
-  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-button);
+  background: var(--color-surface-muted);
+  color: var(--color-text);
 }
-.navbar__burger span {
-  width: 22px;
-  height: 2px;
-  background-color: var(--color-white);
-  border-radius: 2px;
-}
-@media (max-width: 960px) {
-  .navbar {
-    position: relative;
-  }
-  .navbar__inner {
-    min-height: 76px;
-  }
-  .navbar__burger {
-    display: flex;
-  }
-  .navbar__nav {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    padding: var(--space-24) var(--container-padding);
-    background-color: var(--color-blue-900);
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-  }
-  .navbar[data-open] .navbar__nav, .navbar__burger[aria-expanded="true"] ~ .navbar__nav {
-    display: block;
-  }
-  .navbar__list {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--space-18);
-  }
-  .navbar__cta {
-    margin-left: auto;
-  }
-}
-@media (max-width: 640px) {
-  .navbar__cta {
-    display: none;
-  }
-}
-.card, .feature-card, .pricing-card, .testimonial-card, .team-card {
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-border-light);
-  border-radius: var(--radius-md);
+.card,.feature-card,.stat-card,.testimonial-card,.pricing-card,.team-card,.bonus-item {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
 }
-.feature-card {
+.feature-card,.stat-card,.testimonial-card,.pricing-card,.team-card,.bonus-item {
   display: grid;
-  gap: var(--space-20);
-  padding: var(--space-32);
+  gap: var(--space-5);
+  padding: var(--space-8);
 }
-.feature-card__icon, .card__icon {
-  display: inline-flex;
+.feature-icon,.card-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-muted);
+  color: var(--color-brand);
+}
+.feature-title,.testimonial-name,.pricing-title,.team-name,.bonus-title {
+  color: var(--color-text);
+}
+.feature-text,.feature-list,.testimonial-position,.testimonial-company,.pricing-period,.pricing-note,.pricing-features,.team-role,.bonus-description {
+  color: var(--color-text-muted);
+}
+.feature-list,.pricing-features,.team-social {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+.stat-card {
+  place-items: center;
+  text-align: center;
+}
+.stat-value {
+  display: block;
+  color: var(--color-brand);
+  font-size: clamp(2rem,5vw,4rem);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+}
+.stat-label,.stat-sublabel {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-sm);
+}
+.testimonial-card.is-featured,.pricing-card.is-featured {
+  background: var(--color-card-featured-bg);
+  color: var(--color-card-featured-text);
+  border-color: var(--color-card-featured-bg);
+  box-shadow: var(--shadow-card-strong);
+}
+.testimonial-quote,.testimonial-quote p {
+  color: inherit;
+}
+.testimonial-author,.bonus-header {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  width: 56px;
-  height: 56px;
-  border-radius: var(--radius-xl);
-  background-color: rgba(79, 156, 249, 0.12);
-  color: var(--color-blue-500);
+  justify-content: space-between;
+  gap: var(--space-4);
 }
-.feature-card svg, .card__icon svg {
-  width: 28px;
-  height: 28px;
-  fill: currentColor;
+.testimonial-avatar img,.team-avatar img {
+  width: 4rem;
+  height: 4rem;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+}
+.testimonial-meta,.pricing-price,.team-info,.bonus-content {
+  display: grid;
+  gap: var(--space-1);
+}
+.bonus-number,.bonus-value {
+  color: var(--color-brand);
+  font-weight: var(--font-weight-bold);
 }
 .pricing-card {
   display: flex;
   flex-direction: column;
-  min-height: 720px;
-  padding: var(--space-40) var(--space-44);
-  border-color: var(--color-border-yellow);
-  box-shadow: none;
 }
-.pricing-card.is-featured, .pricing-card--featured, .pricing-card[aria-current="true"] {
-  background-color: var(--color-blue-900);
-  color: var(--color-white);
-  border-color: var(--color-blue-900);
-  box-shadow: var(--shadow-card-strong);
-  transform: translateY(-24px);
-}
-.pricing-card.is-featured p, .pricing-card--featured p, .pricing-card[aria-current="true"] p {
-  color: rgba(255, 255, 255, 0.86);
-}
-.pricing-card__header {
-  display: grid;
-  gap: var(--space-20);
-}
-.pricing-card__price {
-  margin-block: var(--space-24);
-}
-.pricing-card__amount {
-  font-size: clamp(36px, 2.6vw, 52px);
-  line-height: 1;
-  font-weight: var(--fw-bold);
-  letter-spacing: -0.03em;
-}
-.pricing-card__period {
-  display: block;
-  margin-top: var(--space-8);
-  color: var(--color-text-muted);
-}
-.pricing-card__features {
-  display: grid;
-  gap: var(--space-24);
-  margin: var(--space-24) 0 var(--space-32);
-}
-.pricing-card__features li {
-  position: relative;
-  padding-left: var(--space-32);
-  color: inherit;
-}
-.pricing-card__features li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.35em;
-  width: 18px;
-  height: 18px;
-  border: 1.8px solid currentColor;
-  border-radius: 50%;
-}
-.pricing-card__action {
-  margin-top: auto;
-}
-.testimonial-card {
-  display: grid;
-  gap: var(--space-24);
-  padding: var(--space-48);
-  border: 0;
-}
-.testimonial-card.is-featured, .testimonial-card--featured {
-  background-color: var(--color-blue-500);
-  color: var(--color-white);
-}
-.testimonial-card__quote {
-  font-size: var(--fs-body-sm);
-  line-height: var(--lh-body-sm);
-  color: inherit;
-}
-.testimonial-card__author {
-  display: flex;
-  align-items: center;
-  gap: var(--space-16);
-}
-.testimonial-card__avatar, .team-card__avatar, .testimonial-card__author img {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-  overflow: hidden;
-  object-fit: cover;
-  flex-shrink: 0;
-}
-.testimonial-card__meta {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
-}
-.testimonial-card__position {
-  font-size: var(--fs-body-sm);
-  color: rgba(255, 255, 255, 0.6);
-}
-@media (max-width: 980px) {
-  .pricing-card, .pricing-card.is-featured, .pricing-card--featured, .pricing-card[aria-current="true"] {
-    min-height: auto;
-    transform: none;
-  }
-}
-.form-field {
-  display: grid;
-  gap: var(--space-8);
-}
-.form-field label {
-  font-size: var(--fs-body-sm);
-  font-weight: var(--fw-medium);
-  color: var(--color-text-primary);
-}
-.input, textarea.input, select.input {
-  width: 100%;
-  min-height: 56px;
-  padding: 0 var(--space-18);
-  border: 1px solid var(--color-border-medium);
-  border-radius: var(--radius-md);
-  background-color: var(--color-white);
-  color: var(--color-text-primary);
-  transition: border-color 0.18s ease, box-shadow 0.18s ease;
-}
-textarea.input {
-  min-height: 144px;
-  padding-block: var(--space-16);
-  resize: vertical;
-}
-.input:focus {
-  border-color: var(--color-blue-500);
-  box-shadow: 0 0 0 4px rgba(79, 156, 249, 0.16);
-  outline: none;
-}
-.form-field__error {
-  min-height: 18px;
-  color: #C93434;
-  font-size: var(--fs-body-xs);
-}
-.lead-form__form {
-  display: grid;
-  gap: var(--space-24);
-  max-width: 720px;
-  margin-inline: auto;
-}
-.lead-form__fields {
-  display: grid;
-  gap: var(--space-20);
-}
-.accordion-item {
-  border-bottom: 1px solid var(--color-border-light);
-}
-.accordion-item__trigger {
+.pricing-header-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--space-3);
+}
+.pricing-amount {
+  color: var(--color-brand);
+  font-size: clamp(2.25rem,4vw,3.5rem);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+}
+.pricing-card.is-featured .pricing-amount {
+  color: inherit;
+}
+.pricing-action {
+  margin-top: auto;
+}
+.pricing-action .btn {
   width: 100%;
-  gap: var(--space-24);
-  padding: var(--space-24) 0;
+}
+.feature-eyebrow {
+  color: var(--color-brand);
+  font-size: var(--text-body-xs);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+.feature-link {
+  margin-top: var(--space-2);
+}
+.feature-link a {
+  color: var(--color-link);
+  font-weight: var(--font-weight-semibold);
+}
+.feature-link a:hover {
+  color: var(--color-link-hover);
+}
+.testimonial-rating,.rating {
+  color: var(--color-accent);
+  font-size: var(--text-body-sm);
+  letter-spacing: .08em;
+}
+.form, .lead-form-form, .subscribe-form {
+  display: grid;
+  gap: var(--space-4);
+}
+.form-field {
+  display: grid;
+  gap: var(--space-2);
+}
+.form-field label {
+  color: var(--color-text);
+  font-size: var(--text-body-sm);
+  font-weight: var(--font-weight-medium);
+}
+.input, .form-field input, .form-field textarea, .form-field select {
+  width: 100%;
+  min-height: 3.375rem;
+  padding: 0 var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-field);
+  background: var(--color-surface);
+  color: var(--color-text);
+  outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+textarea.input, .form-field textarea {
+  min-height: 9rem;
+  padding-block: var(--space-4);
+  resize: vertical;
+}
+.input:focus, .form-field input:focus, .form-field textarea:focus, .form-field select:focus {
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 4px var(--color-focus-ring);
+}
+.form-field-error {
+  min-height: 1.125rem;
+  color: var(--color-danger);
+  font-size: var(--text-body-xs);
+}
+.lead-form-fields, .form-grid {
+  display: grid;
+  gap: var(--space-4);
+}
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+@media (max-width: 700px) {
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+.accordion,.faq-list {
+  display: grid;
+  gap: var(--space-4);
+}
+.accordion-item {
+  border: 1px solid var(--color-border-muted);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+.accordion-trigger {
+  width: 100%;
+  min-height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--space-6);
   border: 0;
   background: transparent;
-  color: var(--color-text-primary);
-  font-size: var(--fs-body-lg);
-  font-weight: var(--fw-semibold);
+  color: var(--color-text);
+  font-weight: var(--font-weight-semibold);
   text-align: left;
 }
-.accordion-item__icon {
-  position: relative;
-  width: 24px;
-  height: 24px;
-  flex: 0 0 24px;
-  border-radius: 50%;
-  background-color: rgba(79, 156, 249, 0.12);
+.accordion-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: 0 0 1.25rem;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-muted);
 }
-.accordion-item__icon::before, .accordion-item__icon::after {
-  content: "";
-  position: absolute;
-  inset: 50% auto auto 50%;
-  width: 12px;
-  height: 2px;
-  background-color: var(--color-blue-500);
-  transform: translate(-50%, -50%);
+.accordion-body {
+  padding: 0 var(--space-6) var(--space-6);
+  color: var(--color-text-muted);
 }
-.accordion-item__icon::after {
-  transform: translate(-50%, -50%) rotate(90deg);
-}
-.accordion-item__trigger[aria-expanded="true"] .accordion-item__icon::after {
-  opacity: 0;
-}
-.accordion-item__body {
-  padding: 0 0 var(--space-24);
-}
-section {
+.section, section {
   position: relative;
 }
 .hero {
-  min-height: 920px;
+  min-height: 42rem;
+  background: var(--color-hero-bg);
+  color: var(--color-text);
   overflow: hidden;
-  background-color: var(--color-blue-900);
-  color: var(--color-text-inverse);
 }
-.hero::before {
-  content: "";
-  position: absolute;
-  left: -180px;
-  top: 210px;
-  width: 760px;
-  height: 420px;
-  opacity: 0.55;
-  background: var(--decor-blue-lines);
-  pointer-events: none;
-}
-.hero__inner {
+.hero-content {
   position: relative;
   z-index: 1;
 }
-.hero h1, .hero p {
-  color: var(--color-white);
+.hero-eyebrow, .section-eyebrow {
+  margin-bottom: var(--space-4);
+  color: var(--color-brand);
+  font-size: var(--text-body-xs);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
 }
-.hero p {
-  font-size: var(--fs-body-lg);
+.hero-title {
+  color: var(--color-hero-title);
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
 }
-.hero__media {
-  min-height: 550px;
-  border-radius: 0;
-  background-color: var(--color-blue-200);
+.hero-subtitle {
+  color: var(--color-hero-subtitle);
+  font-size: var(--text-body-lg);
 }
-.hero__media img, .hero__media iframe {
-  width: 100%;
-  height: 100%;
-  min-height: 550px;
-  object-fit: cover;
+.hero-social-proof {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-sm);
 }
-.features, .how-it-works, .gallery, .lead-form, .faq, .logos, .pricing, .pricing-table, .testimonials {
-  background-color: var(--color-white);
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-2);
 }
-.features h2 mark, .gallery h2 mark, .title-highlight {
-  background: var(--decor-yellow-underline);
-  color: inherit;
-}
-.features__media, .gallery__media, .section-media, .mockup-panel {
-  min-height: 520px;
-  background-color: var(--color-blue-200);
-}
-.how-it-works h2 {
-  margin-bottom: var(--space-64);
-}
-.how-it-works__number {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background-color: var(--color-blue-500);
-  color: var(--color-white);
-  font-weight: var(--fw-bold);
-  font-size: var(--fs-body-lg);
-}
-.how-it-works__step-content strong {
-  display: block;
-  font-size: var(--fs-body-lg);
-  font-weight: var(--fw-semibold);
-  color: var(--color-text-primary);
-}
-.section--dark, .use-extension, .work-everywhere, .apps-integration, .countdown-banner, .cta-section {
-  overflow: hidden;
-  background-color: var(--color-blue-900);
-  color: var(--color-white);
-}
-.section--dark h1, .section--dark h2, .section--dark h3, .section--dark p, .use-extension h2, .use-extension p, .work-everywhere h2, .work-everywhere p, .apps-integration h2, .apps-integration p, .countdown-banner p, .cta-section h2, .cta-section p {
-  color: var(--color-white);
-}
-.section--dark::before, .work-everywhere::before, .apps-integration::before, .countdown-banner::before, .cta-section::before {
-  content: "";
-  position: absolute;
-  inset: auto auto -120px -160px;
-  width: 520px;
-  height: 520px;
-  opacity: 0.45;
-  background: var(--decor-blue-lines);
-  pointer-events: none;
-}
-.pricing-table__toggle {
-  display: inline-flex;
-  font-size: var(--fs-body-md);
-  font-weight: var(--fw-medium);
-  color: var(--color-text-secondary);
-}
-.toggle-switch {
+.hero-media {
   position: relative;
-  width: 48px;
-  height: 26px;
-  background-color: var(--color-neutral-200);
-  border-radius: var(--radius-full);
-  border: none;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  box-shadow: var(--shadow-media);
 }
-.toggle-switch[aria-checked="true"] {
-  background-color: var(--color-blue-500);
+.hero-media img, .hero-media iframe, .hero-media .video-embed {
+  width: 100%;
 }
-.toggle-switch::after {
-  content: '';
-  position: absolute;
-  top: 3px;
-  left: 3px;
-  width: 20px;
-  height: 20px;
-  background-color: var(--color-white);
-  border-radius: 50%;
-  transition: transform 0.2s ease;
-  box-shadow: var(--shadow-button);
+.features, .how-it-works, .stats, .logos, .gallery, .testimonials, .pricing, .faq, .lead-form, .bonuses, .guarantee, .fit-qualifier, .instructor-profiles {
+  background: var(--color-bg);
 }
-.toggle-switch[aria-checked="true"]::after {
-  transform: translateX(22px);
+.features-grid, .stats-grid, .testimonials-grid, .pricing-grid, .gallery-grid, .bonuses-list, .fit-qualifier-grid, .instructor-profiles-grid {
+  display: grid;
+  gap: var(--grid-gap);
 }
-.logos__item, .sponsors__item {
-  min-height: 64px;
+.features-grid, .pricing-grid, .how-it-works-steps, .fit-qualifier-grid, .instructor-profiles-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-.lead-form, .faq {
-  background-color: var(--color-section-bg-soft);
+.testimonials-grid, .bonuses-list, .guarantee-inner {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-.faq__list {
-  text-align: left;
-  background-color: var(--color-white);
-  border-radius: var(--radius-xl);
-  box-shadow: var(--shadow-card);
+.stats-grid, .logos-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--grid-gap);
 }
-.countdown-banner__text {
-  font-size: var(--fs-h2);
-  line-height: var(--lh-h2);
-  font-weight: var(--fw-bold);
-}
-.countdown-banner__timer span {
-  min-width: 74px;
-  min-height: 64px;
-  border-radius: var(--radius-lg);
-  background-color: rgba(255, 255, 255, 0.12);
-  color: var(--color-white);
-  font-size: var(--fs-h3);
-  font-weight: var(--fw-bold);
-}
-.countdown-banner__timer em {
-  color: rgba(255, 255, 255, 0.75);
-  font-style: normal;
-}
-.footer {
-  background-color: var(--color-blue-900);
-  color: var(--color-white);
-}
-.footer p, .footer a, .footer li {
-  color: rgba(255, 255, 255, 0.76);
-}
-.footer a:hover {
-  color: var(--color-white);
-}
-.footer__brand img {
-  height: 34px;
-  width: auto;
-  filter: brightness(0) invert(1);
-}
-.footer__copyright {
-  font-size: var(--fs-body-sm);
-  color: rgba(255, 255, 255, 0.6);
-  margin: 0;
-}
-.footer__group ul {
+.how-it-works-steps {
+  display: grid;
+  gap: var(--grid-gap);
+  padding: 0;
   list-style: none;
 }
-.footer__group-title {
-  display: block;
-  color: var(--color-white);
-  font-size: var(--fs-body-md);
-  font-weight: var(--fw-bold);
+.how-it-works-step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
 }
-.footer__social a {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background-color: rgba(255, 255, 255, 0.08);
+.how-it-works-number {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 2.75rem;
+  border-radius: var(--radius-full);
+  background: var(--color-brand);
+  color: var(--color-text-inverse);
+  font-weight: var(--font-weight-bold);
 }
-@media (max-width: 1200px) {
-  .hero__media, .hero__media img, .hero__media iframe {
-    min-height: 340px;
-  }
+.how-it-works-content {
+  display: grid;
+  gap: var(--space-2);
+}
+.bonuses-inner, .guarantee-inner, .fit-qualifier-inner, .instructor-profiles-inner {
+  display: grid;
+  gap: var(--space-12);
+}
+.guarantee-inner, .fit-qualifier-grid, .instructor-card {
+  display: grid;
+  gap: var(--grid-gap);
+  align-items: center;
+}
+.fit-qualifier-column, .instructor-card, .guarantee-seal, .guarantee-badge, .bonuses-total {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-8);
+}
+.fit-qualifier-column.is-positive {
+  border-color: var(--color-success);
+}
+.fit-qualifier-column.is-negative {
+  border-color: var(--color-danger);
+}
+.fit-qualifier-list, .instructor-credentials, .footer-links, .footer-social {
+  padding: 0;
+  list-style: none;
+}
+.fit-qualifier-title, .instructor-name {
+  color: var(--color-text);
+}
+.fit-qualifier-item, .instructor-title, .instructor-bio, .guarantee-days, .guarantee-seal-label, .bonuses-total-label {
+  color: var(--color-text-muted);
+}
+.guarantee-content, .instructor-info {
+  display: grid;
+  gap: var(--space-4);
+}
+.guarantee-seal {
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.guarantee-seal-text, .bonuses-total-value {
+  color: var(--color-brand);
+  font-size: var(--text-h3);
+  font-weight: var(--font-weight-bold);
+}
+.bonuses-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.countdown-banner, .footer {
+  background: var(--color-footer-bg);
+  color: var(--color-footer-text);
+}
+.countdown-inner, .countdown-timer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+}
+.countdown-title {
+  color: var(--color-footer-text);
+}
+.countdown-text {
+  color: var(--color-footer-text);
+  opacity: 0.82;
+}
+.footer a, .footer p {
+  color: inherit;
+}
+.footer-inner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: var(--space-12);
+  align-items: start;
+}
+.footer-social, .footer-links {
+  display: flex;
+  gap: var(--space-3);
 }
 @media (max-width: 900px) {
-  .hero {
-    min-height: auto;
-  }
-  .features__media, .how-it-works__media, .gallery__media, .section-media, .mockup-panel, .hero__media, .hero__media img, .hero__media iframe {
-    min-height: 340px;
+  .features-grid, .testimonials-grid, .pricing-grid, .how-it-works-steps, .bonuses-list, .guarantee-inner, .fit-qualifier-grid, .instructor-profiles-grid, .footer-inner {
+    grid-template-columns: 1fr;
   }
 }
 @property --tw-font-weight {
@@ -1221,35 +1147,36 @@ section {
 </style>
 </head>
 <body>
+    <main>
     
         
         
         
 
-<section class="hero">
-    <div class="hero__inner max-w-7xl mx-auto px-8 grid grid-cols-2 gap-16 items-center py-24">
-        <div class="hero__content flex flex-col gap-6">
-            
+<section class="hero py-24">
+    <div class="hero-inner max-w-7xl mx-auto px-8 grid grid-cols-2 gap-16 items-center">
+        <div class="hero-content flex flex-col gap-6">
+            <div class="hero-eyebrow">
 
 <span class="badge badge-brand">Lifetime ajánlat — csak korlátozott ideig!</span>
 
+</div>
+            
+
+
+
+<h1 class="hero-title">Profi eBook-od megírva és megtervezve 2 perc alatt — anélkül, hogy egyetlen szót le kellene írnod</h1>
+
 
             
 
 
-<h1>Profi eBook-od megírva és megtervezve 2 perc alatt — anélkül, hogy egyetlen szót le kellene írnod</h1>
+<p class="hero-subtitle">Válaszolj néhány kérdésre. A beépített AI (SzóMester™) megírja a vázlatot pontosan a te hangodban — aztán 100+ sablon megtervezi. Írástudás nem kell. Dizájn nem kell. Havi előfizetés nem kell.</p>
 
 
+            <p class="hero-social-proof text-sm">A világ vezető eBook-készítő platformja — 450 000+ szerzőnek segítettünk már</p>
             
-
-<p>Válaszolj néhány kérdésre. A beépített AI (SzóMester™) megírja a vázlatot pontosan a te hangodban — aztán 100+ sablon megtervezi. Írástudás nem kell. Dizájn nem kell. Havi előfizetés nem kell.</p>
-
-
-            
-            <p class="hero__social-proof text-sm text-muted">A világ vezető eBook-készítő platformja — 450 000+ szerzőnek segítettünk már</p>
-            
-            
-            <div class="hero__actions flex gap-4 flex-wrap mt-2">
+            <div class="hero-actions flex gap-4 flex-wrap mt-2">
                 
 
 
@@ -1278,8 +1205,7 @@ section {
             
         </div>
         
-        <div class="hero__media">
-            
+        <div class="hero-media">
             
 
 <div class="video-embed">
@@ -1294,7 +1220,6 @@ section {
 </div>
 
 
-            
         </div>
         
     </div>
@@ -1306,21 +1231,23 @@ section {
         
         
 
-<section class="stats">
-    <div class="stats__inner">
+<section class="stats py-24">
+    <div class="stats-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
+            
+            
+        </div>
         
-        
-        
-        <div class="stats__grid">
+        <div class="stats-grid">
             
             
 
 <div class="stat-card">
-    <span class="stat-card__value">
+    <span class="stat-value">
         450 000+
     </span>
-    <span class="stat-card__label">elégedett szerző</span>
-    <span class="stat-card__sublabel">világszerte</span>
+    <span class="stat-label">elégedett szerző</span>
+    <span class="stat-sublabel">világszerte</span>
 </div>
 
 
@@ -1328,11 +1255,11 @@ section {
             
 
 <div class="stat-card">
-    <span class="stat-card__value">
+    <span class="stat-value">
         1,9M+
     </span>
-    <span class="stat-card__label">kiadott eBook</span>
-    <span class="stat-card__sublabel">platformunkon</span>
+    <span class="stat-label">kiadott eBook</span>
+    <span class="stat-sublabel">platformunkon</span>
 </div>
 
 
@@ -1340,11 +1267,11 @@ section {
             
 
 <div class="stat-card">
-    <span class="stat-card__value">
+    <span class="stat-value">
         83
     </span>
-    <span class="stat-card__label">ország</span>
-    <span class="stat-card__sublabel">ahol használják</span>
+    <span class="stat-label">ország</span>
+    <span class="stat-sublabel">ahol használják</span>
 </div>
 
 
@@ -1352,11 +1279,11 @@ section {
             
 
 <div class="stat-card">
-    <span class="stat-card__value">
+    <span class="stat-value">
         40 000+
     </span>
-    <span class="stat-card__label">tagú közösség</span>
-    <span class="stat-card__sublabel">privát csoportban</span>
+    <span class="stat-label">tagú közösség</span>
+    <span class="stat-sublabel">privát csoportban</span>
 </div>
 
 
@@ -1373,18 +1300,21 @@ section {
         
 
 <section class="logos py-12">
-    <div class="logos__inner max-w-7xl mx-auto px-8 text-center">
-        
-
-
-<h3>Megbíznak bennünk</h3>
-
-
-        
-        
-        <ul class="logos__list flex flex-wrap items-center justify-center gap-12 mt-8 list-none p-0">
+    <div class="logos-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
             
-            <li class="logos__item">
+
+
+
+<h3 class="section-title">Megbíznak bennünk</h3>
+
+
+            
+        </div>
+        
+        <ul class="logos-list flex flex-wrap items-center justify-center gap-12 mt-8 list-none p-0">
+            
+            <li class="logos-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDAgNDgiIHdpZHRoPSIxNDAiIGhlaWdodD0iNDgiPgogIDxwb2x5Z29uIHBvaW50cz0iMjQsMzggMzYsMTAgNDgsMzgiIGZpbGw9IiMwZjIzNDAiLz4KICA8dGV4dCB4PSI1OCIgeT0iMzIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYyMzQwIj5BQ01FPC90ZXh0Pgo8L3N2Zz4K"
@@ -1397,7 +1327,7 @@ section {
 
 </li>
             
-            <li class="logos__item">
+            <li class="logos-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgNDgiIHdpZHRoPSIxNTAiIGhlaWdodD0iNDgiPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iMjQiIHI9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjIzNDAiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPGxpbmUgeDE9IjI0IiB5MT0iMTAiIHgyPSIyNCIgeTI9IjM4IiBzdHJva2U9IiMwZjIzNDAiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGxpbmUgeDE9IjEwIiB5MT0iMjQiIHgyPSIzOCIgeTI9IjI0IiBzdHJva2U9IiMwZjIzNDAiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGVsbGlwc2UgY3g9IjI0IiBjeT0iMjQiIHJ4PSIxNCIgcnk9IjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmMjM0MCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSI0OCIgeT0iMzAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYyMzQwIj5HTE9CRVg8L3RleHQ+Cjwvc3ZnPgo="
@@ -1410,7 +1340,7 @@ section {
 
 </li>
             
-            <li class="logos__item">
+            <li class="logos-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgNDgiIHdpZHRoPSIxNTAiIGhlaWdodD0iNDgiPgogIDxyZWN0IHg9IjgiIHk9IjEwIiB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIGZpbGw9IiM0ZjljZjkiIHJ4PSI2Ii8+CiAgPHRleHQgeD0iMTQiIHk9IjI5IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiPklOPC90ZXh0PgogIDx0ZXh0IHg9IjQ0IiB5PSIzMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjIzNDAiPklOSVRFQ0g8L3RleHQ+Cjwvc3ZnPgo="
@@ -1423,7 +1353,7 @@ section {
 
 </li>
             
-            <li class="logos__item">
+            <li class="logos-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjggNDgiIHdpZHRoPSIxNjgiIGhlaWdodD0iNDgiPgogIDxwYXRoIGQ9Ik0xMiwyNiBRMjQsMTAgMzYsMjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmMjM0MCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8cGF0aCBkPSJNMTYsMjYgUTI0LDE4IDMyLDI2IiBmaWxsPSIjMGYyMzQwIiBvcGFjaXR5PSIwLjE1Ii8+CiAgPGxpbmUgeDE9IjI0IiB5MT0iMjYiIHgyPSIyNCIgeTI9IjM4IiBzdHJva2U9IiMwZjIzNDAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik0yMCwzOCBRMjQsNDIgMjgsMzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmMjM0MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iNDgiIHk9IjMwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMjM0MCI+VU1CUkVMTEE8L3RleHQ+Cjwvc3ZnPgo="
@@ -1447,52 +1377,52 @@ section {
         
         
 
-<section class="fit-qualifier">
-    <div class="fit-qualifier__inner">
-        
-
-
-<h2>Két dolog akadályoz meg szinte mindenkit abban, hogy eBook-ot készítsen.</h2>
-
-
-        
-
-<p>Megoldjuk mindkettőt.</p>
-
-
-        <div class="fit-qualifier__grid">
+<section class="fit-qualifier py-24">
+    <div class="fit-qualifier-inner section-inner">
+        <div class="section-header">
             
-            <div class="fit-qualifier__col fit-qualifier__col--yes">
-                
-                <h3 class="fit-qualifier__col-title">Neked való, ha...</h3>
-                
-                <ul class="fit-qualifier__list">
+
+
+
+<h2 class="section-title">Két dolog akadályoz meg szinte mindenkit abban, hogy eBook-ot készítsen.</h2>
+
+
+            
+
+
+<p class="section-subtitle">Megoldjuk mindkettőt.</p>
+
+
+        </div>
+        <div class="fit-qualifier-grid">
+            
+            <div class="fit-qualifier-column is-positive">
+                <h3 class="fit-qualifier-title">Neked való, ha...</h3>
+                <ul class="fit-qualifier-list">
                     
-                    <li class="fit-qualifier__item">Van tudásod amit meg akarsz osztani, de nem tudod hogyan kezdj neki</li>
+                    <li class="fit-qualifier-item">Van tudásod amit meg akarsz osztani, de nem tudod hogyan kezdj neki</li>
                     
-                    <li class="fit-qualifier__item">Volt már vázlatod, de sosem lett belőle kész könyv</li>
+                    <li class="fit-qualifier-item">Volt már vázlatod, de sosem lett belőle kész könyv</li>
                     
-                    <li class="fit-qualifier__item">Szeretnél lead magnetet, de nincs időd megírni</li>
+                    <li class="fit-qualifier-item">Szeretnél lead magnetet, de nincs időd megírni</li>
                     
-                    <li class="fit-qualifier__item">Coach, tanácsadó vagy szakértő vagy aki passzív bevételt akar</li>
+                    <li class="fit-qualifier-item">Coach, tanácsadó vagy szakértő vagy aki passzív bevételt akar</li>
                     
-                    <li class="fit-qualifier__item">Egyszer akarsz fizetni és örökre használni</li>
+                    <li class="fit-qualifier-item">Egyszer akarsz fizetni és örökre használni</li>
                     
                 </ul>
             </div>
             
             
-            <div class="fit-qualifier__col fit-qualifier__col--no">
-                
-                <h3 class="fit-qualifier__col-title">Nem neked való, ha...</h3>
-                
-                <ul class="fit-qualifier__list">
+            <div class="fit-qualifier-column is-negative">
+                <h3 class="fit-qualifier-title">Nem neked való, ha...</h3>
+                <ul class="fit-qualifier-list">
                     
-                    <li class="fit-qualifier__item">Kész bestsellert vársz azonnali Amazon-sikerrel</li>
+                    <li class="fit-qualifier-item">Kész bestsellert vársz azonnali Amazon-sikerrel</li>
                     
-                    <li class="fit-qualifier__item">Nem vagy hajlandó 10 percet szánni a beállításra</li>
+                    <li class="fit-qualifier-item">Nem vagy hajlandó 10 percet szánni a beállításra</li>
                     
-                    <li class="fit-qualifier__item">Teljesen egyedi, manuálisan szerkesztett dizájnt keresel</li>
+                    <li class="fit-qualifier-item">Teljesen egyedi, manuálisan szerkesztett dizájnt keresel</li>
                     
                 </ul>
             </div>
@@ -1508,56 +1438,60 @@ section {
         
 
 <section class="features py-24">
-    <div class="features__inner max-w-7xl mx-auto px-8">
-        <div class="text-center mb-16">
-            
+    <div class="features-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-16">
+            <div class="section-eyebrow">
 
 <span class="badge badge-default">Minden egyben</span>
 
+</div>
+            
+
+
+
+<h2 class="section-title">Minden amit egy profi eBook-hoz kell — egyetlen platformon</h2>
+
 
             
 
 
-<h2>Minden amit egy profi eBook-hoz kell — egyetlen platformon</h2>
-
-
-            
-
-<p>Beállítás nélkül, azonnal.</p>
+<p class="section-subtitle">Beállítás nélkül, azonnal.</p>
 
 
         </div>
         
-        <div class="features__grid grid grid-cols-3 gap-8">
+        <div class="features-grid grid grid-cols-3 gap-8">
             
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">AI szövegírás</span>
+</div>
+    <span class="feature-eyebrow">AI szövegírás</span>
     
 
 
-<h3>SzóMester™ AI — a te hangodban ír</h3>
+
+<h3 class="feature-title">SzóMester™ AI — a te hangodban ír</h3>
 
 
     
 
-<p>Válaszolj néhány kérdésre, és az AI megírja a teljes fejezetet pontosan úgy, ahogy te fogalmaznád.</p>
+
+<p class="feature-text">Válaszolj néhány kérdésre, és az AI megírja a teljes fejezetet pontosan úgy, ahogy te fogalmaznád.</p>
 
 
     
-    
+    <div class="feature-link">
 
 <a href="#">Tudj meg többet →</a>
 
-
+</div>
 </div>
 
 
@@ -1565,23 +1499,25 @@ section {
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><rect x='3' y='3' width='18' height='18' rx='2'/><path d='M3 9h18M9 21V9'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">100+ sablon</span>
+</div>
+    <span class="feature-eyebrow">100+ sablon</span>
     
 
 
-<h3>Professzionális sablonok minden témához</h3>
+
+<h3 class="feature-title">Professzionális sablonok minden témához</h3>
 
 
     
 
-<p>Drag-and-drop szerkesztővel személyre szabható, majd egy kattintással PDF, flipbook vagy webes verzióba exportálható.</p>
+
+<p class="feature-text">Drag-and-drop szerkesztővel személyre szabható, majd egy kattintással PDF, flipbook vagy webes verzióba exportálható.</p>
 
 
     
@@ -1593,23 +1529,25 @@ section {
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><path d='M8 12h8M12 8v8'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">Képek milliói</span>
+</div>
+    <span class="feature-eyebrow">Képek milliói</span>
     
 
 
-<h3>Beépített jogdíjmentes képtár</h3>
+
+<h3 class="feature-title">Beépített jogdíjmentes képtár</h3>
 
 
     
 
-<p>Unsplash és Pixabay keresés közvetlenül az appból, saját média könyvtárral — Photoshop nem kell.</p>
+
+<p class="feature-text">Unsplash és Pixabay keresés közvetlenül az appból, saját média könyvtárral — Photoshop nem kell.</p>
 
 
     
@@ -1621,23 +1559,25 @@ section {
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polyline points='23 6 13.5 15.5 8.5 10.5 1 18'/><polyline points='17 6 23 6 23 12'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">Animált flipbook</span>
+</div>
+    <span class="feature-eyebrow">Animált flipbook</span>
     
 
 
-<h3>Interaktív flipbook egy kattintással</h3>
+
+<h3 class="feature-title">Interaktív flipbook egy kattintással</h3>
 
 
     
 
-<p>Változtasd PDF-edet interaktív, mobilbarát flipbookká. Védett letöltés ellen, könnyen megosztható.</p>
+
+<p class="feature-text">Változtasd PDF-edet interaktív, mobilbarát flipbookká. Védett letöltés ellen, könnyen megosztható.</p>
 
 
     
@@ -1649,23 +1589,25 @@ section {
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/><polyline points='14 2 14 8 20 8'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">Import</span>
+</div>
+    <span class="feature-eyebrow">Import</span>
     
 
 
-<h3>Importálj meglévő tartalmakat</h3>
+
+<h3 class="feature-title">Importálj meglévő tartalmakat</h3>
 
 
     
 
-<p>Word, Google Docs, PDF, vagy bármely weboldal URL-je — a KönyvSztar mindenből eBook-ot csinál.</p>
+
+<p class="feature-text">Word, Google Docs, PDF, vagy bármely weboldal URL-je — a KönyvSztar mindenből eBook-ot csinál.</p>
 
 
     
@@ -1677,27 +1619,29 @@ section {
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7'/><path d='M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">Élethosszig szerkeszthető</span>
+</div>
+    <span class="feature-eyebrow">Élethosszig szerkeszthető</span>
     
 
 
-<h3>Szerkeszd és publikáld újra bármikor</h3>
+
+<h3 class="feature-title">Szerkeszd és publikáld újra bármikor</h3>
 
 
     
 
-<p>A tartalmad teljesen szerkeszthető marad. Frissíts egy fejezetet, exportáld újra — korlátlan alkalommal, örökre.</p>
+
+<p class="feature-text">A tartalmad teljesen szerkeszthető marad. Frissíts egy fejezetet, exportáld újra — korlátlan alkalommal, örökre.</p>
 
 
     
-    <ul class="feature-card__list">
+    <ul class="feature-list">
         
         <li>Korlátlan PDF projekt</li>
         
@@ -1725,48 +1669,52 @@ section {
         
 
 <section class="how-it-works py-24">
-    <div class="how-it-works__inner max-w-7xl mx-auto px-8 text-center">
-        
-
-
-<h2>4 lépés a kész eBook-ig</h2>
-
-
-        
-
-<p>Az egész folyamat kevesebb mint 2 perc.</p>
-
-
-        
-        <ol class="how-it-works__steps grid grid-cols-3 gap-12 mt-16 list-none p-0">
+    <div class="how-it-works-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
             
-            <li class="how-it-works__step flex gap-5 items-start text-left">
-                <span class="how-it-works__number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">1</span>
-                <div class="how-it-works__step-content">
+
+
+
+<h2 class="section-title">4 lépés a kész eBook-ig</h2>
+
+
+            
+
+
+<p class="section-subtitle">Az egész folyamat kevesebb mint 2 perc.</p>
+
+
+        </div>
+        
+        <ol class="how-it-works-steps grid grid-cols-3 gap-12 mt-16 list-none p-0">
+            
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">1</span>
+                <div class="how-it-works-content">
                     <strong>Válaszolj néhány kérdésre</strong>
                     <p>Add meg a témát, a célközönséget, a hangnemet. Nincs üres lap, nincs prompt engineering. Van már meglévő tartalmad? Importáld Word-ből, Google Docs-ból, PDF-ből vagy URL-ről.</p>
                 </div>
             </li>
             
-            <li class="how-it-works__step flex gap-5 items-start text-left">
-                <span class="how-it-works__number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">2</span>
-                <div class="how-it-works__step-content">
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">2</span>
+                <div class="how-it-works-content">
                     <strong>Hagyd jóvá a vázlatot és a címet</strong>
                     <p>A SzóMester™ a te erősségeid köré szervezi a könyvet, majd az erős cím-formulák alapján javaslatokat ad — mert a cím akár 80%-ban meghatározza a sikerét. Bármit módosíthatsz másodpercek alatt.</p>
                 </div>
             </li>
             
-            <li class="how-it-works__step flex gap-5 items-start text-left">
-                <span class="how-it-works__number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">3</span>
-                <div class="how-it-works__step-content">
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">3</span>
+                <div class="how-it-works-content">
                     <strong>Megkapod a teljes kéziratatot azonnal</strong>
                     <p>Minden fejezet, a te hangodban megírva. Adj hozzá saját sztorikat, generáld újra amit nem szeretsz, szúrj be képeket a beépített könyvtárból.</p>
                 </div>
             </li>
             
-            <li class="how-it-works__step flex gap-5 items-start text-left">
-                <span class="how-it-works__number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">4</span>
-                <div class="how-it-works__step-content">
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">4</span>
+                <div class="how-it-works-content">
                     <strong>Tervezd meg és publikáld egy kattintással</strong>
                     <p>Válassz 100+ profi sablon közül, szabj testre drag-and-drop-pal, majd exportáld PDF-ként, flipbookként vagy ágyazd be a weboldaladba. Értékesítsd, oszd meg, vagy gyűjts vele feliratkozókat.</p>
                 </div>
@@ -1783,18 +1731,23 @@ section {
         
         
 
-<section class="gallery">
-    <div class="gallery__inner">
+<section class="gallery py-24">
+    <div class="gallery-inner max-w-7xl mx-auto px-8">
         
-
-
-<h2>100+ profi sablon — minden témához</h2>
-
-
-        
-        <div class="gallery__grid" data-gallery>
+        <div class="section-header text-center mb-12">
             
-            <div class="gallery__item">
+
+
+
+<h2 class="section-title">100+ profi sablon — minden témához</h2>
+
+
+        </div>
+        
+        
+        <div class="gallery-grid" data-gallery>
+            
+            <div class="gallery-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgNTUwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjU1MCI+CiAgPHJlY3Qgd2lkdGg9IjcyMCIgaGVpZ2h0PSI1NTAiIGZpbGw9IiMxZTNhNWYiIHJ4PSIwIi8+CiAgPCEtLSBXaW5kb3cgZnJhbWUgLS0+CiAgPHJlY3QgeD0iMjAiIHk9IjIwIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjUxMCIgZmlsbD0iIzBmMjM0MCIgcng9IjEyIi8+CiAgPHJlY3QgeD0iMjAiIHk9IjIwIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjMTYyZDRhIiByeD0iMTIiLz4KICA8cmVjdCB4PSIyMCIgeT0iNTIiIHdpZHRoPSI2ODAiIGhlaWdodD0iMTIiIGZpbGw9IiMxNjJkNGEiLz4KICA8Y2lyY2xlIGN4PSI0OCIgY3k9IjQyIiByPSI3IiBmaWxsPSIjZTUzODM1IiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSI3MCIgY3k9IjQyIiByPSI3IiBmaWxsPSIjZmJjMDJkIiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSI5MiIgY3k9IjQyIiByPSI3IiBmaWxsPSIjMmU3ZDMxIiBvcGFjaXR5PSIwLjgiLz4KICA8IS0tIFNpZGViYXIgLS0+CiAgPHJlY3QgeD0iMjAiIHk9IjY0IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjQ2NiIgZmlsbD0iIzBkMWYzNSIvPgogIDxyZWN0IHg9IjM2IiB5PSI4OCIgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzRmOWNmOSIgcng9IjMiIG9wYWNpdHk9IjAuNiIvPgogIDxyZWN0IHg9IjM2IiB5PSIxMTYiIHdpZHRoPSIxMDAiIGhlaWdodD0iOCIgZmlsbD0iIzJhNGE2YiIgcng9IjMiLz4KICA8cmVjdCB4PSIzNiIgeT0iMTM2IiB3aWR0aD0iMTE2IiBoZWlnaHQ9IjgiIGZpbGw9IiM0ZjljZjkiIHJ4PSIzIiBvcGFjaXR5PSIwLjMiLz4KICA8cmVjdCB4PSIzNiIgeT0iMTU2IiB3aWR0aD0iOTIiIGhlaWdodD0iOCIgZmlsbD0iIzJhNGE2YiIgcng9IjMiLz4KICA8cmVjdCB4PSIzNiIgeT0iMTc2IiB3aWR0aD0iMTA4IiBoZWlnaHQ9IjgiIGZpbGw9IiMyYTRhNmIiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iMzYiIHk9IjIwNCIgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxIiBmaWxsPSIjMmE0YTZiIi8+CiAgPHJlY3QgeD0iMzYiIHk9IjIyMCIgd2lkdGg9Ijk2IiBoZWlnaHQ9IjgiIGZpbGw9IiMyYTRhNmIiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iMzYiIHk9IjI0MCIgd2lkdGg9IjExMiIgaGVpZ2h0PSI4IiBmaWxsPSIjMmE0YTZiIiByeD0iMyIvPgogIDxyZWN0IHg9IjM2IiB5PSIyNjAiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4IiBmaWxsPSIjMmE0YTZiIiByeD0iMyIvPgogIDxyZWN0IHg9IjM2IiB5PSIyODAiIHdpZHRoPSIxMDQiIGhlaWdodD0iOCIgZmlsbD0iIzJhNGE2YiIgcng9IjMiLz4KICA8IS0tIE1haW4gY29udGVudCAtLT4KICA8cmVjdCB4PSIxOTYiIHk9IjY0IiB3aWR0aD0iNTA0IiBoZWlnaHQ9IjcyIiBmaWxsPSIjMTIyODQwIi8+CiAgPHJlY3QgeD0iMjEyIiB5PSI4MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzRmOWNmOSIgcng9IjMiIG9wYWNpdHk9IjAuNSIvPgogIDxyZWN0IHg9IjIxMiIgeT0iMTAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjI0IiBmaWxsPSIjNGY5Y2Y5IiByeD0iNCIgb3BhY2l0eT0iMC4xNSIvPgogIDx0ZXh0IHg9IjMxMiIgeT0iMTE3IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzRmOWNmOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgb3BhY2l0eT0iMC45Ij5LZXJlc8Opcy4uLjwvdGV4dD4KICA8cmVjdCB4PSI2MDAiIHk9IjgyIiB3aWR0aD0iODAiIGhlaWdodD0iMjgiIGZpbGw9IiM0ZjljZjkiIHJ4PSI2IiBvcGFjaXR5PSIwLjkiLz4KICA8dGV4dCB4PSI2NDAiIHk9IjEwMSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4rIMOaaiBmZWxhZGF0PC90ZXh0PgogIDwhLS0gS1BJIGNhcmRzIC0tPgogIDxyZWN0IHg9IjE5NiIgeT0iMTQ4IiB3aWR0aD0iMTE0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDxyZWN0IHg9IjMyMiIgeT0iMTQ4IiB3aWR0aD0iMTE0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDxyZWN0IHg9IjQ0OCIgeT0iMTQ4IiB3aWR0aD0iMTE0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDxyZWN0IHg9IjU3NCIgeT0iMTQ4IiB3aWR0aD0iMTI2IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDx0ZXh0IHg9IjI1MyIgeT0iMTc4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNGY5Y2Y5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwLjciPlByb2pla3RlazwvdGV4dD4KICA8dGV4dCB4PSIyNTMiIHk9IjIwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yNDwvdGV4dD4KICA8dGV4dCB4PSIzNzkiIHk9IjE3OCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzRmOWNmOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgb3BhY2l0eT0iMC43Ij5Ba3TDrXYgZmVsYWRhdDwvdGV4dD4KICA8dGV4dCB4PSIzNzkiIHk9IjIwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xMzg8L3RleHQ+CiAgPHRleHQgeD0iNTA1IiB5PSIxNzgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IiM0ZjljZjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIG9wYWNpdHk9IjAuNyI+VGVsamVzw610w6lzPC90ZXh0PgogIDx0ZXh0IHg9IjUwNSIgeT0iMjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzRhZGU4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODclPC90ZXh0PgogIDx0ZXh0IHg9IjYzNyIgeT0iMTc4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNGY5Y2Y5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwLjciPkNzYXBhdHRhZ29rPC90ZXh0PgogIDx0ZXh0IHg9IjYzNyIgeT0iMjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEyPC90ZXh0PgogIDwhLS0gQ2hhcnQgYXJlYSAtLT4KICA8cmVjdCB4PSIxOTYiIHk9IjI0NCIgd2lkdGg9IjMyMCIgaGVpZ2h0PSIxODAiIGZpbGw9IiMxMjI4NDAiIHJ4PSI4Ii8+CiAgPHRleHQgeD0iMjEyIiB5PSIyNjQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNGY5Y2Y5IiBvcGFjaXR5PSIwLjciPkhldGkgdGVsamVzw610bcOpbnk8L3RleHQ+CiAgPHBvbHlsaW5lIHBvaW50cz0iMjEyLDM5MCAyNTIsMzYwIDI5MiwzNzUgMzMyLDMzMCAzNzIsMzQ1IDQxMiwzMTAgNDUyLDMyNSA0OTIsMjkwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0ZjljZjkiIHN0cm9rZS13aWR0aD0iMi41IiBvcGFjaXR5PSIwLjkiLz4KICA8cG9seWxpbmUgcG9pbnRzPSIyMTIsMzkwIDI1MiwzNjAgMjkyLDM3NSAzMzIsMzMwIDM3MiwzNDUgNDEyLDMxMCA0NTIsMzI1IDQ5MiwyOTAgNDkyLDQxMCAyMTIsNDEwIiBmaWxsPSIjNGY5Y2Y5IiBvcGFjaXR5PSIwLjA4Ii8+CiAgPHBvbHlsaW5lIHBvaW50cz0iMjEyLDQwMCAyNTIsMzk1IDI5MiwzODggMzMyLDM3MCAzNzIsMzgyIDQxMiwzNjAgNDUyLDM3NSA0OTIsMzUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmYmMwMmQiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iMC43Ii8+CiAgPCEtLSBUYXNrIGxpc3QgLS0+CiAgPHJlY3QgeD0iNTI4IiB5PSIyNDQiIHdpZHRoPSIxNzIiIGhlaWdodD0iMTgwIiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDx0ZXh0IHg9IjU0NCIgeT0iMjY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzRmOWNmOSIgb3BhY2l0eT0iMC43Ij5GZWxhZGF0b2s8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIyNzYiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMjkwIiByPSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM0YWRlODAiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSIyOTUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPkRlc2lnbiByZXZpZXc8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIzMTIiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMzI2IiByPSI2IiBmaWxsPSIjNGY5Y2Y5IiBzdHJva2U9IiM0ZjljZjkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSIzMzEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPkFQSSBpbnRlZ3LDoWNpw7M8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIzNDgiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMzYyIiByPSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYmMwMmQiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSIzNjciIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPlRlc3p0ZWzDqXM8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIzODQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMzk4IiByPSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM0ZjljZjkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSI0MDMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPkRva3VtZW50w6FjacOzPC90ZXh0PgogIDwhLS0gUHJvZ3Jlc3MgYmFycyAtLT4KICA8cmVjdCB4PSIxOTYiIHk9IjQzNiIgd2lkdGg9IjUwNCIgaGVpZ2h0PSI4NCIgZmlsbD0iIzEyMjg0MCIgcng9IjgiLz4KICA8dGV4dCB4PSIyMTIiIHk9IjQ1NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0ZjljZjkiIG9wYWNpdHk9IjAuNyI+UHJvamVrdCBlbMWRcmVoYWxhZMOhczwvdGV4dD4KICA8cmVjdCB4PSIyMTIiIHk9IjQ2OCIgd2lkdGg9IjQ3MiIgaGVpZ2h0PSI4IiBmaWxsPSIjMGQxZjM1IiByeD0iNCIvPgogIDxyZWN0IHg9IjIxMiIgeT0iNDY4IiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjgiIGZpbGw9IiM0ZjljZjkiIHJ4PSI0IiBvcGFjaXR5PSIwLjgiLz4KICA8dGV4dCB4PSIyMTIiIHk9IjQ5MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuNiI+UTIgw5x0ZW10ZXJ2PC90ZXh0PgogIDx0ZXh0IHg9IjY4NCIgeT0iNDkyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNGFkZTgwIiB0ZXh0LWFuY2hvcj0iZW5kIj42NiU8L3RleHQ+CiAgPHJlY3QgeD0iMjEyIiB5PSI1MDAiIHdpZHRoPSI0NzIiIGhlaWdodD0iNiIgZmlsbD0iIzBkMWYzNSIgcng9IjMiLz4KICA8cmVjdCB4PSIyMTIiIHk9IjUwMCIgd2lkdGg9IjM5MCIgaGVpZ2h0PSI2IiBmaWxsPSIjZmJjMDJkIiByeD0iMyIgb3BhY2l0eT0iMC43Ii8+Cjwvc3ZnPgo="
@@ -1807,7 +1760,7 @@ section {
 
 </div>
             
-            <div class="gallery__item">
+            <div class="gallery-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgNTUwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjU1MCI+CiAgPHJlY3Qgd2lkdGg9IjcyMCIgaGVpZ2h0PSI1NTAiIGZpbGw9IiMxZTNhNWYiIHJ4PSIwIi8+CiAgPCEtLSBXaW5kb3cgZnJhbWUgLS0+CiAgPHJlY3QgeD0iMjAiIHk9IjIwIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjUxMCIgZmlsbD0iIzBmMjM0MCIgcng9IjEyIi8+CiAgPHJlY3QgeD0iMjAiIHk9IjIwIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjMTYyZDRhIiByeD0iMTIiLz4KICA8cmVjdCB4PSIyMCIgeT0iNTIiIHdpZHRoPSI2ODAiIGhlaWdodD0iMTIiIGZpbGw9IiMxNjJkNGEiLz4KICA8Y2lyY2xlIGN4PSI0OCIgY3k9IjQyIiByPSI3IiBmaWxsPSIjZTUzODM1IiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSI3MCIgY3k9IjQyIiByPSI3IiBmaWxsPSIjZmJjMDJkIiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSI5MiIgY3k9IjQyIiByPSI3IiBmaWxsPSIjMmU3ZDMxIiBvcGFjaXR5PSIwLjgiLz4KICA8IS0tIFNpZGViYXIgLS0+CiAgPHJlY3QgeD0iMjAiIHk9IjY0IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjQ2NiIgZmlsbD0iIzBkMWYzNSIvPgogIDxyZWN0IHg9IjM2IiB5PSI4OCIgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzRmOWNmOSIgcng9IjMiIG9wYWNpdHk9IjAuNiIvPgogIDxyZWN0IHg9IjM2IiB5PSIxMTYiIHdpZHRoPSIxMDAiIGhlaWdodD0iOCIgZmlsbD0iIzJhNGE2YiIgcng9IjMiLz4KICA8cmVjdCB4PSIzNiIgeT0iMTM2IiB3aWR0aD0iMTE2IiBoZWlnaHQ9IjgiIGZpbGw9IiM0ZjljZjkiIHJ4PSIzIiBvcGFjaXR5PSIwLjMiLz4KICA8cmVjdCB4PSIzNiIgeT0iMTU2IiB3aWR0aD0iOTIiIGhlaWdodD0iOCIgZmlsbD0iIzJhNGE2YiIgcng9IjMiLz4KICA8cmVjdCB4PSIzNiIgeT0iMTc2IiB3aWR0aD0iMTA4IiBoZWlnaHQ9IjgiIGZpbGw9IiMyYTRhNmIiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iMzYiIHk9IjIwNCIgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxIiBmaWxsPSIjMmE0YTZiIi8+CiAgPHJlY3QgeD0iMzYiIHk9IjIyMCIgd2lkdGg9Ijk2IiBoZWlnaHQ9IjgiIGZpbGw9IiMyYTRhNmIiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iMzYiIHk9IjI0MCIgd2lkdGg9IjExMiIgaGVpZ2h0PSI4IiBmaWxsPSIjMmE0YTZiIiByeD0iMyIvPgogIDxyZWN0IHg9IjM2IiB5PSIyNjAiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4IiBmaWxsPSIjMmE0YTZiIiByeD0iMyIvPgogIDxyZWN0IHg9IjM2IiB5PSIyODAiIHdpZHRoPSIxMDQiIGhlaWdodD0iOCIgZmlsbD0iIzJhNGE2YiIgcng9IjMiLz4KICA8IS0tIE1haW4gY29udGVudCAtLT4KICA8cmVjdCB4PSIxOTYiIHk9IjY0IiB3aWR0aD0iNTA0IiBoZWlnaHQ9IjcyIiBmaWxsPSIjMTIyODQwIi8+CiAgPHJlY3QgeD0iMjEyIiB5PSI4MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzRmOWNmOSIgcng9IjMiIG9wYWNpdHk9IjAuNSIvPgogIDxyZWN0IHg9IjIxMiIgeT0iMTAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjI0IiBmaWxsPSIjNGY5Y2Y5IiByeD0iNCIgb3BhY2l0eT0iMC4xNSIvPgogIDx0ZXh0IHg9IjMxMiIgeT0iMTE3IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzRmOWNmOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgb3BhY2l0eT0iMC45Ij5LZXJlc8Opcy4uLjwvdGV4dD4KICA8cmVjdCB4PSI2MDAiIHk9IjgyIiB3aWR0aD0iODAiIGhlaWdodD0iMjgiIGZpbGw9IiM0ZjljZjkiIHJ4PSI2IiBvcGFjaXR5PSIwLjkiLz4KICA8dGV4dCB4PSI2NDAiIHk9IjEwMSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4rIMOaaiBmZWxhZGF0PC90ZXh0PgogIDwhLS0gS1BJIGNhcmRzIC0tPgogIDxyZWN0IHg9IjE5NiIgeT0iMTQ4IiB3aWR0aD0iMTE0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDxyZWN0IHg9IjMyMiIgeT0iMTQ4IiB3aWR0aD0iMTE0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDxyZWN0IHg9IjQ0OCIgeT0iMTQ4IiB3aWR0aD0iMTE0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDxyZWN0IHg9IjU3NCIgeT0iMTQ4IiB3aWR0aD0iMTI2IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDx0ZXh0IHg9IjI1MyIgeT0iMTc4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNGY5Y2Y5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwLjciPlByb2pla3RlazwvdGV4dD4KICA8dGV4dCB4PSIyNTMiIHk9IjIwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yNDwvdGV4dD4KICA8dGV4dCB4PSIzNzkiIHk9IjE3OCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzRmOWNmOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgb3BhY2l0eT0iMC43Ij5Ba3TDrXYgZmVsYWRhdDwvdGV4dD4KICA8dGV4dCB4PSIzNzkiIHk9IjIwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xMzg8L3RleHQ+CiAgPHRleHQgeD0iNTA1IiB5PSIxNzgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IiM0ZjljZjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIG9wYWNpdHk9IjAuNyI+VGVsamVzw610w6lzPC90ZXh0PgogIDx0ZXh0IHg9IjUwNSIgeT0iMjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzRhZGU4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODclPC90ZXh0PgogIDx0ZXh0IHg9IjYzNyIgeT0iMTc4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNGY5Y2Y5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwLjciPkNzYXBhdHRhZ29rPC90ZXh0PgogIDx0ZXh0IHg9IjYzNyIgeT0iMjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEyPC90ZXh0PgogIDwhLS0gQ2hhcnQgYXJlYSAtLT4KICA8cmVjdCB4PSIxOTYiIHk9IjI0NCIgd2lkdGg9IjMyMCIgaGVpZ2h0PSIxODAiIGZpbGw9IiMxMjI4NDAiIHJ4PSI4Ii8+CiAgPHRleHQgeD0iMjEyIiB5PSIyNjQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNGY5Y2Y5IiBvcGFjaXR5PSIwLjciPkhldGkgdGVsamVzw610bcOpbnk8L3RleHQ+CiAgPHBvbHlsaW5lIHBvaW50cz0iMjEyLDM5MCAyNTIsMzYwIDI5MiwzNzUgMzMyLDMzMCAzNzIsMzQ1IDQxMiwzMTAgNDUyLDMyNSA0OTIsMjkwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0ZjljZjkiIHN0cm9rZS13aWR0aD0iMi41IiBvcGFjaXR5PSIwLjkiLz4KICA8cG9seWxpbmUgcG9pbnRzPSIyMTIsMzkwIDI1MiwzNjAgMjkyLDM3NSAzMzIsMzMwIDM3MiwzNDUgNDEyLDMxMCA0NTIsMzI1IDQ5MiwyOTAgNDkyLDQxMCAyMTIsNDEwIiBmaWxsPSIjNGY5Y2Y5IiBvcGFjaXR5PSIwLjA4Ii8+CiAgPHBvbHlsaW5lIHBvaW50cz0iMjEyLDQwMCAyNTIsMzk1IDI5MiwzODggMzMyLDM3MCAzNzIsMzgyIDQxMiwzNjAgNDUyLDM3NSA0OTIsMzUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmYmMwMmQiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iMC43Ii8+CiAgPCEtLSBUYXNrIGxpc3QgLS0+CiAgPHJlY3QgeD0iNTI4IiB5PSIyNDQiIHdpZHRoPSIxNzIiIGhlaWdodD0iMTgwIiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDx0ZXh0IHg9IjU0NCIgeT0iMjY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzRmOWNmOSIgb3BhY2l0eT0iMC43Ij5GZWxhZGF0b2s8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIyNzYiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMjkwIiByPSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM0YWRlODAiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSIyOTUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPkRlc2lnbiByZXZpZXc8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIzMTIiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMzI2IiByPSI2IiBmaWxsPSIjNGY5Y2Y5IiBzdHJva2U9IiM0ZjljZjkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSIzMzEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPkFQSSBpbnRlZ3LDoWNpw7M8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIzNDgiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMzYyIiByPSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYmMwMmQiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSIzNjciIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPlRlc3p0ZWzDqXM8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIzODQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMzk4IiByPSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM0ZjljZjkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSI0MDMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPkRva3VtZW50w6FjacOzPC90ZXh0PgogIDwhLS0gUHJvZ3Jlc3MgYmFycyAtLT4KICA8cmVjdCB4PSIxOTYiIHk9IjQzNiIgd2lkdGg9IjUwNCIgaGVpZ2h0PSI4NCIgZmlsbD0iIzEyMjg0MCIgcng9IjgiLz4KICA8dGV4dCB4PSIyMTIiIHk9IjQ1NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0ZjljZjkiIG9wYWNpdHk9IjAuNyI+UHJvamVrdCBlbMWRcmVoYWxhZMOhczwvdGV4dD4KICA8cmVjdCB4PSIyMTIiIHk9IjQ2OCIgd2lkdGg9IjQ3MiIgaGVpZ2h0PSI4IiBmaWxsPSIjMGQxZjM1IiByeD0iNCIvPgogIDxyZWN0IHg9IjIxMiIgeT0iNDY4IiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjgiIGZpbGw9IiM0ZjljZjkiIHJ4PSI0IiBvcGFjaXR5PSIwLjgiLz4KICA8dGV4dCB4PSIyMTIiIHk9IjQ5MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuNiI+UTIgw5x0ZW10ZXJ2PC90ZXh0PgogIDx0ZXh0IHg9IjY4NCIgeT0iNDkyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNGFkZTgwIiB0ZXh0LWFuY2hvcj0iZW5kIj42NiU8L3RleHQ+CiAgPHJlY3QgeD0iMjEyIiB5PSI1MDAiIHdpZHRoPSI0NzIiIGhlaWdodD0iNiIgZmlsbD0iIzBkMWYzNSIgcng9IjMiLz4KICA8cmVjdCB4PSIyMTIiIHk9IjUwMCIgd2lkdGg9IjM5MCIgaGVpZ2h0PSI2IiBmaWxsPSIjZmJjMDJkIiByeD0iMyIgb3BhY2l0eT0iMC43Ii8+Cjwvc3ZnPgo="
@@ -1820,7 +1773,7 @@ section {
 
 </div>
             
-            <div class="gallery__item">
+            <div class="gallery-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgNTUwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjU1MCI+CiAgPHJlY3Qgd2lkdGg9IjcyMCIgaGVpZ2h0PSI1NTAiIGZpbGw9IiMxZTNhNWYiIHJ4PSIwIi8+CiAgPCEtLSBXaW5kb3cgZnJhbWUgLS0+CiAgPHJlY3QgeD0iMjAiIHk9IjIwIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjUxMCIgZmlsbD0iIzBmMjM0MCIgcng9IjEyIi8+CiAgPHJlY3QgeD0iMjAiIHk9IjIwIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjMTYyZDRhIiByeD0iMTIiLz4KICA8cmVjdCB4PSIyMCIgeT0iNTIiIHdpZHRoPSI2ODAiIGhlaWdodD0iMTIiIGZpbGw9IiMxNjJkNGEiLz4KICA8Y2lyY2xlIGN4PSI0OCIgY3k9IjQyIiByPSI3IiBmaWxsPSIjZTUzODM1IiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSI3MCIgY3k9IjQyIiByPSI3IiBmaWxsPSIjZmJjMDJkIiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSI5MiIgY3k9IjQyIiByPSI3IiBmaWxsPSIjMmU3ZDMxIiBvcGFjaXR5PSIwLjgiLz4KICA8IS0tIFNpZGViYXIgLS0+CiAgPHJlY3QgeD0iMjAiIHk9IjY0IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjQ2NiIgZmlsbD0iIzBkMWYzNSIvPgogIDxyZWN0IHg9IjM2IiB5PSI4OCIgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzRmOWNmOSIgcng9IjMiIG9wYWNpdHk9IjAuNiIvPgogIDxyZWN0IHg9IjM2IiB5PSIxMTYiIHdpZHRoPSIxMDAiIGhlaWdodD0iOCIgZmlsbD0iIzJhNGE2YiIgcng9IjMiLz4KICA8cmVjdCB4PSIzNiIgeT0iMTM2IiB3aWR0aD0iMTE2IiBoZWlnaHQ9IjgiIGZpbGw9IiM0ZjljZjkiIHJ4PSIzIiBvcGFjaXR5PSIwLjMiLz4KICA8cmVjdCB4PSIzNiIgeT0iMTU2IiB3aWR0aD0iOTIiIGhlaWdodD0iOCIgZmlsbD0iIzJhNGE2YiIgcng9IjMiLz4KICA8cmVjdCB4PSIzNiIgeT0iMTc2IiB3aWR0aD0iMTA4IiBoZWlnaHQ9IjgiIGZpbGw9IiMyYTRhNmIiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iMzYiIHk9IjIwNCIgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxIiBmaWxsPSIjMmE0YTZiIi8+CiAgPHJlY3QgeD0iMzYiIHk9IjIyMCIgd2lkdGg9Ijk2IiBoZWlnaHQ9IjgiIGZpbGw9IiMyYTRhNmIiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iMzYiIHk9IjI0MCIgd2lkdGg9IjExMiIgaGVpZ2h0PSI4IiBmaWxsPSIjMmE0YTZiIiByeD0iMyIvPgogIDxyZWN0IHg9IjM2IiB5PSIyNjAiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4IiBmaWxsPSIjMmE0YTZiIiByeD0iMyIvPgogIDxyZWN0IHg9IjM2IiB5PSIyODAiIHdpZHRoPSIxMDQiIGhlaWdodD0iOCIgZmlsbD0iIzJhNGE2YiIgcng9IjMiLz4KICA8IS0tIE1haW4gY29udGVudCAtLT4KICA8cmVjdCB4PSIxOTYiIHk9IjY0IiB3aWR0aD0iNTA0IiBoZWlnaHQ9IjcyIiBmaWxsPSIjMTIyODQwIi8+CiAgPHJlY3QgeD0iMjEyIiB5PSI4MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzRmOWNmOSIgcng9IjMiIG9wYWNpdHk9IjAuNSIvPgogIDxyZWN0IHg9IjIxMiIgeT0iMTAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjI0IiBmaWxsPSIjNGY5Y2Y5IiByeD0iNCIgb3BhY2l0eT0iMC4xNSIvPgogIDx0ZXh0IHg9IjMxMiIgeT0iMTE3IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzRmOWNmOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgb3BhY2l0eT0iMC45Ij5LZXJlc8Opcy4uLjwvdGV4dD4KICA8cmVjdCB4PSI2MDAiIHk9IjgyIiB3aWR0aD0iODAiIGhlaWdodD0iMjgiIGZpbGw9IiM0ZjljZjkiIHJ4PSI2IiBvcGFjaXR5PSIwLjkiLz4KICA8dGV4dCB4PSI2NDAiIHk9IjEwMSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4rIMOaaiBmZWxhZGF0PC90ZXh0PgogIDwhLS0gS1BJIGNhcmRzIC0tPgogIDxyZWN0IHg9IjE5NiIgeT0iMTQ4IiB3aWR0aD0iMTE0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDxyZWN0IHg9IjMyMiIgeT0iMTQ4IiB3aWR0aD0iMTE0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDxyZWN0IHg9IjQ0OCIgeT0iMTQ4IiB3aWR0aD0iMTE0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDxyZWN0IHg9IjU3NCIgeT0iMTQ4IiB3aWR0aD0iMTI2IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDx0ZXh0IHg9IjI1MyIgeT0iMTc4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNGY5Y2Y5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwLjciPlByb2pla3RlazwvdGV4dD4KICA8dGV4dCB4PSIyNTMiIHk9IjIwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yNDwvdGV4dD4KICA8dGV4dCB4PSIzNzkiIHk9IjE3OCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzRmOWNmOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgb3BhY2l0eT0iMC43Ij5Ba3TDrXYgZmVsYWRhdDwvdGV4dD4KICA8dGV4dCB4PSIzNzkiIHk9IjIwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xMzg8L3RleHQ+CiAgPHRleHQgeD0iNTA1IiB5PSIxNzgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IiM0ZjljZjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIG9wYWNpdHk9IjAuNyI+VGVsamVzw610w6lzPC90ZXh0PgogIDx0ZXh0IHg9IjUwNSIgeT0iMjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzRhZGU4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODclPC90ZXh0PgogIDx0ZXh0IHg9IjYzNyIgeT0iMTc4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNGY5Y2Y5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwLjciPkNzYXBhdHRhZ29rPC90ZXh0PgogIDx0ZXh0IHg9IjYzNyIgeT0iMjAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEyPC90ZXh0PgogIDwhLS0gQ2hhcnQgYXJlYSAtLT4KICA8cmVjdCB4PSIxOTYiIHk9IjI0NCIgd2lkdGg9IjMyMCIgaGVpZ2h0PSIxODAiIGZpbGw9IiMxMjI4NDAiIHJ4PSI4Ii8+CiAgPHRleHQgeD0iMjEyIiB5PSIyNjQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNGY5Y2Y5IiBvcGFjaXR5PSIwLjciPkhldGkgdGVsamVzw610bcOpbnk8L3RleHQ+CiAgPHBvbHlsaW5lIHBvaW50cz0iMjEyLDM5MCAyNTIsMzYwIDI5MiwzNzUgMzMyLDMzMCAzNzIsMzQ1IDQxMiwzMTAgNDUyLDMyNSA0OTIsMjkwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0ZjljZjkiIHN0cm9rZS13aWR0aD0iMi41IiBvcGFjaXR5PSIwLjkiLz4KICA8cG9seWxpbmUgcG9pbnRzPSIyMTIsMzkwIDI1MiwzNjAgMjkyLDM3NSAzMzIsMzMwIDM3MiwzNDUgNDEyLDMxMCA0NTIsMzI1IDQ5MiwyOTAgNDkyLDQxMCAyMTIsNDEwIiBmaWxsPSIjNGY5Y2Y5IiBvcGFjaXR5PSIwLjA4Ii8+CiAgPHBvbHlsaW5lIHBvaW50cz0iMjEyLDQwMCAyNTIsMzk1IDI5MiwzODggMzMyLDM3MCAzNzIsMzgyIDQxMiwzNjAgNDUyLDM3NSA0OTIsMzUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmYmMwMmQiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iMC43Ii8+CiAgPCEtLSBUYXNrIGxpc3QgLS0+CiAgPHJlY3QgeD0iNTI4IiB5PSIyNDQiIHdpZHRoPSIxNzIiIGhlaWdodD0iMTgwIiBmaWxsPSIjMTIyODQwIiByeD0iOCIvPgogIDx0ZXh0IHg9IjU0NCIgeT0iMjY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzRmOWNmOSIgb3BhY2l0eT0iMC43Ij5GZWxhZGF0b2s8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIyNzYiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMjkwIiByPSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM0YWRlODAiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSIyOTUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPkRlc2lnbiByZXZpZXc8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIzMTIiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMzI2IiByPSI2IiBmaWxsPSIjNGY5Y2Y5IiBzdHJva2U9IiM0ZjljZjkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSIzMzEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPkFQSSBpbnRlZ3LDoWNpw7M8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIzNDgiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMzYyIiByPSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYmMwMmQiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSIzNjciIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPlRlc3p0ZWzDqXM8L3RleHQ+CiAgPHJlY3QgeD0iNTQ0IiB5PSIzODQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjgiIGZpbGw9IiMwZDFmMzUiIHJ4PSI0Ii8+CiAgPGNpcmNsZSBjeD0iNTU4IiBjeT0iMzk4IiByPSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM0ZjljZjkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNTcyIiB5PSI0MDMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjgiPkRva3VtZW50w6FjacOzPC90ZXh0PgogIDwhLS0gUHJvZ3Jlc3MgYmFycyAtLT4KICA8cmVjdCB4PSIxOTYiIHk9IjQzNiIgd2lkdGg9IjUwNCIgaGVpZ2h0PSI4NCIgZmlsbD0iIzEyMjg0MCIgcng9IjgiLz4KICA8dGV4dCB4PSIyMTIiIHk9IjQ1NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0ZjljZjkiIG9wYWNpdHk9IjAuNyI+UHJvamVrdCBlbMWRcmVoYWxhZMOhczwvdGV4dD4KICA8cmVjdCB4PSIyMTIiIHk9IjQ2OCIgd2lkdGg9IjQ3MiIgaGVpZ2h0PSI4IiBmaWxsPSIjMGQxZjM1IiByeD0iNCIvPgogIDxyZWN0IHg9IjIxMiIgeT0iNDY4IiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjgiIGZpbGw9IiM0ZjljZjkiIHJ4PSI0IiBvcGFjaXR5PSIwLjgiLz4KICA8dGV4dCB4PSIyMTIiIHk9IjQ5MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuNiI+UTIgw5x0ZW10ZXJ2PC90ZXh0PgogIDx0ZXh0IHg9IjY4NCIgeT0iNDkyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNGFkZTgwIiB0ZXh0LWFuY2hvcj0iZW5kIj42NiU8L3RleHQ+CiAgPHJlY3QgeD0iMjEyIiB5PSI1MDAiIHdpZHRoPSI0NzIiIGhlaWdodD0iNiIgZmlsbD0iIzBkMWYzNSIgcng9IjMiLz4KICA8cmVjdCB4PSIyMTIiIHk9IjUwMCIgd2lkdGg9IjM5MCIgaGVpZ2h0PSI2IiBmaWxsPSIjZmJjMDJkIiByeD0iMyIgb3BhY2l0eT0iMC43Ii8+Cjwvc3ZnPgo="
@@ -1845,41 +1798,44 @@ section {
         
 
 <section class="testimonials py-24">
-    <div class="testimonials__inner max-w-7xl mx-auto px-8">
-        <div class="text-center mb-16">
+    <div class="testimonials-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-16">
             
 
 
-<h2>Ők már elkészítették az eBook-jukat</h2>
+
+<h2 class="section-title">Ők már elkészítették az eBook-jukat</h2>
 
 
             
 
-<p>Valódi vásárlók, valódi eredmények.</p>
+
+<p class="section-subtitle">Valódi vásárlók, valódi eredmények.</p>
 
 
         </div>
         
-        <div class="testimonials__grid grid grid-cols-2 gap-8">
+        <div class="testimonials-grid grid grid-cols-2 gap-8">
             
             
 
 <div class="testimonial-card">
-    
+    <div class="testimonial-rating">
 
 
 <span class="rating" aria-label="5 / 5 csillag"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></span>
 
-
-    <blockquote>
+</div>
+    <blockquote class="testimonial-quote">
         
+
 
 <p>Fizettem a €27-et, választottam egy témát, 2 óra alatt elkészítettem az eBook-ot, és feltöltöttem Amazonra. Egyszerű folyamat — nagyon elégedett vagyok!</p>
 
 
     </blockquote>
-    <div class="testimonial-card__author">
-        
+    <div class="testimonial-author">
+        <div class="testimonial-avatar">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIj4KICA8Y2lyY2xlIGN4PSI0MCIgY3k9IjQwIiByPSI0MCIgZmlsbD0iIzFlM2E1ZiIvPgogIDxjaXJjbGUgY3g9IjQwIiBjeT0iMzIiIHI9IjE0IiBmaWxsPSIjNGY5Y2Y5IiBvcGFjaXR5PSIwLjgiLz4KICA8ZWxsaXBzZSBjeD0iNDAiIGN5PSI3MiIgcng9IjIyIiByeT0iMTYiIGZpbGw9IiM0ZjljZjkiIG9wYWNpdHk9IjAuNiIvPgo8L3N2Zz4K"
@@ -1890,16 +1846,17 @@ section {
     
 />
 
-
-        <div class="testimonial-card__meta">
+</div>
+        <div class="testimonial-meta">
             
 
 
-<h4>Kovács Péter</h4>
+
+<h4 class="testimonial-name">Kovács Péter</h4>
 
 
-            <span class="testimonial-card__position">Kindle kiadó</span>
-            <span class="testimonial-card__company">Hitelesített vásárló</span>
+            <span class="testimonial-position">Kindle kiadó</span>
+            <span class="testimonial-company">Hitelesített vásárló</span>
         </div>
     </div>
 </div>
@@ -1909,21 +1866,22 @@ section {
             
 
 <div class="testimonial-card">
-    
+    <div class="testimonial-rating">
 
 
 <span class="rating" aria-label="5 / 5 csillag"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></span>
 
-
-    <blockquote>
+</div>
+    <blockquote class="testimonial-quote">
         
+
 
 <p>Néhány napja vettem a €27-es csomagot és az értéke exponenciálisan meghaladja az árat. Már 3 PDF eBook-ot készítettem — nagyon intuitív, és a közösség is fantasztikusan támogató.</p>
 
 
     </blockquote>
-    <div class="testimonial-card__author">
-        
+    <div class="testimonial-author">
+        <div class="testimonial-avatar">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIj4KICA8Y2lyY2xlIGN4PSI0MCIgY3k9IjQwIiByPSI0MCIgZmlsbD0iI2ZiYzAyZCIvPgogIDxjaXJjbGUgY3g9IjQwIiBjeT0iMzIiIHI9IjE0IiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iMC45Ii8+CiAgPGVsbGlwc2UgY3g9IjQwIiBjeT0iNzIiIHJ4PSIyMiIgcnk9IjE2IiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iMC43Ii8+Cjwvc3ZnPgo="
@@ -1934,16 +1892,17 @@ section {
     
 />
 
-
-        <div class="testimonial-card__meta">
+</div>
+        <div class="testimonial-meta">
             
 
 
-<h4>Nagy Anna</h4>
+
+<h4 class="testimonial-name">Nagy Anna</h4>
 
 
-            <span class="testimonial-card__position">Első könyves szerző</span>
-            <span class="testimonial-card__company">Hitelesített vásárló</span>
+            <span class="testimonial-position">Első könyves szerző</span>
+            <span class="testimonial-company">Hitelesített vásárló</span>
         </div>
     </div>
 </div>
@@ -1953,30 +1912,32 @@ section {
             
 
 <div class="testimonial-card">
-    
+    <div class="testimonial-rating">
 
 
 <span class="rating" aria-label="5 / 5 csillag"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></span>
 
-
-    <blockquote>
+</div>
+    <blockquote class="testimonial-quote">
         
+
 
 <p>4 nap alatt elkészítettem az első könyvemet. 50+ éves holistikus életvezetési tanácsadóként csodálatos élmény volt — az eBook gyönyörű és azonnal publikálható!</p>
 
 
     </blockquote>
-    <div class="testimonial-card__author">
+    <div class="testimonial-author">
         
-        <div class="testimonial-card__meta">
+        <div class="testimonial-meta">
             
 
 
-<h4>Dr. Molnár Éva</h4>
+
+<h4 class="testimonial-name">Dr. Molnár Éva</h4>
 
 
-            <span class="testimonial-card__position">Holistikus életvezetési tanácsadó</span>
-            <span class="testimonial-card__company">Hitelesített vásárló</span>
+            <span class="testimonial-position">Holistikus életvezetési tanácsadó</span>
+            <span class="testimonial-company">Hitelesített vásárló</span>
         </div>
     </div>
 </div>
@@ -1994,41 +1955,41 @@ section {
         
         
 
-<section class="bonuses">
-    <div class="bonuses__inner">
-        
+<section class="bonuses py-24">
+    <div class="bonuses-inner section-inner">
+        <div class="section-header">
+            <div class="section-eyebrow">
 
 <span class="badge badge-brand">Csak ehhez az ajánlathoz</span>
 
+</div>
+            
 
+
+
+<h2 class="section-title">5 exkluzív bónusz — ingyen jár hozzá</h2>
+
+
+            
+
+
+<p class="section-subtitle">Az ajánlat értéke önmagában több mint €1 000 — te €27-et fizetsz érte.</p>
+
+
+        </div>
         
-
-
-<h2>5 exkluzív bónusz — ingyen jár hozzá</h2>
-
-
-        
-
-<p>Az ajánlat értéke önmagában több mint €1 000 — te €27-et fizetsz érte.</p>
-
-
-        
-        <div class="bonuses__list">
+        <div class="bonuses-list">
             
             
 
 <div class="bonus-item">
-    <div class="bonus-item__number">1</div>
-    <div class="bonus-item__content">
-        <div class="bonus-item__header">
-            <strong class="bonus-item__title">Kereskedelmi licenc</strong>
-            
-            <span class="bonus-item__value">€497 értékű</span>
-            
+    <div class="bonus-number">1</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Kereskedelmi licenc</strong>
+            <span class="bonus-value">€497 értékű</span>
         </div>
-        
-        <p class="bonus-item__description">Készíts eBook-okat ügyfeleid számára és értékesítsd őket — teljes joggal.</p>
-        
+        <p class="bonus-description">Készíts eBook-okat ügyfeleid számára és értékesítsd őket — teljes joggal.</p>
     </div>
 </div>
 
@@ -2037,17 +1998,13 @@ section {
             
 
 <div class="bonus-item">
-    <div class="bonus-item__number">2</div>
-    <div class="bonus-item__content">
-        <div class="bonus-item__header">
-            <strong class="bonus-item__title">Heti élő coaching hívások</strong>
-            
-            <span class="bonus-item__value">€197/hó értékű</span>
-            
+    <div class="bonus-number">2</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Heti élő coaching hívások</strong>
+            <span class="bonus-value">€197/hó értékű</span>
         </div>
-        
-        <p class="bonus-item__description">Élő Q&A a csapattal minden héten — kérdezz, tanulj, fejlődj.</p>
-        
+        <p class="bonus-description">Élő Q&A a csapattal minden héten — kérdezz, tanulj, fejlődj.</p>
     </div>
 </div>
 
@@ -2056,17 +2013,13 @@ section {
             
 
 <div class="bonus-item">
-    <div class="bonus-item__number">3</div>
-    <div class="bonus-item__content">
-        <div class="bonus-item__header">
-            <strong class="bonus-item__title">Szerző weboldal útmutató</strong>
-            
-            <span class="bonus-item__value">€250 értékű</span>
-            
+    <div class="bonus-number">3</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Szerző weboldal útmutató</strong>
+            <span class="bonus-value">€250 értékű</span>
         </div>
-        
-        <p class="bonus-item__description">Lépésről lépésre: hogyan építs profi szerzői weboldalt és szerezz olvasókat.</p>
-        
+        <p class="bonus-description">Lépésről lépésre: hogyan építs profi szerzői weboldalt és szerezz olvasókat.</p>
     </div>
 </div>
 
@@ -2075,17 +2028,13 @@ section {
             
 
 <div class="bonus-item">
-    <div class="bonus-item__number">4</div>
-    <div class="bonus-item__content">
-        <div class="bonus-item__header">
-            <strong class="bonus-item__title">Tartalom marketing eBook</strong>
-            
-            <span class="bonus-item__value">€47 értékű</span>
-            
+    <div class="bonus-number">4</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Tartalom marketing eBook</strong>
+            <span class="bonus-value">€47 értékű</span>
         </div>
-        
-        <p class="bonus-item__description">Hogyan forgasd a tartalmadat vásárlókká — bevált rendszer.</p>
-        
+        <p class="bonus-description">Hogyan forgasd a tartalmadat vásárlókká — bevált rendszer.</p>
     </div>
 </div>
 
@@ -2094,17 +2043,13 @@ section {
             
 
 <div class="bonus-item">
-    <div class="bonus-item__number">5</div>
-    <div class="bonus-item__content">
-        <div class="bonus-item__header">
-            <strong class="bonus-item__title">Privát közösség — 40 000+ tag</strong>
-            
-            <span class="bonus-item__value">€97/hó értékű</span>
-            
+    <div class="bonus-number">5</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Privát közösség — 40 000+ tag</strong>
+            <span class="bonus-value">€97/hó értékű</span>
         </div>
-        
-        <p class="bonus-item__description">Csatlakozz a világ legnagyobb eBook-írói közösségéhez. Tippek, visszajelzések, inspiráció.</p>
-        
+        <p class="bonus-description">Csatlakozz a világ legnagyobb eBook-írói közösségéhez. Tippek, visszajelzések, inspiráció.</p>
     </div>
 </div>
 
@@ -2113,9 +2058,9 @@ section {
         </div>
         
         
-        <div class="bonuses__total">
-            <span class="bonuses__total-label">Összesen €1 088+ értékű bónusz — mind ingyenes</span>
-            <span class="bonuses__total-value">€0</span>
+        <div class="bonuses-total">
+            <span class="bonuses-total-label">Összesen €1 088+ értékű bónusz — mind ingyenes</span>
+            <span class="bonuses-total-value">€0</span>
         </div>
         
     </div>
@@ -2127,43 +2072,48 @@ section {
         
         
 
-<section class="pricing-table py-24">
-    <div class="pricing-table__inner max-w-7xl mx-auto px-8 text-center">
+<section class="pricing py-24">
+    <div class="pricing-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
+            
+
+
+
+<h2 class="section-title">KönyvSztar AI — élethosszig szóló hozzáférés</h2>
+
+
+            
+
+
+<p class="section-subtitle">Fizess egyszer. Használd örökre. Nincs előfizetés.</p>
+
+
+        </div>
         
-
-
-<h2>KönyvSztar AI — élethosszig szóló hozzáférés</h2>
-
-
         
-
-<p>Fizess egyszer. Használd örökre. Nincs előfizetés.</p>
-
-
-        
-        
-        <div class="pricing-table__grid grid grid-cols-3 gap-6 mt-8 text-left">
+        <div class="pricing-grid grid grid-cols-3 gap-6 mt-8 text-left">
             
             
 
-<div class="pricing-card ">
-    <div class="pricing-card__header">
+<div class="pricing-card">
+    <div class="pricing-header-row">
         
 
 
-<h3>Starter</h3>
+
+<h3 class="pricing-title">Starter</h3>
 
 
         
     </div>
-    <div class="pricing-card__price">
+    <div class="pricing-price">
         
-        <span class="pricing-card__amount">Ingyenes</span>
+        <span class="pricing-amount">Ingyenes</span>
         
         
     </div>
     
-    <ul class="pricing-card__features">
+    <ul class="pricing-features">
         
         <li>3 eBook projekt</li>
         
@@ -2173,7 +2123,7 @@ section {
         
     </ul>
     
-    <div class="pricing-card__action">
+    <div class="pricing-action">
         
 
 
@@ -2193,12 +2143,13 @@ section {
             
             
 
-<div class="pricing-card pricing-card--featured">
-    <div class="pricing-card__header">
+<div class="pricing-card is-featured">
+    <div class="pricing-header-row">
         
 
 
-<h3>Lifetime Deal</h3>
+
+<h3 class="pricing-title">Lifetime Deal</h3>
 
 
         
@@ -2207,16 +2158,14 @@ section {
 
 
     </div>
-    <div class="pricing-card__price">
+    <div class="pricing-price">
+        <span class="pricing-original">€324/év</span>
+        <span class="pricing-amount">€27</span>
         
-        <span class="pricing-card__original">€324/év</span>
-        
-        <span class="pricing-card__amount">€27</span>
-        
-        <span class="pricing-card__note">egyszeri fizetés, örökre</span>
+        <span class="pricing-note">egyszeri fizetés, örökre</span>
     </div>
     
-    <ul class="pricing-card__features">
+    <ul class="pricing-features">
         
         <li>Korlátlan PDF projekt és eBook</li>
         
@@ -2240,7 +2189,7 @@ section {
         
     </ul>
     
-    <div class="pricing-card__action">
+    <div class="pricing-action">
         
 
 
@@ -2260,24 +2209,25 @@ section {
             
             
 
-<div class="pricing-card ">
-    <div class="pricing-card__header">
+<div class="pricing-card">
+    <div class="pricing-header-row">
         
 
 
-<h3>Csapat</h3>
+
+<h3 class="pricing-title">Csapat</h3>
 
 
         
     </div>
-    <div class="pricing-card__price">
+    <div class="pricing-price">
         
-        <span class="pricing-card__amount">Egyedi</span>
+        <span class="pricing-amount">Egyedi</span>
         
         
     </div>
     
-    <ul class="pricing-card__features">
+    <ul class="pricing-features">
         
         <li>Minden ami Lifetime-ban</li>
         
@@ -2287,7 +2237,7 @@ section {
         
     </ul>
     
-    <div class="pricing-card__action">
+    <div class="pricing-action">
         
 
 
@@ -2316,30 +2266,30 @@ section {
         
         
 
-<section class="guarantee-block">
-    <div class="guarantee-block__inner">
+<section class="guarantee py-24">
+    <div class="guarantee-inner section-inner">
         
-        <div class="guarantee-block__seal" aria-hidden="true">
-            <span class="guarantee-block__seal-text">30 nap</span>
-            <span class="guarantee-block__seal-label">Garancia</span>
+        <div class="guarantee-seal" aria-hidden="true">
+            <span class="guarantee-seal-text">30 nap</span>
+            <span class="guarantee-seal-label">Garancia</span>
         </div>
         
-        <div class="guarantee-block__content">
+        <div class="guarantee-content">
             
 
 
-<h2>Próbálj ki mindent 30 napig. Ha nem tetszik, visszaadjuk a pénzed.</h2>
+
+<h2 class="section-title">Próbálj ki mindent 30 napig. Ha nem tetszik, visszaadjuk a pénzed.</h2>
 
 
             
 
-<p>Használd az AI-t, fedezd fel a sablonokat, csatlakozz egy coaching híváshoz, töltsd le az eBook-odat. Ha bármilyen okból nem megfelelő, csak jelezd és visszautaljuk a befizetett összeget — kérdések nélkül, stressz nélkül, nyomás nélkül.</p>
+
+<p class="section-subtitle">Használd az AI-t, fedezd fel a sablonokat, csatlakozz egy coaching híváshoz, töltsd le az eBook-odat. Ha bármilyen okból nem megfelelő, csak jelezd és visszautaljuk a befizetett összeget — kérdések nélkül, stressz nélkül, nyomás nélkül.</p>
 
 
-            
-            <p class="guarantee-block__days">30 napos pénzvisszafizetési garancia</p>
-            
-            
+            <p class="guarantee-days">30</p>
+            <div class="section-actions">
 
 
 
@@ -2350,7 +2300,7 @@ section {
 </a>
 
 
-
+</div>
         </div>
     </div>
 </section>
@@ -2362,32 +2312,35 @@ section {
         
 
 <section class="faq py-24">
-    <div class="faq__inner max-w-7xl mx-auto px-8">
-        <div class="text-center mb-12">
+    <div class="faq-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
             
 
 
-<h2>Gyakori kérdések</h2>
+
+<h2 class="section-title">Gyakori kérdések</h2>
 
 
             
 
-<p>Mindent megválaszolunk.</p>
+
+<p class="section-subtitle">Mindent megválaszolunk.</p>
 
 
         </div>
         
-        <div class="faq__list max-w-3xl mx-auto" data-accordion>
+        <div class="faq-list max-w-3xl mx-auto" data-accordion>
             
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-1">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-1">
         Kié a szerzői jog az általam készített eBook-okhoz?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-1" hidden>
+    <div class="accordion-body" id="accordion-1" hidden>
         
+
 
 <p>Teljesen a tied. Amit a KönyvSztar AI-val létrehozol, az a te szellemi tulajdonod — felhasználhatod, értékesítheted, átadhatod ügyfélnek.</p>
 
@@ -2400,12 +2353,13 @@ section {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-2">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-2">
         Ez tényleg egyszeri fizetés?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-2" hidden>
+    <div class="accordion-body" id="accordion-2" hidden>
         
+
 
 <p>Igen. €27-et fizetsz egyszer és örökre hozzáférsz — beleértve az összes jövőbeli frissítést is. Nincs havi díj, nincs meglepetés számla.</p>
 
@@ -2418,12 +2372,13 @@ section {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-3">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-3">
         Kell AI krediteket vásárolnom a SzóMester™ használatához?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-3" hidden>
+    <div class="accordion-body" id="accordion-3" hidden>
         
+
 
 <p>Nem. Az Lifetime csomagban AI kreditek is benne vannak. Minden generálás, újraírás és fejezet a kreditkeretből megy — neked csak alkotni kell.</p>
 
@@ -2436,12 +2391,13 @@ section {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-4">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-4">
         Hány eBook-ot készíthetek?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-4" hidden>
+    <div class="accordion-body" id="accordion-4" hidden>
         
+
 
 <p>Korlátlan számút. A Lifetime csomag korlátlan PDF projektet és exportálást tartalmaz — nincs mennyiségi határ.</p>
 
@@ -2454,12 +2410,13 @@ section {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-5">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-5">
         Kell hozzá valamilyen szerkesztői vagy technikai tudás?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-5" hidden>
+    <div class="accordion-body" id="accordion-5" hidden>
         
+
 
 <p>Egyáltalán nem. Ha tudsz kérdésekre válaszolni és kattintani, máris tudsz eBook-ot készíteni a KönyvSztar AI-val.</p>
 
@@ -2472,12 +2429,13 @@ section {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-6">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-6">
         Frissíthetem az eBook-omat a publikálás után?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-6" hidden>
+    <div class="accordion-body" id="accordion-6" hidden>
         
+
 
 <p>Igen, korlátlan alkalommal. A tartalmad teljesen szerkeszthető marad — frissíts, exportálj újra, publikálj újra bármikor.</p>
 
@@ -2490,12 +2448,13 @@ section {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-7">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-7">
         Mi van, ha elakadok?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-7" hidden>
+    <div class="accordion-body" id="accordion-7" hidden>
         
+
 
 <p>24/7 élő chat support vár rád az appban (valódi emberek), plusz heti live coaching hívásokhoz is hozzáférsz a bónusz részeként.</p>
 
@@ -2508,12 +2467,13 @@ section {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-8">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-8">
         Mi van, ha mégsem nekem való?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-8" hidden>
+    <div class="accordion-body" id="accordion-8" hidden>
         
+
 
 <p>30 nap visszatérítési garancia — kérdések nélkül. Próbáld ki, ha nem tetszik, visszaadjuk az összeget.</p>
 
@@ -2535,24 +2495,25 @@ section {
         
 
 <section class="lead-form py-24">
-    <div class="lead-form__inner max-w-2xl mx-auto px-8 text-center">
-        
-
-
-<h2>Maradj értesülve — ingyenes tippek eBook szerzőknek</h2>
-
-
-        
-
-<p>Hetente egy email. Semmi spam. Bármikor leiratkozhatsz.</p>
-
-
-        <form class="lead-form__form mt-10 text-left"
-              action="/api/subscribe"
-              method="post"
-              novalidate>
+    <div class="lead-form-inner max-w-2xl mx-auto px-8 text-center">
+        <div class="section-header">
             
-            <div class="lead-form__fields grid grid-cols-2 gap-4 mb-6">
+
+
+
+<h2 class="section-title">Maradj értesülve — ingyenes tippek eBook szerzőknek</h2>
+
+
+            
+
+
+<p class="section-subtitle">Hetente egy email. Semmi spam. Bármikor leiratkozhatsz.</p>
+
+
+        </div>
+        <form class="lead-form-form mt-10 text-left" action="/api/subscribe" method="post" novalidate>
+            
+            <div class="lead-form-fields form-grid-2 grid grid-cols-2 gap-4 mb-6">
                 
                 
 
@@ -2573,7 +2534,7 @@ section {
 
 
 
-    <span class="form-field__error" aria-live="polite"></span>
+    <span class="form-field-error" aria-live="polite"></span>
 </div>
 
 
@@ -2597,7 +2558,7 @@ section {
 
 
 
-    <span class="form-field__error" aria-live="polite"></span>
+    <span class="form-field-error" aria-live="polite"></span>
 </div>
 
 
@@ -2619,12 +2580,11 @@ section {
         
         
 
-
 <section class="countdown-banner py-12">
-    <div class="countdown-banner__inner max-w-7xl mx-auto px-8 flex flex-wrap items-center justify-center gap-8">
+    <div class="countdown-inner max-w-7xl mx-auto px-8 flex flex-wrap items-center justify-center gap-8">
         
-        <p class="countdown-banner__text">Az élethosszig szóló ajánlat korlátozott ideig elérhető!</p>
-        <div class="countdown-banner__timer flex flex-wrap justify-center gap-5" data-countdown="2026-12-31T23:59:59">
+        <p class="countdown-text">Az élethosszig szóló ajánlat korlátozott ideig elérhető!</p>
+        <div class="countdown-timer flex flex-wrap justify-center gap-5" data-countdown="2026-12-31T23:59:59">
             <span class="flex flex-col items-center" data-countdown-days>--</span><em>nap</em>
             <span class="flex flex-col items-center" data-countdown-hours>--</span><em>óra</em>
             <span class="flex flex-col items-center" data-countdown-minutes>--</span><em>perc</em>
@@ -2652,8 +2612,8 @@ section {
         
 
 <footer class="footer py-16">
-    <div class="footer__inner max-w-7xl mx-auto px-8 grid grid-cols-[auto_1fr_auto] gap-16 items-start">
-        <div class="footer__brand flex flex-col gap-4">
+    <div class="footer-inner max-w-7xl mx-auto px-8 grid grid-cols-[auto_1fr_auto] gap-16 items-start">
+        <div class="footer-brand flex flex-col gap-4">
             
 
 <img
@@ -2666,14 +2626,14 @@ section {
 />
 
 
-            <p class="footer__copyright">© 2026 KönyvSztar AI — PageOneCreative Kft. Minden jog fenntartva.</p>
+            <p class="footer-copyright">© 2026 KönyvSztar AI — PageOneCreative Kft. Minden jog fenntartva.</p>
         </div>
         
-        <nav class="footer__nav flex gap-16" aria-label="Footer navigation">
+        <nav class="footer-nav flex gap-16" aria-label="Footer navigation">
             
-            <div class="footer__group">
-                <strong class="footer__group-title">Termék</strong>
-                <ul class="flex flex-col gap-2 mt-4 list-none p-0">
+            <div class="footer-group">
+                <strong class="footer-group-title">Termék</strong>
+                <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
                     
                     <li>
 
@@ -2696,9 +2656,9 @@ section {
                 </ul>
             </div>
             
-            <div class="footer__group">
-                <strong class="footer__group-title">Cég</strong>
-                <ul class="flex flex-col gap-2 mt-4 list-none p-0">
+            <div class="footer-group">
+                <strong class="footer-group-title">Cég</strong>
+                <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
                     
                     <li>
 
@@ -2721,9 +2681,9 @@ section {
                 </ul>
             </div>
             
-            <div class="footer__group">
-                <strong class="footer__group-title">Jogi</strong>
-                <ul class="flex flex-col gap-2 mt-4 list-none p-0">
+            <div class="footer-group">
+                <strong class="footer-group-title">Jogi</strong>
+                <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
                     
                     <li>
 
@@ -2749,11 +2709,10 @@ section {
         </nav>
         
         
-        <ul class="footer__social flex gap-3 list-none p-0">
+        <ul class="footer-social flex gap-3 list-none p-0">
             
             <li>
-                <a href="https://www.youtube.com/watch?v=dYuWqNMtQaY" aria-label="YouTube"
-                   target="_blank" rel="noopener noreferrer">
+                <a href="https://www.youtube.com/watch?v=dYuWqNMtQaY" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
                     
 
 <span class="icon" aria-hidden="true">
@@ -2765,8 +2724,7 @@ section {
             </li>
             
             <li>
-                <a href="https://facebook.com" aria-label="Facebook"
-                   target="_blank" rel="noopener noreferrer">
+                <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
                     
 
 <span class="icon" aria-hidden="true">
@@ -2778,8 +2736,7 @@ section {
             </li>
             
             <li>
-                <a href="https://linkedin.com" aria-label="LinkedIn"
-                   target="_blank" rel="noopener noreferrer">
+                <a href="https://linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
                     
 
 <span class="icon" aria-hidden="true">
@@ -2797,6 +2754,7 @@ section {
 
 
     
+    </main>
     <script>(function () {
     var navToggle = document.querySelector('[data-nav-toggle]');
     if (!navToggle) return;

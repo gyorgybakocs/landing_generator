@@ -14,37 +14,35 @@
     'Noto Color Emoji';
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
     monospace;
-    --color-blue-200: oklch(88.2% 0.059 254.128);
-    --color-blue-500: oklch(62.3% 0.214 259.815);
-    --color-blue-900: oklch(37.9% 0.146 265.522);
     --color-neutral-50: oklch(98.5% 0 0);
-    --color-neutral-200: oklch(92.2% 0 0);
-    --color-neutral-600: oklch(43.9% 0 0);
-    --color-neutral-800: oklch(26.9% 0 0);
-    --color-black: #000;
-    --color-white: #fff;
+    --color-neutral-100: oklch(97% 0 0);
+    --color-neutral-300: oklch(87% 0 0);
+    --color-neutral-500: oklch(55.6% 0 0);
+    --color-neutral-700: oklch(37.1% 0 0);
+    --color-neutral-900: oklch(20.5% 0 0);
     --spacing: 0.25rem;
     --container-2xl: 42rem;
     --container-3xl: 48rem;
     --container-7xl: 80rem;
     --text-sm: 0.875rem;
     --text-sm--line-height: calc(1.25 / 0.875);
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --tracking-tight: -0.025em;
-    --radius-xs: 0.125rem;
-    --radius-sm: 0.25rem;
+    --tracking-wide: 0.025em;
     --radius-md: 0.375rem;
     --radius-lg: 0.5rem;
     --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
-    --radius-3xl: 1.5rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
     --color-brand: #28cb8b;
     --color-accent: #2194f3;
     --color-surface: #ffffff;
+    --color-bg: #f5f7fa;
     --color-border: #d9dbe1;
-    --color-muted: #717171;
+    --color-text: #18191f;
   }
 }
 @layer base {
@@ -229,9 +227,6 @@
   .mb-16 {
     margin-bottom: calc(var(--spacing) * 16);
   }
-  .ml-2 {
-    margin-left: calc(var(--spacing) * 2);
-  }
   .flex {
     display: flex;
   }
@@ -363,128 +358,189 @@
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
   }
-  .text-muted {
-    color: var(--color-muted);
-  }
 }
 *, *::before, *::after {
   box-sizing: border-box;
 }
-body, h1, h2, h3, h4, p, figure, blockquote, dl, dd {
+html {
+  min-width: 320px;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd, ul, ol {
   margin: 0;
   padding: 0;
 }
 ul[class], ol[class] {
   list-style: none;
 }
-img, picture {
-  max-width: 100%;
-  display: block;
+body {
+  min-height: 100vh;
 }
-input, button, textarea, select {
+img, picture, svg, video, canvas, iframe {
+  display: block;
+  max-width: 100%;
+}
+img {
+  height: auto;
+}
+button, input, textarea, select {
   font: inherit;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: inherit;
+  text-decoration: none;
 }
 html {
   scroll-behavior: smooth;
 }
 body {
-  background-color: var(--color-app-bg);
-  color: var(--color-text-primary);
-  font-family: var(--ff-primary), sans-serif;
-  font-size: var(--fs-body-lg);
-  font-weight: var(--fw-regular);
-  line-height: var(--lh-body-lg);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-body);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
+main {
+  overflow: hidden;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-tight);
+}
 h1 {
-  font-size: var(--fs-display);
-  font-weight: var(--fw-semibold);
-  line-height: var(--lh-display);
-  color: var(--color-text-primary);
+  font-size: var(--text-h1);
+  line-height: var(--leading-display);
 }
 h2 {
-  font-size: var(--fs-h1);
-  font-weight: var(--fw-semibold);
-  line-height: var(--lh-h1);
-  color: var(--color-text-primary);
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
 }
 h3 {
-  font-size: var(--fs-h2);
-  font-weight: var(--fw-bold);
-  line-height: var(--lh-h2);
-  color: var(--color-text-primary);
+  font-size: var(--text-h3);
+  line-height: var(--leading-title);
 }
 h4 {
-  font-size: var(--fs-h3);
-  font-weight: var(--fw-semibold);
-  line-height: var(--lh-h3);
-  color: var(--color-text-primary);
+  font-size: var(--text-h4);
+  line-height: var(--leading-title);
 }
 p {
-  font-size: var(--fs-body-md);
-  font-weight: var(--fw-regular);
-  line-height: var(--lh-body-md);
-  color: var(--color-text-secondary);
+  color: var(--color-text-muted);
 }
-a {
-  text-decoration: none;
-  color: var(--color-link);
-  transition: color 0.2s ease;
+strong {
+  font-weight: var(--font-weight-bold);
 }
-a:hover {
-  color: var(--color-link-hover);
+::selection {
+  background: var(--color-accent);
+  color: var(--color-text);
 }
-:root {
-  --color-brand-green-50: #e8f5e9;
-  --color-brand-green-100: #c8e6c9;
-  --color-brand-green-500: #28cb8b;
-  --color-brand-green-700: #43a046;
-  --color-brand-green-800: #388e3b;
-  --color-brand-blue-500: #2194f3;
-  --color-brand-blue-600: #0671e0;
-  --color-warm-neutral-0: #ffffff;
-  --color-warm-neutral-25: #f5f7fa;
-  --color-warm-neutral-100: #d9dbe1;
-  --color-warm-neutral-300: #abbed1;
-  --color-warm-neutral-500: #717171;
-  --color-warm-neutral-700: #4d4d4d;
-  --color-warm-neutral-800: #263238;
-  --color-warm-neutral-900: #18191f;
-  --color-harmony-red-300: #e53835;
-  --color-harmony-gold-300: #fbc02d;
-  --color-harmony-green-300: #2e7d31;
-  --color-app-bg: var(--color-warm-neutral-25);
-  --color-section-bg: var(--color-warm-neutral-25);
-  --color-surface: var(--color-warm-neutral-0);
-  --color-surface-muted: var(--color-warm-neutral-100);
-  --color-surface-brand: var(--color-warm-neutral-800);
-  --color-text-primary: var(--color-warm-neutral-900);
-  --color-text-secondary: var(--color-warm-neutral-700);
-  --color-text-muted: var(--color-warm-neutral-500);
-  --color-text-inverse: var(--color-warm-neutral-0);
-  --color-text-brand: var(--color-brand-green-500);
-  --color-link: var(--color-brand-blue-600);
-  --color-link-hover: var(--color-brand-green-700);
-  --color-focus-ring: var(--color-brand-green-100);
-  --color-border-light: var(--color-warm-neutral-100);
-  --color-border-heavy: var(--color-warm-neutral-300);
-  --color-chart-negative: var(--color-harmony-red-300);
-  --color-chart-positive: var(--color-harmony-green-300);
+:focus-visible {
+  outline: 3px solid var(--color-focus-ring);
+  outline-offset: 3px;
+}
+.container, .section-inner, .navbar-inner, .hero-inner, .features-inner, .how-it-works-inner, .stats-inner, .logos-inner, .gallery-inner, .testimonials-inner, .pricing-inner, .faq-inner, .lead-form-inner, .countdown-inner, .footer-inner {
+  width: min(100% - (var(--container-padding) * 2), var(--container-max));
+  margin-inline: auto;
+}
+.section-header {
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+  text-align: center;
+}
+.section-title {
+  color: var(--color-text);
+}
+.section-subtitle {
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--text-body-lg);
+}
+.section-actions {
+  margin-top: var(--space-8);
+}
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: currentColor;
 }
 :root {
-  --radius-xs: 1px;
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f5f7fa;
+  --color-neutral-100: #d9dbe1;
+  --color-neutral-300: #abbed1;
+  --color-neutral-500: #717171;
+  --color-neutral-700: #4d4d4d;
+  --color-neutral-900: #18191f;
+  --color-brand-500: #28cb8b;
+  --color-brand-600: #43a046;
+  --color-accent-500: #2194f3;
+  --color-success-500: #2e7d31;
+  --color-danger-500: #e53835;
+  --color-bg: var(--color-neutral-50);
+  --color-surface: var(--color-neutral-0);
+  --color-surface-muted: var(--color-neutral-100);
+  --color-surface-inverse: #263238;
+  --color-text: var(--color-neutral-900);
+  --color-text-muted: var(--color-neutral-500);
+  --color-text-subtle: var(--color-neutral-300);
+  --color-text-inverse: var(--color-neutral-0);
+  --color-brand: var(--color-brand-500);
+  --color-brand-hover: var(--color-brand-600);
+  --color-accent: var(--color-accent-500);
+  --color-success: var(--color-success-500);
+  --color-danger: var(--color-danger-500);
+  --color-border: var(--color-neutral-300);
+  --color-border-muted: var(--color-neutral-100);
+  --color-link: var(--color-accent);
+  --color-link-hover: var(--color-brand-hover);
+  --color-focus-ring: rgb(200 230 201 / 1);
+  --color-button-primary-bg: var(--color-brand);
+  --color-button-primary-bg-hover: var(--color-brand-hover);
+  --color-button-primary-text: var(--color-text-inverse);
+  --color-button-secondary-bg: var(--color-surface);
+  --color-button-secondary-bg-hover: var(--color-surface-muted);
+  --color-button-secondary-text: var(--color-brand);
+  --color-button-secondary-border: var(--color-brand);
+  --color-card-bg: var(--color-surface);
+  --color-card-border: var(--color-border-muted);
+  --color-card-featured-bg: var(--color-surface-inverse);
+  --color-card-featured-text: var(--color-text-inverse);
+  --color-hero-bg: var(--color-bg);
+  --color-hero-title: var(--color-text);
+  --color-hero-subtitle: var(--color-text-muted);
+  --color-footer-bg: var(--color-surface-inverse);
+  --color-footer-text: var(--color-text-inverse);
+}
+:root {
+  --radius-none: 0;
   --radius-sm: 2px;
   --radius-md: 3px;
   --radius-lg: 4px;
   --radius-xl: 5px;
   --radius-2xl: 10px;
   --radius-full: 9999px;
-  --shadow-level-1: 0px 2px 4px rgba(171, 190, 209, 0.6);
-  --shadow-level-2: 0px 4px 8px rgba(171, 190, 209, 0.4);
-  --shadow-level-3: 0px 6px 12px rgba(171, 190, 209, 0.3);
-  --shadow-level-4: 0px 8px 16px rgba(171, 190, 209, 0.4);
-  --shadow-level-5: 0px 16px 32px rgba(171, 190, 209, 0.3);
+  --radius-button: var(--radius-xl);
+  --radius-card: var(--radius-2xl);
+  --radius-field: var(--radius-lg);
+  --radius-media: var(--radius-2xl);
+  --shadow-soft: 0 2px 4px rgba(171, 190, 209, 0.6);
+  --shadow-card: 0 4px 8px rgba(171, 190, 209, 0.4);
+  --shadow-card-strong: 0 8px 16px rgba(171, 190, 209, 0.4);
+  --shadow-button: 0 6px 12px rgba(171, 190, 209, 0.3);
+  --shadow-media: 0 16px 32px rgba(171, 190, 209, 0.3);
 }
 @font-face {
   font-family: 'Inter';
@@ -494,697 +550,707 @@ a:hover {
   font-display: swap;
 }
 :root {
-  --ff-primary: 'Inter', sans-serif;
-  --fw-regular: 400;
-  --fw-medium: 500;
-  --fw-semibold: 600;
-  --fw-bold: 700;
-  --fs-display: 64px;
-  --fs-h1: 36px;
-  --fs-h2: 28px;
-  --fs-h3: 20px;
-  --fs-body-lg: 18px;
-  --fs-body-md: 16px;
-  --fs-body-sm: 14px;
-  --fs-body-xs: 12px;
-  --lh-display: 76px;
-  --lh-h1: 44px;
-  --lh-h2: 36px;
-  --lh-h3: 28px;
-  --lh-body-lg: 28px;
-  --lh-body-md: 24px;
-  --lh-body-sm: 20px;
-  --lh-body-xs: 16px;
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: var(--font-sans);
+  --font-body: var(--font-sans);
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --text-display: clamp(48px, 5vw, 76px);
+  --text-h1: clamp(42px, 4.4vw, 64px);
+  --text-h2: clamp(32px, 3vw, 48px);
+  --text-h3: clamp(24px, 2vw, 32px);
+  --text-h4: 20px;
+  --text-body-lg: 18px;
+  --text-body: 16px;
+  --text-body-sm: 14px;
+  --text-body-xs: 12px;
+  --text-button: 16px;
+  --text-nav: 14px;
+  --leading-display: 1.08;
+  --leading-heading: 1.16;
+  --leading-title: 1.24;
+  --leading-body: 1.5;
+  --leading-compact: 1.32;
+  --tracking-tight: -0.03em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
 }
 :root {
-  --space-2: 2px;
-  --space-4: 4px;
-  --space-5: 5px;
-  --space-8: 8px;
-  --space-10: 10px;
-  --space-11: 11px;
-  --space-14: 14px;
-  --space-16: 16px;
-  --space-20: 20px;
-  --space-21: 21px;
-  --space-22: 22px;
-  --space-24: 24px;
-  --space-27: 27px;
-  --space-32: 32px;
-  --space-33: 33px;
-  --space-44: 44px;
-  --space-48: 48px;
-  --space-50: 50px;
-  --space-54: 54px;
-  --space-63: 63px;
-  --space-64: 64px;
-  --space-66: 66px;
-  --space-72: 72px;
-  --space-87: 87px;
-  --space-96: 96px;
-  --space-100: 100px;
-  --space-104: 104px;
-  --space-114: 114px;
-  --space-125: 125px;
-  --space-144: 144px;
-  --space-165: 165px;
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+  --container-max: 1200px;
+  --container-narrow: 960px;
+  --container-padding: clamp(20px, 5vw, 56px);
+  --section-padding-y: clamp(72px, 8vw, 120px);
+  --grid-gap: clamp(20px, 3vw, 40px);
 }
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-8);
-  padding: var(--space-14) var(--space-32);
-  border-radius: var(--radius-xl);
-  font-family: var(--ff-primary), sans-serif;
-  font-size: var(--fs-body-md);
-  font-weight: var(--fw-medium);
-  line-height: 1;
-  cursor: pointer;
+  gap: var(--space-2);
+  min-height: 3rem;
+  padding: 0 var(--space-6);
   border: 1px solid transparent;
-  text-decoration: none;
-  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+  border-radius: var(--radius-button);
+  font-size: var(--text-button);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1;
   white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
 }
-.btn:active {
-  transform: scale(0.98);
+.btn:hover {
+  transform: translateY(-1px);
 }
 .btn-primary {
-  background-color: var(--color-text-brand);
-  color: var(--color-text-inverse);
-  border-color: var(--color-text-brand);
+  background: var(--color-button-primary-bg);
+  color: var(--color-button-primary-text);
+  box-shadow: var(--shadow-button);
 }
 .btn-primary:hover {
-  background-color: var(--color-link-hover);
-  border-color: var(--color-link-hover);
-  color: var(--color-text-inverse);
+  background: var(--color-button-primary-bg-hover);
 }
 .btn-secondary {
-  background-color: transparent;
-  color: var(--color-text-brand);
-  border-color: var(--color-text-brand);
+  background: var(--color-button-secondary-bg);
+  color: var(--color-button-secondary-text);
+  border-color: var(--color-button-secondary-border);
 }
 .btn-secondary:hover {
-  background-color: var(--color-focus-ring);
-  color: var(--color-text-brand);
+  background: var(--color-button-secondary-bg-hover);
 }
-.btn-text {
-  background-color: transparent;
-  color: var(--color-text-brand);
+.btn-ghost {
+  min-height: auto;
+  padding: 0;
   border-color: transparent;
-  padding-left: 0;
-  padding-right: 0;
+  background: transparent;
+  color: var(--color-link);
+  box-shadow: none;
 }
-.btn-text:hover {
+.btn-ghost:hover {
   color: var(--color-link-hover);
+  transform: none;
+}
+.btn-sm {
+  min-height: 2.375rem;
+  padding-inline: var(--space-4);
+  font-size: var(--text-body-sm);
+}
+.btn-lg {
+  min-height: 3.625rem;
+  padding-inline: var(--space-8);
 }
 .badge {
   display: inline-flex;
   align-items: center;
-  padding: var(--space-4) var(--space-10);
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: 1.75rem;
+  padding: 0 var(--space-3);
   border-radius: var(--radius-full);
-  font-size: var(--fs-body-xs);
-  font-weight: var(--fw-semibold);
+  font-size: var(--text-body-xs);
+  font-weight: var(--font-weight-semibold);
   line-height: 1;
   white-space: nowrap;
+  background: var(--color-surface-muted);
+  color: var(--color-text-muted);
 }
-.badge-default {
-  background-color: var(--color-surface-muted);
-  color: var(--color-text-secondary);
+.badge-default,.badge-muted {
+  background: var(--color-surface-muted);
+  color: var(--color-text-muted);
 }
-.badge-brand {
-  background-color: var(--color-brand-green-50);
-  color: var(--color-brand-green-700);
+.badge-primary {
+  background: var(--color-brand);
+  color: var(--color-text-inverse);
+}
+.badge-secondary {
+  background: var(--color-accent);
+  color: var(--color-text);
 }
 .badge-success {
-  background-color: var(--color-brand-green-50);
-  color: var(--color-harmony-green-300);
+  background: rgb(22 163 74 / .12);
+  color: var(--color-success);
 }
-.badge-warning {
-  background-color: #fff8e1;
-  color: var(--color-harmony-gold-300);
-}
-.badge-error {
-  background-color: #fdecea;
-  color: var(--color-harmony-red-300);
+.badge-danger {
+  background: rgb(220 38 38 / .12);
+  color: var(--color-danger);
 }
 .navbar {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 100;
-  background-color: var(--color-surface);
-  border-bottom: 1px solid var(--color-border-light);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-border-muted);
 }
-.navbar__inner {
+.navbar-inner {
+  min-height: 4.5rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-32);
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: var(--space-16) var(--space-32);
+  gap: var(--space-8);
 }
-.navbar__logo {
+.navbar-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text);
+  font-weight: var(--font-weight-bold);
+}
+.navbar-logo img {
+  width: auto;
+  max-height: 2.25rem;
+}
+.navbar-nav,.navbar-list {
   display: flex;
   align-items: center;
-  flex-shrink: 0;
+  gap: var(--space-6);
 }
-.navbar__logo img {
-  height: 32px;
-  width: auto;
-}
-.navbar__list {
-  display: flex;
-  list-style: none;
+.navbar-list {
   padding: 0;
-  margin: 0;
-  gap: var(--space-4);
+  list-style: none;
 }
 .nav-item {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: var(--space-8);
+  gap: var(--space-2);
 }
-.nav-item a {
-  display: flex;
+.nav-item a,.navbar-link {
+  color: var(--color-text);
+  font-size: var(--text-nav);
+  font-weight: var(--font-weight-medium);
+  transition: color .18s ease;
+}
+.nav-item a:hover,.navbar-link:hover {
+  color: var(--color-link-hover);
+}
+.navbar-cta {
+  display: inline-flex;
   align-items: center;
-  gap: var(--space-8);
-  padding: var(--space-8) var(--space-10);
-  border-radius: var(--radius-lg);
-  font-size: var(--fs-body-md);
-  font-weight: var(--fw-medium);
-  color: var(--color-text-secondary);
-  transition: color 0.2s ease, background-color 0.2s ease;
+  gap: var(--space-4);
 }
-.nav-item a:hover {
-  color: var(--color-text-primary);
-  background-color: var(--color-app-bg);
-}
-.navbar__cta {
-  flex-shrink: 0;
-}
-.navbar__burger {
+.navbar-burger {
   display: none;
-  flex-direction: column;
-  justify-content: center;
-  gap: var(--space-5);
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: var(--space-8);
-  border-radius: var(--radius-md);
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: var(--radius-button);
+  background: var(--color-surface-muted);
+  color: var(--color-text);
 }
-.navbar__burger span {
+.navbar-burger span {
   display: block;
-  width: 22px;
+  width: 1.25rem;
   height: 2px;
-  background-color: var(--color-text-primary);
-  border-radius: 2px;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  border-radius: var(--radius-full);
+  background: currentColor;
 }
-.navbar__burger[aria-expanded="true"] span:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-.navbar__burger[aria-expanded="true"] span:nth-child(2) {
-  opacity: 0;
-}
-.navbar__burger[aria-expanded="true"] span:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
-}
-@media (max-width: 768px) {
-  .navbar__nav {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    background-color: var(--color-surface);
-    border-bottom: 1px solid var(--color-border-light);
-    padding: var(--space-16) var(--space-32);
+@media (max-width:900px) {
+  .navbar-burger {
+    display: inline-flex;
   }
-  .navbar__burger[aria-expanded="true"] + .navbar__cta + .navbar__nav, .navbar[data-open] .navbar__nav {
+  .navbar-nav {
+    display: none;
+  }
+  .navbar[data-open] .navbar-nav {
     display: block;
+    position: absolute;
+    left: var(--container-padding);
+    right: var(--container-padding);
+    top: 100%;
+    padding: var(--space-6);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-card);
   }
-  .navbar__list {
+  .navbar[data-open] .navbar-list {
     flex-direction: column;
-  }
-  .navbar__burger {
-    display: flex;
-  }
-  .navbar__cta {
-    display: none;
+    align-items: flex-start;
   }
 }
-.feature-card {
-  display: flex;
-  flex-direction: column;
-  padding: var(--space-32);
-  background-color: var(--color-surface);
-  border-radius: var(--radius-2xl);
-  box-shadow: var(--shadow-level-1);
+.card,.feature-card,.stat-card,.testimonial-card,.pricing-card,.team-card,.bonus-item {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
 }
-.feature-card .icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 48px;
-  height: 48px;
-  background-color: var(--color-focus-ring);
+.feature-card,.stat-card,.testimonial-card,.pricing-card,.team-card,.bonus-item {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-8);
+}
+.feature-icon,.card-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
   border-radius: var(--radius-lg);
-  margin-bottom: var(--space-20);
-  flex-shrink: 0;
+  background: var(--color-surface-muted);
+  color: var(--color-brand);
 }
-.feature-card .icon svg {
-  width: 24px;
-  height: 24px;
-  fill: var(--color-text-brand);
+.feature-title,.testimonial-name,.pricing-title,.team-name,.bonus-title {
+  color: var(--color-text);
 }
-.feature-card h3 {
-  margin-bottom: var(--space-8);
+.feature-text,.feature-list,.testimonial-position,.testimonial-company,.pricing-period,.pricing-note,.pricing-features,.team-role,.bonus-description {
+  color: var(--color-text-muted);
 }
-.testimonial-card {
-  display: flex;
-  flex-direction: column;
-  padding: var(--space-32);
-  background-color: var(--color-surface);
-  border-radius: var(--radius-2xl);
-  box-shadow: var(--shadow-level-2);
+.feature-list,.pricing-features,.team-social {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  list-style: none;
 }
-.testimonial-card blockquote {
-  flex: 1;
-  margin-bottom: var(--space-24);
+.stat-card {
+  place-items: center;
+  text-align: center;
 }
-.testimonial-card blockquote p {
-  font-size: var(--fs-body-lg);
-  font-style: italic;
-  color: var(--color-text-primary);
-  line-height: var(--lh-body-lg);
+.stat-value {
+  display: block;
+  color: var(--color-brand);
+  font-size: clamp(2rem,5vw,4rem);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
 }
-.testimonial-card__author {
+.stat-label,.stat-sublabel {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-sm);
+}
+.testimonial-card.is-featured,.pricing-card.is-featured {
+  background: var(--color-card-featured-bg);
+  color: var(--color-card-featured-text);
+  border-color: var(--color-card-featured-bg);
+  box-shadow: var(--shadow-card-strong);
+}
+.testimonial-quote,.testimonial-quote p {
+  color: inherit;
+}
+.testimonial-author,.bonus-header {
   display: flex;
   align-items: center;
-  gap: var(--space-16);
+  justify-content: space-between;
+  gap: var(--space-4);
 }
-.testimonial-card__author img {
-  width: 48px;
-  height: 48px;
+.testimonial-avatar img,.team-avatar img {
+  width: 4rem;
+  height: 4rem;
   border-radius: var(--radius-full);
   object-fit: cover;
-  flex-shrink: 0;
 }
-.testimonial-card__meta h4 {
-  font-size: var(--fs-body-md);
-  font-weight: var(--fw-semibold);
-  color: var(--color-text-primary);
+.testimonial-meta,.pricing-price,.team-info,.bonus-content {
+  display: grid;
+  gap: var(--space-1);
 }
-.testimonial-card__position {
-  font-size: var(--fs-body-sm);
-  color: var(--color-text-muted);
+.bonus-number,.bonus-value {
+  color: var(--color-brand);
+  font-weight: var(--font-weight-bold);
 }
 .pricing-card {
   display: flex;
   flex-direction: column;
-  padding: var(--space-32);
-  background-color: var(--color-app-bg);
-  border-radius: var(--radius-2xl);
-  border: 1px solid var(--color-border-light);
-  transition: box-shadow 0.2s ease;
 }
-.pricing-card:hover {
-  box-shadow: var(--shadow-level-3);
-}
-.pricing-card--featured {
-  background-color: var(--color-surface-brand);
-  border-color: transparent;
-  box-shadow: var(--shadow-level-4);
-}
-.pricing-card--featured h3, .pricing-card--featured .pricing-card__amount {
-  color: var(--color-text-inverse);
-}
-.pricing-card__header {
+.pricing-header-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: var(--space-20);
+  gap: var(--space-3);
 }
-.pricing-card__price {
-  margin-bottom: var(--space-24);
+.pricing-amount {
+  color: var(--color-brand);
+  font-size: clamp(2.25rem,4vw,3.5rem);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
 }
-.pricing-card__amount {
-  font-size: var(--fs-h1);
-  font-weight: var(--fw-bold);
-  color: var(--color-text-primary);
-  line-height: 1.1;
+.pricing-card.is-featured .pricing-amount {
+  color: inherit;
 }
-.pricing-card__period {
-  font-size: var(--fs-body-sm);
-  color: var(--color-text-muted);
-  margin-left: var(--space-4);
+.pricing-action {
+  margin-top: auto;
 }
-.pricing-card--featured .pricing-card__period {
-  color: var(--color-warm-neutral-300);
-}
-.pricing-card__features {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 var(--space-32);
-  flex: 1;
-}
-.pricing-card__features li {
-  padding: var(--space-10) 0;
-  font-size: var(--fs-body-md);
-  color: var(--color-text-secondary);
-  border-bottom: 1px solid var(--color-border-light);
-}
-.pricing-card--featured .pricing-card__features li {
-  color: var(--color-warm-neutral-300);
-  border-color: rgba(255, 255, 255, 0.1);
-}
-.pricing-card__action .btn {
+.pricing-action .btn {
   width: 100%;
 }
-.team-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: var(--space-16);
+.feature-eyebrow {
+  color: var(--color-brand);
+  font-size: var(--text-body-xs);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
 }
-.team-card img {
-  width: 96px;
-  height: 96px;
-  border-radius: var(--radius-full);
-  object-fit: cover;
+.feature-link {
+  margin-top: var(--space-2);
 }
-.team-card__role {
-  font-size: var(--fs-body-sm);
-  color: var(--color-text-muted);
-  display: block;
-  margin-top: var(--space-4);
+.feature-link a {
+  color: var(--color-link);
+  font-weight: var(--font-weight-semibold);
 }
-.team-card__social {
-  list-style: none;
-  padding: 0;
-  margin: var(--space-8) 0 0;
-  display: flex;
-  justify-content: center;
-  gap: var(--space-10);
+.feature-link a:hover {
+  color: var(--color-link-hover);
+}
+.testimonial-rating,.rating {
+  color: var(--color-accent);
+  font-size: var(--text-body-sm);
+  letter-spacing: .08em;
+}
+.form,.lead-form-form,.subscribe-form {
+  display: grid;
+  gap: var(--space-4);
 }
 .form-field {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-8);
+  display: grid;
+  gap: var(--space-2);
 }
 .form-field label {
-  font-size: var(--fs-body-sm);
-  font-weight: var(--fw-medium);
-  color: var(--color-text-primary);
+  color: var(--color-text);
+  font-size: var(--text-body-sm);
+  font-weight: var(--font-weight-medium);
 }
-.input {
+.input,.form-field :is(input,textarea,select) {
   width: 100%;
-  padding: var(--space-11) var(--space-16);
-  border: 1px solid var(--color-border-light);
-  border-radius: var(--radius-xl);
-  background-color: var(--color-surface);
-  font-family: var(--ff-primary), sans-serif;
-  font-size: var(--fs-body-md);
-  color: var(--color-text-primary);
+  min-height: 3.375rem;
+  padding: 0 var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-field);
+  background: var(--color-surface);
+  color: var(--color-text);
   outline: none;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color .18s ease,box-shadow .18s ease;
+}
+textarea.input,.form-field textarea {
+  min-height: 9rem;
+  padding-block: var(--space-4);
   resize: vertical;
 }
-.input:focus {
-  border-color: var(--color-text-brand);
-  box-shadow: 0 0 0 3px var(--color-focus-ring);
+.input:focus,.form-field :is(input,textarea,select):focus {
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 4px var(--color-focus-ring);
 }
-.input::placeholder {
-  color: var(--color-text-muted);
+.form-field-error {
+  min-height: 1.125rem;
+  color: var(--color-danger);
+  font-size: var(--text-body-xs);
 }
-.form-field__error {
-  font-size: var(--fs-body-xs);
-  color: var(--color-chart-negative);
-  min-height: 16px;
-  line-height: var(--lh-body-xs);
+.lead-form-fields,.form-grid {
+  display: grid;
+  gap: var(--space-4);
+}
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: var(--space-4);
+}
+@media (max-width:700px) {
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+.accordion,.faq-list {
+  display: grid;
+  gap: var(--space-4);
 }
 .accordion-item {
-  border-bottom: 1px solid var(--color-border-light);
-}
-.accordion-item__trigger {
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: var(--space-16);
-  padding: var(--space-20) 0;
-  background: none;
-  border: none;
-  font-family: var(--ff-primary), sans-serif;
-  font-size: var(--fs-body-lg);
-  font-weight: var(--fw-semibold);
-  color: var(--color-text-primary);
-  cursor: pointer;
-  text-align: left;
-  transition: color 0.2s ease;
-}
-.accordion-item__trigger:hover {
-  color: var(--color-text-brand);
-}
-.accordion-item__icon {
-  width: 20px;
-  height: 20px;
-  flex-shrink: 0;
-  position: relative;
-}
-.accordion-item__icon::before, .accordion-item__icon::after {
-  content: '';
-  position: absolute;
-  background-color: var(--color-text-brand);
-  border-radius: 2px;
-  transition: transform 0.25s ease;
-}
-.accordion-item__icon::before {
-  width: 2px;
-  height: 12px;
-  top: 4px;
-  left: 9px;
-}
-.accordion-item__icon::after {
-  width: 12px;
-  height: 2px;
-  top: 9px;
-  left: 4px;
-}
-.accordion-item__trigger[aria-expanded="true"] .accordion-item__icon::before {
-  transform: rotate(90deg);
-}
-.accordion-item__body {
-  padding-bottom: var(--space-20);
-}
-.accordion-item__body p {
-  color: var(--color-text-secondary);
-}
-.hero {
-  background-color: var(--color-app-bg);
-}
-.hero__media img {
-  width: 100%;
-  border-radius: var(--radius-2xl);
-  box-shadow: var(--shadow-level-5);
-}
-.hero__media .hero__video, .hero__media .video-embed {
-  position: relative;
-  padding-bottom: 56.25%;
-  height: 0;
-  border-radius: var(--radius-2xl);
+  border: 1px solid var(--color-border-muted);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
   overflow: hidden;
 }
-.hero__video iframe, .hero__media .video-embed iframe {
-  position: absolute;
-  inset: 0;
+.accordion-trigger {
   width: 100%;
-  height: 100%;
-  border: none;
+  min-height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--space-6);
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  font-weight: var(--font-weight-semibold);
+  text-align: left;
 }
-.logos {
-  background-color: var(--color-surface);
+.accordion-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: 0 0 1.25rem;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-muted);
 }
-.logos__inner h3 {
-  font-weight: var(--fw-regular);
+.accordion-body {
+  padding: 0 var(--space-6) var(--space-6);
   color: var(--color-text-muted);
 }
-.logos__item img {
-  height: 32px;
-  width: auto;
-  opacity: 0.5;
-  filter: grayscale(1);
-  transition: opacity 0.2s ease, filter 0.2s ease;
+.section, section {
+  position: relative;
 }
-.logos__item img:hover {
-  opacity: 0.8;
-  filter: grayscale(0.3);
+.hero {
+  min-height: 42rem;
+  background: var(--color-hero-bg);
+  color: var(--color-text);
+  overflow: hidden;
 }
-.features {
-  background-color: var(--color-app-bg);
+.hero-content {
+  position: relative;
+  z-index: 1;
 }
-.how-it-works {
-  background-color: var(--color-surface);
+.hero-eyebrow, .section-eyebrow {
+  margin-bottom: var(--space-4);
+  color: var(--color-brand);
+  font-size: var(--text-body-xs);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
 }
-.how-it-works__number {
-  width: 40px;
-  height: 40px;
+.hero-title {
+  color: var(--color-hero-title);
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
+}
+.hero-subtitle {
+  color: var(--color-hero-subtitle);
+  font-size: var(--text-body-lg);
+}
+.hero-social-proof {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-sm);
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-2);
+}
+.hero-media {
+  position: relative;
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  box-shadow: var(--shadow-media);
+}
+.hero-media img, .hero-media iframe, .hero-media .video-embed {
+  width: 100%;
+}
+.features, .how-it-works, .stats, .logos, .gallery, .testimonials, .pricing, .faq, .lead-form, .bonuses, .guarantee, .fit-qualifier, .instructor-profiles {
+  background: var(--color-bg);
+}
+.features-grid, .stats-grid, .testimonials-grid, .pricing-grid, .gallery-grid, .bonuses-list, .fit-qualifier-grid, .instructor-profiles-grid {
+  display: grid;
+  gap: var(--grid-gap);
+}
+.features-grid, .pricing-grid, .how-it-works-steps, .fit-qualifier-grid, .instructor-profiles-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.testimonials-grid, .bonuses-list, .guarantee-inner {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.stats-grid, .logos-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--grid-gap);
+}
+.how-it-works-steps {
+  display: grid;
+  gap: var(--grid-gap);
+  padding: 0;
+  list-style: none;
+}
+.how-it-works-step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+.how-it-works-number {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 2.75rem;
   border-radius: var(--radius-full);
-  background-color: var(--color-text-brand);
+  background: var(--color-brand);
   color: var(--color-text-inverse);
-  font-weight: var(--fw-bold);
-  font-size: var(--fs-body-md);
+  font-weight: var(--font-weight-bold);
 }
-.how-it-works__step-content strong {
-  display: block;
-  font-size: var(--fs-h3);
-  font-weight: var(--fw-semibold);
-  color: var(--color-text-primary);
+.how-it-works-content {
+  display: grid;
+  gap: var(--space-2);
 }
-.testimonials {
-  background-color: var(--color-app-bg);
+.bonuses-inner, .guarantee-inner, .fit-qualifier-inner, .instructor-profiles-inner {
+  display: grid;
+  gap: var(--space-12);
 }
-.pricing-table {
-  background-color: var(--color-surface);
+.guarantee-inner, .fit-qualifier-grid, .instructor-card {
+  display: grid;
+  gap: var(--grid-gap);
+  align-items: center;
 }
-.pricing-table__toggle {
+.fit-qualifier-column, .instructor-card, .guarantee-seal, .guarantee-badge, .bonuses-total {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-8);
+}
+.fit-qualifier-column.is-positive {
+  border-color: var(--color-success);
+}
+.fit-qualifier-column.is-negative {
+  border-color: var(--color-danger);
+}
+.fit-qualifier-list, .instructor-credentials, .footer-links, .footer-social {
+  padding: 0;
+  list-style: none;
+}
+.fit-qualifier-title, .instructor-name {
+  color: var(--color-text);
+}
+.fit-qualifier-item, .instructor-title, .instructor-bio, .guarantee-days, .guarantee-seal-label, .bonuses-total-label {
+  color: var(--color-text-muted);
+}
+.guarantee-content, .instructor-info {
+  display: grid;
+  gap: var(--space-4);
+}
+.guarantee-seal {
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.guarantee-seal-text, .bonuses-total-value {
+  color: var(--color-brand);
+  font-size: var(--text-h3);
+  font-weight: var(--font-weight-bold);
+}
+.bonuses-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.countdown-banner, .footer {
+  background: var(--color-footer-bg);
+  color: var(--color-footer-text);
+}
+.countdown-inner, .countdown-timer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+}
+.countdown-title {
+  color: var(--color-footer-text);
+}
+.countdown-text {
+  color: var(--color-footer-text);
+  opacity: 0.82;
+}
+.footer a, .footer p {
+  color: inherit;
+}
+.footer-inner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: var(--space-12);
+  align-items: start;
+}
+.footer-social, .footer-links {
+  display: flex;
+  gap: var(--space-3);
+}
+@media (max-width: 900px) {
+  .features-grid, .testimonials-grid, .pricing-grid, .how-it-works-steps, .bonuses-list, .guarantee-inner, .fit-qualifier-grid, .instructor-profiles-grid, .footer-inner {
+    grid-template-columns: 1fr;
+  }
+}
+.pricing-toggle {
   display: inline-flex;
-  font-size: var(--fs-body-md);
-  font-weight: var(--fw-medium);
-  color: var(--color-text-secondary);
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  margin-block: var(--space-8);
 }
 .toggle-switch {
   position: relative;
-  width: 48px;
-  height: 26px;
-  background-color: var(--color-surface-muted);
+  width: 3rem;
+  height: 1.6rem;
+  border: 0;
   border-radius: var(--radius-full);
-  border: none;
+  background: var(--color-surface-muted);
   cursor: pointer;
-  transition: background-color 0.2s ease;
+}
+.toggle-switch::before {
+  content: "";
+  position: absolute;
+  top: .2rem;
+  left: .2rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+  transition: transform .18s ease;
 }
 .toggle-switch[aria-checked="true"] {
-  background-color: var(--color-text-brand);
+  background: var(--color-brand);
 }
-.toggle-switch::after {
-  content: '';
-  position: absolute;
-  top: 3px;
-  left: 3px;
-  width: 20px;
-  height: 20px;
-  background-color: var(--color-warm-neutral-0);
-  border-radius: var(--radius-full);
-  transition: transform 0.2s ease;
-  box-shadow: var(--shadow-level-1);
+.toggle-switch[aria-checked="true"]::before {
+  transform: translateX(1.4rem);
 }
-.toggle-switch[aria-checked="true"]::after {
-  transform: translateX(22px);
+.pricing-original {
+  color: var(--color-text-subtle);
+  font-size: var(--text-body-sm);
+  text-decoration: line-through;
 }
-.faq {
-  background-color: var(--color-app-bg);
+.logos-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: .78;
 }
-.lead-form {
-  background-color: var(--color-surface);
-}
-.gallery {
-  background-color: var(--color-app-bg);
-}
-.gallery__slider {
-  position: relative;
+.gallery-item {
   overflow: hidden;
-  border-radius: var(--radius-2xl);
+  border-radius: var(--radius-media);
+  box-shadow: var(--shadow-media);
 }
-.gallery__item img {
+.gallery-item img {
   width: 100%;
-  border-radius: var(--radius-2xl);
+  display: block;
+}
+.instructor-photo img {
+  width: 100%;
+  border-radius: var(--radius-media);
   object-fit: cover;
 }
-.gallery__prev, .gallery__next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background-color: var(--color-surface);
-  border: none;
-  border-radius: var(--radius-full);
-  width: 40px;
-  height: 40px;
-  font-size: 20px;
-  cursor: pointer;
-  box-shadow: var(--shadow-level-2);
-  transition: box-shadow 0.2s ease;
+.footer-brand,.footer-group {
+  display: grid;
+  gap: var(--space-4);
 }
-.gallery__prev {
-  left: var(--space-16);
+.footer-copyright {
+  color: var(--color-footer-text);
+  opacity: .78;
+  font-size: var(--text-body-sm);
 }
-.gallery__next {
-  right: var(--space-16);
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
 }
-.countdown-banner {
-  background-color: var(--color-surface-brand);
-}
-.countdown-banner__text {
-  color: var(--color-text-inverse);
-  font-weight: var(--fw-semibold);
-  font-size: var(--fs-body-lg);
-}
-.countdown-banner__timer > span {
-  color: var(--color-text-inverse);
-  font-size: var(--fs-h2);
-  font-weight: var(--fw-bold);
-  min-width: 48px;
-}
-.countdown-banner__timer em {
-  font-style: normal;
-  font-size: var(--fs-body-xs);
-  font-weight: var(--fw-regular);
-  color: var(--color-warm-neutral-300);
-}
-.footer {
-  background-color: var(--color-surface-brand);
-}
-.footer__brand img {
-  height: 32px;
-  width: auto;
-  filter: brightness(0) invert(1);
-}
-.footer__copyright {
-  font-size: var(--fs-body-sm);
-  color: var(--color-warm-neutral-300);
-  margin: 0;
-}
-.footer__group-title {
-  display: block;
-  font-size: var(--fs-body-sm);
-  font-weight: var(--fw-semibold);
-  color: var(--color-text-inverse);
-}
-.footer__group a {
-  font-size: var(--fs-body-sm);
-  color: var(--color-warm-neutral-300);
-  transition: color 0.2s ease;
-}
-.footer__group a:hover {
-  color: var(--color-text-inverse);
-}
-.footer__social a {
-  width: 40px;
-  height: 40px;
-  border-radius: var(--radius-full);
-  background-color: rgba(255, 255, 255, 0.1);
-  color: var(--color-text-inverse);
-  transition: background-color 0.2s ease;
-}
-.footer__social a:hover {
-  background-color: rgba(255, 255, 255, 0.2);
-}
-.footer__social .icon svg {
-  width: 18px;
-  height: 18px;
-  fill: currentColor;
+.footer-group-title {
+  color: var(--color-footer-text);
+  font-weight: var(--font-weight-semibold);
 }
 @property --tw-font-weight {
   syntax: "*";
@@ -1206,30 +1272,30 @@ a:hover {
         
         
 
-<section class="hero">
-    <div class="hero__inner max-w-7xl mx-auto px-8 grid grid-cols-2 gap-16 items-center py-24">
-        <div class="hero__content flex flex-col gap-6">
-            
+<section class="hero py-24">
+    <div class="hero-inner max-w-7xl mx-auto px-8 grid grid-cols-2 gap-16 items-center">
+        <div class="hero-content flex flex-col gap-6">
+            <div class="hero-eyebrow">
 
 <span class="badge badge-brand">Lifetime ajánlat — csak korlátozott ideig!</span>
 
+</div>
+            
+
+
+
+<h1 class="hero-title">Profi eBook-od megírva és megtervezve 2 perc alatt — anélkül, hogy egyetlen szót le kellene írnod</h1>
+
 
             
 
 
-<h1>Profi eBook-od megírva és megtervezve 2 perc alatt — anélkül, hogy egyetlen szót le kellene írnod</h1>
+<p class="hero-subtitle">Válaszolj néhány kérdésre. A beépített AI (SzóMester™) megírja a vázlatot pontosan a te hangodban — aztán 100+ sablon megtervezi. Írástudás nem kell. Dizájn nem kell. Havi előfizetés nem kell.</p>
 
 
+            <p class="hero-social-proof text-sm">A világ vezető eBook-készítő platformja — 450 000+ szerzőnek segítettünk már</p>
             
-
-<p>Válaszolj néhány kérdésre. A beépített AI (SzóMester™) megírja a vázlatot pontosan a te hangodban — aztán 100+ sablon megtervezi. Írástudás nem kell. Dizájn nem kell. Havi előfizetés nem kell.</p>
-
-
-            
-            <p class="hero__social-proof text-sm text-muted">A világ vezető eBook-készítő platformja — 450 000+ szerzőnek segítettünk már</p>
-            
-            
-            <div class="hero__actions flex gap-4 flex-wrap mt-2">
+            <div class="hero-actions flex gap-4 flex-wrap mt-2">
                 
 
 
@@ -1258,8 +1324,7 @@ a:hover {
             
         </div>
         
-        <div class="hero__media">
-            
+        <div class="hero-media">
             
 
 <div class="video-embed">
@@ -1274,7 +1339,6 @@ a:hover {
 </div>
 
 
-            
         </div>
         
     </div>
@@ -1286,21 +1350,23 @@ a:hover {
         
         
 
-<section class="stats">
-    <div class="stats__inner">
+<section class="stats py-24">
+    <div class="stats-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
+            
+            
+        </div>
         
-        
-        
-        <div class="stats__grid">
+        <div class="stats-grid">
             
             
 
 <div class="stat-card">
-    <span class="stat-card__value">
+    <span class="stat-value">
         450 000+
     </span>
-    <span class="stat-card__label">elégedett szerző</span>
-    <span class="stat-card__sublabel">világszerte</span>
+    <span class="stat-label">elégedett szerző</span>
+    <span class="stat-sublabel">világszerte</span>
 </div>
 
 
@@ -1308,11 +1374,11 @@ a:hover {
             
 
 <div class="stat-card">
-    <span class="stat-card__value">
+    <span class="stat-value">
         1,9M+
     </span>
-    <span class="stat-card__label">kiadott eBook</span>
-    <span class="stat-card__sublabel">platformunkon</span>
+    <span class="stat-label">kiadott eBook</span>
+    <span class="stat-sublabel">platformunkon</span>
 </div>
 
 
@@ -1320,11 +1386,11 @@ a:hover {
             
 
 <div class="stat-card">
-    <span class="stat-card__value">
+    <span class="stat-value">
         83
     </span>
-    <span class="stat-card__label">ország</span>
-    <span class="stat-card__sublabel">ahol használják</span>
+    <span class="stat-label">ország</span>
+    <span class="stat-sublabel">ahol használják</span>
 </div>
 
 
@@ -1332,11 +1398,11 @@ a:hover {
             
 
 <div class="stat-card">
-    <span class="stat-card__value">
+    <span class="stat-value">
         40 000+
     </span>
-    <span class="stat-card__label">tagú közösség</span>
-    <span class="stat-card__sublabel">privát csoportban</span>
+    <span class="stat-label">tagú közösség</span>
+    <span class="stat-sublabel">privát csoportban</span>
 </div>
 
 
@@ -1353,18 +1419,21 @@ a:hover {
         
 
 <section class="logos py-12">
-    <div class="logos__inner max-w-7xl mx-auto px-8 text-center">
-        
-
-
-<h3>Megbíznak bennünk</h3>
-
-
-        
-        
-        <ul class="logos__list flex flex-wrap items-center justify-center gap-12 mt-8 list-none p-0">
+    <div class="logos-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
             
-            <li class="logos__item">
+
+
+
+<h3 class="section-title">Megbíznak bennünk</h3>
+
+
+            
+        </div>
+        
+        <ul class="logos-list flex flex-wrap items-center justify-center gap-12 mt-8 list-none p-0">
+            
+            <li class="logos-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgNDAiIHdpZHRoPSIxMjAiIGhlaWdodD0iNDAiPgogIDxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iNDAiIGZpbGw9Im5vbmUiLz4KICA8cG9seWdvbiBwb2ludHM9IjIwLDMyIDMwLDggNDAsMzIiIGZpbGw9IiMyNjMyMzgiLz4KICA8dGV4dCB4PSI0OCIgeT0iMjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjYzMjM4Ij5BQ01FPC90ZXh0Pgo8L3N2Zz4K"
@@ -1377,7 +1446,7 @@ a:hover {
 
 </li>
             
-            <li class="logos__item">
+            <li class="logos-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzAgNDAiIHdpZHRoPSIxMzAiIGhlaWdodD0iNDAiPgogIDxyZWN0IHdpZHRoPSIxMzAiIGhlaWdodD0iNDAiIGZpbGw9Im5vbmUiLz4KICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjIwIiByPSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjYzMjM4IiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDxsaW5lIHgxPSIyMCIgeTE9IjgiIHgyPSIyMCIgeTI9IjMyIiBzdHJva2U9IiMyNjMyMzgiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGxpbmUgeDE9IjgiIHkxPSIyMCIgeDI9IjMyIiB5Mj0iMjAiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSI0MCIgeT0iMjYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjYzMjM4Ij5HTE9CRVg8L3RleHQ+Cjwvc3ZnPgo="
@@ -1390,7 +1459,7 @@ a:hover {
 
 </li>
             
-            <li class="logos__item">
+            <li class="logos-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzAgNDAiIHdpZHRoPSIxMzAiIGhlaWdodD0iNDAiPgogIDxyZWN0IHdpZHRoPSIxMzAiIGhlaWdodD0iNDAiIGZpbGw9Im5vbmUiLz4KICA8cmVjdCB4PSI4IiB5PSIxMCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMjYzMjM4IiByeD0iMyIvPgogIDx0ZXh0IHg9IjgiIHk9IjI0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiPklOPC90ZXh0PgogIDx0ZXh0IHg9IjM2IiB5PSIyNiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyNjMyMzgiPklOSVRFQ0g8L3RleHQ+Cjwvc3ZnPgo="
@@ -1403,7 +1472,7 @@ a:hover {
 
 </li>
             
-            <li class="logos__item">
+            <li class="logos-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgNDAiIHdpZHRoPSIxNTAiIGhlaWdodD0iNDAiPgogIDxyZWN0IHdpZHRoPSIxNTAiIGhlaWdodD0iNDAiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMTAsMjIgUTIwLDggMzAsMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8bGluZSB4MT0iMjAiIHkxPSIyMiIgeDI9IjIwIiB5Mj0iMzIiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iNDAiIHk9IjI2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzI2MzIzOCI+VU1CUkVMTEE8L3RleHQ+Cjwvc3ZnPgo="
@@ -1427,52 +1496,52 @@ a:hover {
         
         
 
-<section class="fit-qualifier">
-    <div class="fit-qualifier__inner">
-        
-
-
-<h2>Két dolog akadályoz meg szinte mindenkit abban, hogy eBook-ot készítsen.</h2>
-
-
-        
-
-<p>Megoldjuk mindkettőt.</p>
-
-
-        <div class="fit-qualifier__grid">
+<section class="fit-qualifier py-24">
+    <div class="fit-qualifier-inner section-inner">
+        <div class="section-header">
             
-            <div class="fit-qualifier__col fit-qualifier__col--yes">
-                
-                <h3 class="fit-qualifier__col-title">Neked való, ha...</h3>
-                
-                <ul class="fit-qualifier__list">
+
+
+
+<h2 class="section-title">Két dolog akadályoz meg szinte mindenkit abban, hogy eBook-ot készítsen.</h2>
+
+
+            
+
+
+<p class="section-subtitle">Megoldjuk mindkettőt.</p>
+
+
+        </div>
+        <div class="fit-qualifier-grid">
+            
+            <div class="fit-qualifier-column is-positive">
+                <h3 class="fit-qualifier-title">Neked való, ha...</h3>
+                <ul class="fit-qualifier-list">
                     
-                    <li class="fit-qualifier__item">Van tudásod amit meg akarsz osztani, de nem tudod hogyan kezdj neki</li>
+                    <li class="fit-qualifier-item">Van tudásod amit meg akarsz osztani, de nem tudod hogyan kezdj neki</li>
                     
-                    <li class="fit-qualifier__item">Volt már vázlatod, de sosem lett belőle kész könyv</li>
+                    <li class="fit-qualifier-item">Volt már vázlatod, de sosem lett belőle kész könyv</li>
                     
-                    <li class="fit-qualifier__item">Szeretnél lead magnetet, de nincs időd megírni</li>
+                    <li class="fit-qualifier-item">Szeretnél lead magnetet, de nincs időd megírni</li>
                     
-                    <li class="fit-qualifier__item">Coach, tanácsadó vagy szakértő vagy aki passzív bevételt akar</li>
+                    <li class="fit-qualifier-item">Coach, tanácsadó vagy szakértő vagy aki passzív bevételt akar</li>
                     
-                    <li class="fit-qualifier__item">Egyszer akarsz fizetni és örökre használni</li>
+                    <li class="fit-qualifier-item">Egyszer akarsz fizetni és örökre használni</li>
                     
                 </ul>
             </div>
             
             
-            <div class="fit-qualifier__col fit-qualifier__col--no">
-                
-                <h3 class="fit-qualifier__col-title">Nem neked való, ha...</h3>
-                
-                <ul class="fit-qualifier__list">
+            <div class="fit-qualifier-column is-negative">
+                <h3 class="fit-qualifier-title">Nem neked való, ha...</h3>
+                <ul class="fit-qualifier-list">
                     
-                    <li class="fit-qualifier__item">Kész bestsellert vársz azonnali Amazon-sikerrel</li>
+                    <li class="fit-qualifier-item">Kész bestsellert vársz azonnali Amazon-sikerrel</li>
                     
-                    <li class="fit-qualifier__item">Nem vagy hajlandó 10 percet szánni a beállításra</li>
+                    <li class="fit-qualifier-item">Nem vagy hajlandó 10 percet szánni a beállításra</li>
                     
-                    <li class="fit-qualifier__item">Teljesen egyedi, manuálisan szerkesztett dizájnt keresel</li>
+                    <li class="fit-qualifier-item">Teljesen egyedi, manuálisan szerkesztett dizájnt keresel</li>
                     
                 </ul>
             </div>
@@ -1488,56 +1557,60 @@ a:hover {
         
 
 <section class="features py-24">
-    <div class="features__inner max-w-7xl mx-auto px-8">
-        <div class="text-center mb-16">
-            
+    <div class="features-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-16">
+            <div class="section-eyebrow">
 
 <span class="badge badge-default">Minden egyben</span>
 
+</div>
+            
+
+
+
+<h2 class="section-title">Minden amit egy profi eBook-hoz kell — egyetlen platformon</h2>
+
 
             
 
 
-<h2>Minden amit egy profi eBook-hoz kell — egyetlen platformon</h2>
-
-
-            
-
-<p>Beállítás nélkül, azonnal.</p>
+<p class="section-subtitle">Beállítás nélkül, azonnal.</p>
 
 
         </div>
         
-        <div class="features__grid grid grid-cols-3 gap-8">
+        <div class="features-grid grid grid-cols-3 gap-8">
             
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">AI szövegírás</span>
+</div>
+    <span class="feature-eyebrow">AI szövegírás</span>
     
 
 
-<h3>SzóMester™ AI — a te hangodban ír</h3>
+
+<h3 class="feature-title">SzóMester™ AI — a te hangodban ír</h3>
 
 
     
 
-<p>Válaszolj néhány kérdésre, és az AI megírja a teljes fejezetet pontosan úgy, ahogy te fogalmaznád.</p>
+
+<p class="feature-text">Válaszolj néhány kérdésre, és az AI megírja a teljes fejezetet pontosan úgy, ahogy te fogalmaznád.</p>
 
 
     
-    
+    <div class="feature-link">
 
 <a href="#">Tudj meg többet →</a>
 
-
+</div>
 </div>
 
 
@@ -1545,23 +1618,25 @@ a:hover {
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><rect x='3' y='3' width='18' height='18' rx='2'/><path d='M3 9h18M9 21V9'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">100+ sablon</span>
+</div>
+    <span class="feature-eyebrow">100+ sablon</span>
     
 
 
-<h3>Professzionális sablonok minden témához</h3>
+
+<h3 class="feature-title">Professzionális sablonok minden témához</h3>
 
 
     
 
-<p>Drag-and-drop szerkesztővel személyre szabható, majd egy kattintással PDF, flipbook vagy webes verzióba exportálható.</p>
+
+<p class="feature-text">Drag-and-drop szerkesztővel személyre szabható, majd egy kattintással PDF, flipbook vagy webes verzióba exportálható.</p>
 
 
     
@@ -1573,23 +1648,25 @@ a:hover {
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><path d='M8 12h8M12 8v8'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">Képek milliói</span>
+</div>
+    <span class="feature-eyebrow">Képek milliói</span>
     
 
 
-<h3>Beépített jogdíjmentes képtár</h3>
+
+<h3 class="feature-title">Beépített jogdíjmentes képtár</h3>
 
 
     
 
-<p>Unsplash és Pixabay keresés közvetlenül az appból, saját média könyvtárral — Photoshop nem kell.</p>
+
+<p class="feature-text">Unsplash és Pixabay keresés közvetlenül az appból, saját média könyvtárral — Photoshop nem kell.</p>
 
 
     
@@ -1601,23 +1678,25 @@ a:hover {
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polyline points='23 6 13.5 15.5 8.5 10.5 1 18'/><polyline points='17 6 23 6 23 12'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">Animált flipbook</span>
+</div>
+    <span class="feature-eyebrow">Animált flipbook</span>
     
 
 
-<h3>Interaktív flipbook egy kattintással</h3>
+
+<h3 class="feature-title">Interaktív flipbook egy kattintással</h3>
 
 
     
 
-<p>Változtasd PDF-edet interaktív, mobilbarát flipbookká. Védett letöltés ellen, könnyen megosztható.</p>
+
+<p class="feature-text">Változtasd PDF-edet interaktív, mobilbarát flipbookká. Védett letöltés ellen, könnyen megosztható.</p>
 
 
     
@@ -1629,23 +1708,25 @@ a:hover {
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/><polyline points='14 2 14 8 20 8'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">Import</span>
+</div>
+    <span class="feature-eyebrow">Import</span>
     
 
 
-<h3>Importálj meglévő tartalmakat</h3>
+
+<h3 class="feature-title">Importálj meglévő tartalmakat</h3>
 
 
     
 
-<p>Word, Google Docs, PDF, vagy bármely weboldal URL-je — a KönyvSztar mindenből eBook-ot csinál.</p>
+
+<p class="feature-text">Word, Google Docs, PDF, vagy bármely weboldal URL-je — a KönyvSztar mindenből eBook-ot csinál.</p>
 
 
     
@@ -1657,27 +1738,29 @@ a:hover {
             
 
 <div class="feature-card">
-    
+    <div class="feature-icon">
 
 <span class="icon" aria-hidden="true">
     <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7'/><path d='M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z'/></svg>
 </span>
 
-
-    <span class="feature-card__eyebrow">Élethosszig szerkeszthető</span>
+</div>
+    <span class="feature-eyebrow">Élethosszig szerkeszthető</span>
     
 
 
-<h3>Szerkeszd és publikáld újra bármikor</h3>
+
+<h3 class="feature-title">Szerkeszd és publikáld újra bármikor</h3>
 
 
     
 
-<p>A tartalmad teljesen szerkeszthető marad. Frissíts egy fejezetet, exportáld újra — korlátlan alkalommal, örökre.</p>
+
+<p class="feature-text">A tartalmad teljesen szerkeszthető marad. Frissíts egy fejezetet, exportáld újra — korlátlan alkalommal, örökre.</p>
 
 
     
-    <ul class="feature-card__list">
+    <ul class="feature-list">
         
         <li>Korlátlan PDF projekt</li>
         
@@ -1705,48 +1788,52 @@ a:hover {
         
 
 <section class="how-it-works py-24">
-    <div class="how-it-works__inner max-w-7xl mx-auto px-8 text-center">
-        
-
-
-<h2>4 lépés a kész eBook-ig</h2>
-
-
-        
-
-<p>Az egész folyamat kevesebb mint 2 perc.</p>
-
-
-        
-        <ol class="how-it-works__steps grid grid-cols-3 gap-12 mt-16 list-none p-0">
+    <div class="how-it-works-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
             
-            <li class="how-it-works__step flex gap-5 items-start text-left">
-                <span class="how-it-works__number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">1</span>
-                <div class="how-it-works__step-content">
+
+
+
+<h2 class="section-title">4 lépés a kész eBook-ig</h2>
+
+
+            
+
+
+<p class="section-subtitle">Az egész folyamat kevesebb mint 2 perc.</p>
+
+
+        </div>
+        
+        <ol class="how-it-works-steps grid grid-cols-3 gap-12 mt-16 list-none p-0">
+            
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">1</span>
+                <div class="how-it-works-content">
                     <strong>Válaszolj néhány kérdésre</strong>
                     <p>Add meg a témát, a célközönséget, a hangnemet. Nincs üres lap, nincs prompt engineering. Van már meglévő tartalmad? Importáld Word-ből, Google Docs-ból, PDF-ből vagy URL-ről.</p>
                 </div>
             </li>
             
-            <li class="how-it-works__step flex gap-5 items-start text-left">
-                <span class="how-it-works__number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">2</span>
-                <div class="how-it-works__step-content">
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">2</span>
+                <div class="how-it-works-content">
                     <strong>Hagyd jóvá a vázlatot és a címet</strong>
                     <p>A SzóMester™ a te erősségeid köré szervezi a könyvet, majd az erős cím-formulák alapján javaslatokat ad — mert a cím akár 80%-ban meghatározza a sikerét. Bármit módosíthatsz másodpercek alatt.</p>
                 </div>
             </li>
             
-            <li class="how-it-works__step flex gap-5 items-start text-left">
-                <span class="how-it-works__number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">3</span>
-                <div class="how-it-works__step-content">
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">3</span>
+                <div class="how-it-works-content">
                     <strong>Megkapod a teljes kéziratatot azonnal</strong>
                     <p>Minden fejezet, a te hangodban megírva. Adj hozzá saját sztorikat, generáld újra amit nem szeretsz, szúrj be képeket a beépített könyvtárból.</p>
                 </div>
             </li>
             
-            <li class="how-it-works__step flex gap-5 items-start text-left">
-                <span class="how-it-works__number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">4</span>
-                <div class="how-it-works__step-content">
+            <li class="how-it-works-step flex gap-5 items-start text-left">
+                <span class="how-it-works-number flex items-center justify-center shrink-0 w-11 h-11 rounded-full font-bold" aria-hidden="true">4</span>
+                <div class="how-it-works-content">
                     <strong>Tervezd meg és publikáld egy kattintással</strong>
                     <p>Válassz 100+ profi sablon közül, szabj testre drag-and-drop-pal, majd exportáld PDF-ként, flipbookként vagy ágyazd be a weboldaladba. Értékesítsd, oszd meg, vagy gyűjts vele feliratkozókat.</p>
                 </div>
@@ -1763,18 +1850,23 @@ a:hover {
         
         
 
-<section class="gallery">
-    <div class="gallery__inner">
+<section class="gallery py-24">
+    <div class="gallery-inner max-w-7xl mx-auto px-8">
         
-
-
-<h2>100+ profi sablon — minden témához</h2>
-
-
-        
-        <div class="gallery__grid" data-gallery>
+        <div class="section-header text-center mb-12">
             
-            <div class="gallery__item">
+
+
+
+<h2 class="section-title">100+ profi sablon — minden témához</h2>
+
+
+        </div>
+        
+        
+        <div class="gallery-grid" data-gallery>
+            
+            <div class="gallery-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiMyNjMyMzgiIHJ4PSIxMCIvPgogIDxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjcyMCIgaGVpZ2h0PSI0MCIgZmlsbD0iIzM3NDc0ZiIgcng9IjYiLz4KICA8Y2lyY2xlIGN4PSI2OCIgY3k9IjYwIiByPSI4IiBmaWxsPSIjZTUzODM1Ii8+CiAgPGNpcmNsZSBjeD0iOTIiIGN5PSI2MCIgcj0iOCIgZmlsbD0iI2ZiYzAyZCIvPgogIDxjaXJjbGUgY3g9IjExNiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjMmU3ZDMxIi8+CiAgPHJlY3QgeD0iNDAiIHk9IjEwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzNjAiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iNTYiIHk9IjEyMCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMiIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMTQ0IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjU2IiB5PSIxNjQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAiIGZpbGw9IiMyZDNlNDciIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjE4NCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjIwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMjhjYjhiIiByeD0iMyIgb3BhY2l0eT0iMC4zIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjI0MCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjYwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjI2MCIgeT0iMTAwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE2MCIgZmlsbD0iIzFjMjgzMCIgcng9IjYiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjExNiIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjUwIiBmaWxsPSIjMjhjYjhiIiByeD0iNCIgb3BhY2l0eT0iMC44Ii8+CiAgPHJlY3QgeD0iMzQ4IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIzNSIgZmlsbD0iIzIxOTRmMyIgcng9IjQiIG9wYWNpdHk9IjAuOCIvPgogIDxyZWN0IHg9IjQyMCIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjUiLz4KICA8cmVjdCB4PSI0OTIiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMjE5NGYzIiByeD0iNCIgb3BhY2l0eT0iMC42Ii8+CiAgPHJlY3QgeD0iNTY0IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI3MCIgZmlsbD0iIzI4Y2I4YiIgcng9IjQiIG9wYWNpdHk9IjAuOSIvPgogIDxyZWN0IHg9IjYzNiIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iMzAiIGZpbGw9IiMyMTk0ZjMiIHJ4PSI0IiBvcGFjaXR5PSIwLjQiLz4KICA8cmVjdCB4PSIyNjAiIHk9IjI3NiIgd2lkdGg9IjI0MCIgaGVpZ2h0PSIxODQiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iMjc2IiB5PSIyOTIiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPGNpcmNsZSBjeD0iMzYwIiBjeT0iMzgwIiByPSI2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjhjYjhiIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtZGFzaGFycmF5PSIyNTAgMTI1IiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSIzNjAiIGN5PSIzODAiIHI9IjYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMTk0ZjMiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1kYXNoYXJyYXk9IjEyNSAyNTAiIG9wYWNpdHk9IjAuNiIvPgogIDxyZWN0IHg9IjUxNiIgeT0iMjc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg4IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMjkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSIzMTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSIzMzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzI4Y2I4YiI+KzI0LjUlPC90ZXh0PgogIDxyZWN0IHg9IjUxNiIgeT0iMzc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMzkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSI0MTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiNlNTM4MzUiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSI0MzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2U1MzgzNSI+LTMuMiU8L3RleHQ+Cjwvc3ZnPgo="
@@ -1787,7 +1879,7 @@ a:hover {
 
 </div>
             
-            <div class="gallery__item">
+            <div class="gallery-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiMyNjMyMzgiIHJ4PSIxMCIvPgogIDxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjcyMCIgaGVpZ2h0PSI0MCIgZmlsbD0iIzM3NDc0ZiIgcng9IjYiLz4KICA8Y2lyY2xlIGN4PSI2OCIgY3k9IjYwIiByPSI4IiBmaWxsPSIjZTUzODM1Ii8+CiAgPGNpcmNsZSBjeD0iOTIiIGN5PSI2MCIgcj0iOCIgZmlsbD0iI2ZiYzAyZCIvPgogIDxjaXJjbGUgY3g9IjExNiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjMmU3ZDMxIi8+CiAgPHJlY3QgeD0iNDAiIHk9IjEwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzNjAiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iNTYiIHk9IjEyMCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMiIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMTQ0IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjU2IiB5PSIxNjQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAiIGZpbGw9IiMyZDNlNDciIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjE4NCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjIwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMjhjYjhiIiByeD0iMyIgb3BhY2l0eT0iMC4zIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjI0MCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjYwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjI2MCIgeT0iMTAwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE2MCIgZmlsbD0iIzFjMjgzMCIgcng9IjYiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjExNiIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjUwIiBmaWxsPSIjMjhjYjhiIiByeD0iNCIgb3BhY2l0eT0iMC44Ii8+CiAgPHJlY3QgeD0iMzQ4IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIzNSIgZmlsbD0iIzIxOTRmMyIgcng9IjQiIG9wYWNpdHk9IjAuOCIvPgogIDxyZWN0IHg9IjQyMCIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjUiLz4KICA8cmVjdCB4PSI0OTIiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMjE5NGYzIiByeD0iNCIgb3BhY2l0eT0iMC42Ii8+CiAgPHJlY3QgeD0iNTY0IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI3MCIgZmlsbD0iIzI4Y2I4YiIgcng9IjQiIG9wYWNpdHk9IjAuOSIvPgogIDxyZWN0IHg9IjYzNiIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iMzAiIGZpbGw9IiMyMTk0ZjMiIHJ4PSI0IiBvcGFjaXR5PSIwLjQiLz4KICA8cmVjdCB4PSIyNjAiIHk9IjI3NiIgd2lkdGg9IjI0MCIgaGVpZ2h0PSIxODQiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iMjc2IiB5PSIyOTIiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPGNpcmNsZSBjeD0iMzYwIiBjeT0iMzgwIiByPSI2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjhjYjhiIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtZGFzaGFycmF5PSIyNTAgMTI1IiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSIzNjAiIGN5PSIzODAiIHI9IjYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMTk0ZjMiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1kYXNoYXJyYXk9IjEyNSAyNTAiIG9wYWNpdHk9IjAuNiIvPgogIDxyZWN0IHg9IjUxNiIgeT0iMjc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg4IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMjkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSIzMTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSIzMzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzI4Y2I4YiI+KzI0LjUlPC90ZXh0PgogIDxyZWN0IHg9IjUxNiIgeT0iMzc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMzkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSI0MTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiNlNTM4MzUiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSI0MzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2U1MzgzNSI+LTMuMiU8L3RleHQ+Cjwvc3ZnPgo="
@@ -1800,7 +1892,7 @@ a:hover {
 
 </div>
             
-            <div class="gallery__item">
+            <div class="gallery-item">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiMyNjMyMzgiIHJ4PSIxMCIvPgogIDxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjcyMCIgaGVpZ2h0PSI0MCIgZmlsbD0iIzM3NDc0ZiIgcng9IjYiLz4KICA8Y2lyY2xlIGN4PSI2OCIgY3k9IjYwIiByPSI4IiBmaWxsPSIjZTUzODM1Ii8+CiAgPGNpcmNsZSBjeD0iOTIiIGN5PSI2MCIgcj0iOCIgZmlsbD0iI2ZiYzAyZCIvPgogIDxjaXJjbGUgY3g9IjExNiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjMmU3ZDMxIi8+CiAgPHJlY3QgeD0iNDAiIHk9IjEwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzNjAiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iNTYiIHk9IjEyMCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMiIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMTQ0IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjU2IiB5PSIxNjQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAiIGZpbGw9IiMyZDNlNDciIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjE4NCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjIwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMjhjYjhiIiByeD0iMyIgb3BhY2l0eT0iMC4zIi8+CiAgPHJlY3QgeD0iNTYiIHk9IjI0MCIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzJkM2U0NyIgcng9IjMiLz4KICA8cmVjdCB4PSI1NiIgeT0iMjYwIiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMmQzZTQ3IiByeD0iMyIvPgogIDxyZWN0IHg9IjI2MCIgeT0iMTAwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE2MCIgZmlsbD0iIzFjMjgzMCIgcng9IjYiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjExNiIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzM3NDc0ZiIgcng9IjMiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjUwIiBmaWxsPSIjMjhjYjhiIiByeD0iNCIgb3BhY2l0eT0iMC44Ii8+CiAgPHJlY3QgeD0iMzQ4IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIzNSIgZmlsbD0iIzIxOTRmMyIgcng9IjQiIG9wYWNpdHk9IjAuOCIvPgogIDxyZWN0IHg9IjQyMCIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjUiLz4KICA8cmVjdCB4PSI0OTIiIHk9IjE0MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMjE5NGYzIiByeD0iNCIgb3BhY2l0eT0iMC42Ii8+CiAgPHJlY3QgeD0iNTY0IiB5PSIxNDAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI3MCIgZmlsbD0iIzI4Y2I4YiIgcng9IjQiIG9wYWNpdHk9IjAuOSIvPgogIDxyZWN0IHg9IjYzNiIgeT0iMTQwIiB3aWR0aD0iNjAiIGhlaWdodD0iMzAiIGZpbGw9IiMyMTk0ZjMiIHJ4PSI0IiBvcGFjaXR5PSIwLjQiLz4KICA8cmVjdCB4PSIyNjAiIHk9IjI3NiIgd2lkdGg9IjI0MCIgaGVpZ2h0PSIxODQiIGZpbGw9IiMxYzI4MzAiIHJ4PSI2Ii8+CiAgPHJlY3QgeD0iMjc2IiB5PSIyOTIiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPGNpcmNsZSBjeD0iMzYwIiBjeT0iMzgwIiByPSI2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjhjYjhiIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtZGFzaGFycmF5PSIyNTAgMTI1IiBvcGFjaXR5PSIwLjgiLz4KICA8Y2lyY2xlIGN4PSIzNjAiIGN5PSIzODAiIHI9IjYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMTk0ZjMiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1kYXNoYXJyYXk9IjEyNSAyNTAiIG9wYWNpdHk9IjAuNiIvPgogIDxyZWN0IHg9IjUxNiIgeT0iMjc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg4IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMjkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSIzMTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiMyOGNiOGIiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSIzMzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzI4Y2I4YiI+KzI0LjUlPC90ZXh0PgogIDxyZWN0IHg9IjUxNiIgeT0iMzc2IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjMWMyODMwIiByeD0iNiIvPgogIDxyZWN0IHg9IjUzMiIgeT0iMzkyIiB3aWR0aD0iODAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNzQ3NGYiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iNTMyIiB5PSI0MTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjgiIGZpbGw9IiNlNTM4MzUiIHJ4PSI0IiBvcGFjaXR5PSIwLjE1Ii8+CiAgPHRleHQgeD0iNjMyIiB5PSI0MzYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2U1MzgzNSI+LTMuMiU8L3RleHQ+Cjwvc3ZnPgo="
@@ -1825,41 +1917,44 @@ a:hover {
         
 
 <section class="testimonials py-24">
-    <div class="testimonials__inner max-w-7xl mx-auto px-8">
-        <div class="text-center mb-16">
+    <div class="testimonials-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-16">
             
 
 
-<h2>Ők már elkészítették az eBook-jukat</h2>
+
+<h2 class="section-title">Ők már elkészítették az eBook-jukat</h2>
 
 
             
 
-<p>Valódi vásárlók, valódi eredmények.</p>
+
+<p class="section-subtitle">Valódi vásárlók, valódi eredmények.</p>
 
 
         </div>
         
-        <div class="testimonials__grid grid grid-cols-2 gap-8">
+        <div class="testimonials-grid grid grid-cols-2 gap-8">
             
             
 
 <div class="testimonial-card">
-    
+    <div class="testimonial-rating">
 
 
 <span class="rating" aria-label="5 / 5 csillag"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></span>
 
-
-    <blockquote>
+</div>
+    <blockquote class="testimonial-quote">
         
+
 
 <p>Fizettem a €27-et, választottam egy témát, 2 óra alatt elkészítettem az eBook-ot, és feltöltöttem Amazonra. Egyszerű folyamat — nagyon elégedett vagyok!</p>
 
 
     </blockquote>
-    <div class="testimonial-card__author">
-        
+    <div class="testimonial-author">
+        <div class="testimonial-avatar">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiIgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2Ij4KICA8Y2lyY2xlIGN4PSI0OCIgY3k9IjQ4IiByPSI0OCIgZmlsbD0iIzI2MzIzOCIvPgogIDx0ZXh0IHg9IjQ4IiB5PSI1NyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5LUDwvdGV4dD4KPC9zdmc+Cg=="
@@ -1870,16 +1965,17 @@ a:hover {
     
 />
 
-
-        <div class="testimonial-card__meta">
+</div>
+        <div class="testimonial-meta">
             
 
 
-<h4>Kovács Péter</h4>
+
+<h4 class="testimonial-name">Kovács Péter</h4>
 
 
-            <span class="testimonial-card__position">Kindle kiadó</span>
-            <span class="testimonial-card__company">Hitelesített vásárló</span>
+            <span class="testimonial-position">Kindle kiadó</span>
+            <span class="testimonial-company">Hitelesített vásárló</span>
         </div>
     </div>
 </div>
@@ -1889,21 +1985,22 @@ a:hover {
             
 
 <div class="testimonial-card">
-    
+    <div class="testimonial-rating">
 
 
 <span class="rating" aria-label="5 / 5 csillag"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></span>
 
-
-    <blockquote>
+</div>
+    <blockquote class="testimonial-quote">
         
+
 
 <p>Néhány napja vettem a €27-es csomagot és az értéke exponenciálisan meghaladja az árat. Már 3 PDF eBook-ot készítettem — nagyon intuitív, és a közösség is fantasztikusan támogató.</p>
 
 
     </blockquote>
-    <div class="testimonial-card__author">
-        
+    <div class="testimonial-author">
+        <div class="testimonial-avatar">
 
 <img
     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiIgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2Ij4KICA8Y2lyY2xlIGN4PSI0OCIgY3k9IjQ4IiByPSI0OCIgZmlsbD0iIzI4Y2I4YiIvPgogIDx0ZXh0IHg9IjQ4IiB5PSI1NyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5OQTwvdGV4dD4KPC9zdmc+Cg=="
@@ -1914,16 +2011,17 @@ a:hover {
     
 />
 
-
-        <div class="testimonial-card__meta">
+</div>
+        <div class="testimonial-meta">
             
 
 
-<h4>Nagy Anna</h4>
+
+<h4 class="testimonial-name">Nagy Anna</h4>
 
 
-            <span class="testimonial-card__position">Első könyves szerző</span>
-            <span class="testimonial-card__company">Hitelesített vásárló</span>
+            <span class="testimonial-position">Első könyves szerző</span>
+            <span class="testimonial-company">Hitelesített vásárló</span>
         </div>
     </div>
 </div>
@@ -1933,30 +2031,32 @@ a:hover {
             
 
 <div class="testimonial-card">
-    
+    <div class="testimonial-rating">
 
 
 <span class="rating" aria-label="5 / 5 csillag"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></span>
 
-
-    <blockquote>
+</div>
+    <blockquote class="testimonial-quote">
         
+
 
 <p>4 nap alatt elkészítettem az első könyvemet. 50+ éves holistikus életvezetési tanácsadóként csodálatos élmény volt — az eBook gyönyörű és azonnal publikálható!</p>
 
 
     </blockquote>
-    <div class="testimonial-card__author">
+    <div class="testimonial-author">
         
-        <div class="testimonial-card__meta">
+        <div class="testimonial-meta">
             
 
 
-<h4>Dr. Molnár Éva</h4>
+
+<h4 class="testimonial-name">Dr. Molnár Éva</h4>
 
 
-            <span class="testimonial-card__position">Holistikus életvezetési tanácsadó</span>
-            <span class="testimonial-card__company">Hitelesített vásárló</span>
+            <span class="testimonial-position">Holistikus életvezetési tanácsadó</span>
+            <span class="testimonial-company">Hitelesített vásárló</span>
         </div>
     </div>
 </div>
@@ -1974,41 +2074,41 @@ a:hover {
         
         
 
-<section class="bonuses">
-    <div class="bonuses__inner">
-        
+<section class="bonuses py-24">
+    <div class="bonuses-inner section-inner">
+        <div class="section-header">
+            <div class="section-eyebrow">
 
 <span class="badge badge-brand">Csak ehhez az ajánlathoz</span>
 
+</div>
+            
 
+
+
+<h2 class="section-title">5 exkluzív bónusz — ingyen jár hozzá</h2>
+
+
+            
+
+
+<p class="section-subtitle">Az ajánlat értéke önmagában több mint €1 000 — te €27-et fizetsz érte.</p>
+
+
+        </div>
         
-
-
-<h2>5 exkluzív bónusz — ingyen jár hozzá</h2>
-
-
-        
-
-<p>Az ajánlat értéke önmagában több mint €1 000 — te €27-et fizetsz érte.</p>
-
-
-        
-        <div class="bonuses__list">
+        <div class="bonuses-list">
             
             
 
 <div class="bonus-item">
-    <div class="bonus-item__number">1</div>
-    <div class="bonus-item__content">
-        <div class="bonus-item__header">
-            <strong class="bonus-item__title">Kereskedelmi licenc</strong>
-            
-            <span class="bonus-item__value">€497 értékű</span>
-            
+    <div class="bonus-number">1</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Kereskedelmi licenc</strong>
+            <span class="bonus-value">€497 értékű</span>
         </div>
-        
-        <p class="bonus-item__description">Készíts eBook-okat ügyfeleid számára és értékesítsd őket — teljes joggal.</p>
-        
+        <p class="bonus-description">Készíts eBook-okat ügyfeleid számára és értékesítsd őket — teljes joggal.</p>
     </div>
 </div>
 
@@ -2017,17 +2117,13 @@ a:hover {
             
 
 <div class="bonus-item">
-    <div class="bonus-item__number">2</div>
-    <div class="bonus-item__content">
-        <div class="bonus-item__header">
-            <strong class="bonus-item__title">Heti élő coaching hívások</strong>
-            
-            <span class="bonus-item__value">€197/hó értékű</span>
-            
+    <div class="bonus-number">2</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Heti élő coaching hívások</strong>
+            <span class="bonus-value">€197/hó értékű</span>
         </div>
-        
-        <p class="bonus-item__description">Élő Q&A a csapattal minden héten — kérdezz, tanulj, fejlődj.</p>
-        
+        <p class="bonus-description">Élő Q&A a csapattal minden héten — kérdezz, tanulj, fejlődj.</p>
     </div>
 </div>
 
@@ -2036,17 +2132,13 @@ a:hover {
             
 
 <div class="bonus-item">
-    <div class="bonus-item__number">3</div>
-    <div class="bonus-item__content">
-        <div class="bonus-item__header">
-            <strong class="bonus-item__title">Szerző weboldal útmutató</strong>
-            
-            <span class="bonus-item__value">€250 értékű</span>
-            
+    <div class="bonus-number">3</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Szerző weboldal útmutató</strong>
+            <span class="bonus-value">€250 értékű</span>
         </div>
-        
-        <p class="bonus-item__description">Lépésről lépésre: hogyan építs profi szerzői weboldalt és szerezz olvasókat.</p>
-        
+        <p class="bonus-description">Lépésről lépésre: hogyan építs profi szerzői weboldalt és szerezz olvasókat.</p>
     </div>
 </div>
 
@@ -2055,17 +2147,13 @@ a:hover {
             
 
 <div class="bonus-item">
-    <div class="bonus-item__number">4</div>
-    <div class="bonus-item__content">
-        <div class="bonus-item__header">
-            <strong class="bonus-item__title">Tartalom marketing eBook</strong>
-            
-            <span class="bonus-item__value">€47 értékű</span>
-            
+    <div class="bonus-number">4</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Tartalom marketing eBook</strong>
+            <span class="bonus-value">€47 értékű</span>
         </div>
-        
-        <p class="bonus-item__description">Hogyan forgasd a tartalmadat vásárlókká — bevált rendszer.</p>
-        
+        <p class="bonus-description">Hogyan forgasd a tartalmadat vásárlókká — bevált rendszer.</p>
     </div>
 </div>
 
@@ -2074,17 +2162,13 @@ a:hover {
             
 
 <div class="bonus-item">
-    <div class="bonus-item__number">5</div>
-    <div class="bonus-item__content">
-        <div class="bonus-item__header">
-            <strong class="bonus-item__title">Privát közösség — 40 000+ tag</strong>
-            
-            <span class="bonus-item__value">€97/hó értékű</span>
-            
+    <div class="bonus-number">5</div>
+    <div class="bonus-content">
+        <div class="bonus-header">
+            <strong class="bonus-title">Privát közösség — 40 000+ tag</strong>
+            <span class="bonus-value">€97/hó értékű</span>
         </div>
-        
-        <p class="bonus-item__description">Csatlakozz a világ legnagyobb eBook-írói közösségéhez. Tippek, visszajelzések, inspiráció.</p>
-        
+        <p class="bonus-description">Csatlakozz a világ legnagyobb eBook-írói közösségéhez. Tippek, visszajelzések, inspiráció.</p>
     </div>
 </div>
 
@@ -2093,9 +2177,9 @@ a:hover {
         </div>
         
         
-        <div class="bonuses__total">
-            <span class="bonuses__total-label">Összesen €1 088+ értékű bónusz — mind ingyenes</span>
-            <span class="bonuses__total-value">€0</span>
+        <div class="bonuses-total">
+            <span class="bonuses-total-label">Összesen €1 088+ értékű bónusz — mind ingyenes</span>
+            <span class="bonuses-total-value">€0</span>
         </div>
         
     </div>
@@ -2107,43 +2191,48 @@ a:hover {
         
         
 
-<section class="pricing-table py-24">
-    <div class="pricing-table__inner max-w-7xl mx-auto px-8 text-center">
+<section class="pricing py-24">
+    <div class="pricing-inner max-w-7xl mx-auto px-8 text-center">
+        <div class="section-header">
+            
+
+
+
+<h2 class="section-title">KönyvSztar AI — élethosszig szóló hozzáférés</h2>
+
+
+            
+
+
+<p class="section-subtitle">Fizess egyszer. Használd örökre. Nincs előfizetés.</p>
+
+
+        </div>
         
-
-
-<h2>KönyvSztar AI — élethosszig szóló hozzáférés</h2>
-
-
         
-
-<p>Fizess egyszer. Használd örökre. Nincs előfizetés.</p>
-
-
-        
-        
-        <div class="pricing-table__grid grid grid-cols-3 gap-6 mt-8 text-left">
+        <div class="pricing-grid grid grid-cols-3 gap-6 mt-8 text-left">
             
             
 
-<div class="pricing-card ">
-    <div class="pricing-card__header">
+<div class="pricing-card">
+    <div class="pricing-header-row">
         
 
 
-<h3>Starter</h3>
+
+<h3 class="pricing-title">Starter</h3>
 
 
         
     </div>
-    <div class="pricing-card__price">
+    <div class="pricing-price">
         
-        <span class="pricing-card__amount">Ingyenes</span>
+        <span class="pricing-amount">Ingyenes</span>
         
         
     </div>
     
-    <ul class="pricing-card__features">
+    <ul class="pricing-features">
         
         <li>3 eBook projekt</li>
         
@@ -2153,7 +2242,7 @@ a:hover {
         
     </ul>
     
-    <div class="pricing-card__action">
+    <div class="pricing-action">
         
 
 
@@ -2173,12 +2262,13 @@ a:hover {
             
             
 
-<div class="pricing-card pricing-card--featured">
-    <div class="pricing-card__header">
+<div class="pricing-card is-featured">
+    <div class="pricing-header-row">
         
 
 
-<h3>Lifetime Deal</h3>
+
+<h3 class="pricing-title">Lifetime Deal</h3>
 
 
         
@@ -2187,16 +2277,14 @@ a:hover {
 
 
     </div>
-    <div class="pricing-card__price">
+    <div class="pricing-price">
+        <span class="pricing-original">€324/év</span>
+        <span class="pricing-amount">€27</span>
         
-        <span class="pricing-card__original">€324/év</span>
-        
-        <span class="pricing-card__amount">€27</span>
-        
-        <span class="pricing-card__note">egyszeri fizetés, örökre</span>
+        <span class="pricing-note">egyszeri fizetés, örökre</span>
     </div>
     
-    <ul class="pricing-card__features">
+    <ul class="pricing-features">
         
         <li>Korlátlan PDF projekt és eBook</li>
         
@@ -2220,7 +2308,7 @@ a:hover {
         
     </ul>
     
-    <div class="pricing-card__action">
+    <div class="pricing-action">
         
 
 
@@ -2240,24 +2328,25 @@ a:hover {
             
             
 
-<div class="pricing-card ">
-    <div class="pricing-card__header">
+<div class="pricing-card">
+    <div class="pricing-header-row">
         
 
 
-<h3>Csapat</h3>
+
+<h3 class="pricing-title">Csapat</h3>
 
 
         
     </div>
-    <div class="pricing-card__price">
+    <div class="pricing-price">
         
-        <span class="pricing-card__amount">Egyedi</span>
+        <span class="pricing-amount">Egyedi</span>
         
         
     </div>
     
-    <ul class="pricing-card__features">
+    <ul class="pricing-features">
         
         <li>Minden ami Lifetime-ban</li>
         
@@ -2267,7 +2356,7 @@ a:hover {
         
     </ul>
     
-    <div class="pricing-card__action">
+    <div class="pricing-action">
         
 
 
@@ -2296,30 +2385,30 @@ a:hover {
         
         
 
-<section class="guarantee-block">
-    <div class="guarantee-block__inner">
+<section class="guarantee py-24">
+    <div class="guarantee-inner section-inner">
         
-        <div class="guarantee-block__seal" aria-hidden="true">
-            <span class="guarantee-block__seal-text">30 nap</span>
-            <span class="guarantee-block__seal-label">Garancia</span>
+        <div class="guarantee-seal" aria-hidden="true">
+            <span class="guarantee-seal-text">30 nap</span>
+            <span class="guarantee-seal-label">Garancia</span>
         </div>
         
-        <div class="guarantee-block__content">
+        <div class="guarantee-content">
             
 
 
-<h2>Próbálj ki mindent 30 napig. Ha nem tetszik, visszaadjuk a pénzed.</h2>
+
+<h2 class="section-title">Próbálj ki mindent 30 napig. Ha nem tetszik, visszaadjuk a pénzed.</h2>
 
 
             
 
-<p>Használd az AI-t, fedezd fel a sablonokat, csatlakozz egy coaching híváshoz, töltsd le az eBook-odat. Ha bármilyen okból nem megfelelő, csak jelezd és visszautaljuk a befizetett összeget — kérdések nélkül, stressz nélkül, nyomás nélkül.</p>
+
+<p class="section-subtitle">Használd az AI-t, fedezd fel a sablonokat, csatlakozz egy coaching híváshoz, töltsd le az eBook-odat. Ha bármilyen okból nem megfelelő, csak jelezd és visszautaljuk a befizetett összeget — kérdések nélkül, stressz nélkül, nyomás nélkül.</p>
 
 
-            
-            <p class="guarantee-block__days">30 napos pénzvisszafizetési garancia</p>
-            
-            
+            <p class="guarantee-days">30</p>
+            <div class="section-actions">
 
 
 
@@ -2330,7 +2419,7 @@ a:hover {
 </a>
 
 
-
+</div>
         </div>
     </div>
 </section>
@@ -2342,32 +2431,35 @@ a:hover {
         
 
 <section class="faq py-24">
-    <div class="faq__inner max-w-7xl mx-auto px-8">
-        <div class="text-center mb-12">
+    <div class="faq-inner max-w-7xl mx-auto px-8">
+        <div class="section-header text-center mb-12">
             
 
 
-<h2>Gyakori kérdések</h2>
+
+<h2 class="section-title">Gyakori kérdések</h2>
 
 
             
 
-<p>Mindent megválaszolunk.</p>
+
+<p class="section-subtitle">Mindent megválaszolunk.</p>
 
 
         </div>
         
-        <div class="faq__list max-w-3xl mx-auto" data-accordion>
+        <div class="faq-list max-w-3xl mx-auto" data-accordion>
             
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-1">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-1">
         Kié a szerzői jog az általam készített eBook-okhoz?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-1" hidden>
+    <div class="accordion-body" id="accordion-1" hidden>
         
+
 
 <p>Teljesen a tied. Amit a KönyvSztar AI-val létrehozol, az a te szellemi tulajdonod — felhasználhatod, értékesítheted, átadhatod ügyfélnek.</p>
 
@@ -2380,12 +2472,13 @@ a:hover {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-2">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-2">
         Ez tényleg egyszeri fizetés?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-2" hidden>
+    <div class="accordion-body" id="accordion-2" hidden>
         
+
 
 <p>Igen. €27-et fizetsz egyszer és örökre hozzáférsz — beleértve az összes jövőbeli frissítést is. Nincs havi díj, nincs meglepetés számla.</p>
 
@@ -2398,12 +2491,13 @@ a:hover {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-3">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-3">
         Kell AI krediteket vásárolnom a SzóMester™ használatához?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-3" hidden>
+    <div class="accordion-body" id="accordion-3" hidden>
         
+
 
 <p>Nem. Az Lifetime csomagban AI kreditek is benne vannak. Minden generálás, újraírás és fejezet a kreditkeretből megy — neked csak alkotni kell.</p>
 
@@ -2416,12 +2510,13 @@ a:hover {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-4">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-4">
         Hány eBook-ot készíthetek?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-4" hidden>
+    <div class="accordion-body" id="accordion-4" hidden>
         
+
 
 <p>Korlátlan számút. A Lifetime csomag korlátlan PDF projektet és exportálást tartalmaz — nincs mennyiségi határ.</p>
 
@@ -2434,12 +2529,13 @@ a:hover {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-5">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-5">
         Kell hozzá valamilyen szerkesztői vagy technikai tudás?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-5" hidden>
+    <div class="accordion-body" id="accordion-5" hidden>
         
+
 
 <p>Egyáltalán nem. Ha tudsz kérdésekre válaszolni és kattintani, máris tudsz eBook-ot készíteni a KönyvSztar AI-val.</p>
 
@@ -2452,12 +2548,13 @@ a:hover {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-6">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-6">
         Frissíthetem az eBook-omat a publikálás után?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-6" hidden>
+    <div class="accordion-body" id="accordion-6" hidden>
         
+
 
 <p>Igen, korlátlan alkalommal. A tartalmad teljesen szerkeszthető marad — frissíts, exportálj újra, publikálj újra bármikor.</p>
 
@@ -2470,12 +2567,13 @@ a:hover {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-7">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-7">
         Mi van, ha elakadok?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-7" hidden>
+    <div class="accordion-body" id="accordion-7" hidden>
         
+
 
 <p>24/7 élő chat support vár rád az appban (valódi emberek), plusz heti live coaching hívásokhoz is hozzáférsz a bónusz részeként.</p>
 
@@ -2488,12 +2586,13 @@ a:hover {
             
 
 <div class="accordion-item" data-accordion-item>
-    <button class="accordion-item__trigger" aria-expanded="false" aria-controls="accordion-8">
+    <button class="accordion-trigger" aria-expanded="false" aria-controls="accordion-8">
         Mi van, ha mégsem nekem való?
-        <span class="accordion-item__icon" aria-hidden="true"></span>
+        <span class="accordion-icon" aria-hidden="true"></span>
     </button>
-    <div class="accordion-item__body" id="accordion-8" hidden>
+    <div class="accordion-body" id="accordion-8" hidden>
         
+
 
 <p>30 nap visszatérítési garancia — kérdések nélkül. Próbáld ki, ha nem tetszik, visszaadjuk az összeget.</p>
 
@@ -2515,24 +2614,25 @@ a:hover {
         
 
 <section class="lead-form py-24">
-    <div class="lead-form__inner max-w-2xl mx-auto px-8 text-center">
-        
-
-
-<h2>Maradj értesülve — ingyenes tippek eBook szerzőknek</h2>
-
-
-        
-
-<p>Hetente egy email. Semmi spam. Bármikor leiratkozhatsz.</p>
-
-
-        <form class="lead-form__form mt-10 text-left"
-              action="/api/subscribe"
-              method="post"
-              novalidate>
+    <div class="lead-form-inner max-w-2xl mx-auto px-8 text-center">
+        <div class="section-header">
             
-            <div class="lead-form__fields grid grid-cols-2 gap-4 mb-6">
+
+
+
+<h2 class="section-title">Maradj értesülve — ingyenes tippek eBook szerzőknek</h2>
+
+
+            
+
+
+<p class="section-subtitle">Hetente egy email. Semmi spam. Bármikor leiratkozhatsz.</p>
+
+
+        </div>
+        <form class="lead-form-form mt-10 text-left" action="/api/subscribe" method="post" novalidate>
+            
+            <div class="lead-form-fields form-grid-2 grid grid-cols-2 gap-4 mb-6">
                 
                 
 
@@ -2553,7 +2653,7 @@ a:hover {
 
 
 
-    <span class="form-field__error" aria-live="polite"></span>
+    <span class="form-field-error" aria-live="polite"></span>
 </div>
 
 
@@ -2577,7 +2677,7 @@ a:hover {
 
 
 
-    <span class="form-field__error" aria-live="polite"></span>
+    <span class="form-field-error" aria-live="polite"></span>
 </div>
 
 
@@ -2599,12 +2699,11 @@ a:hover {
         
         
 
-
 <section class="countdown-banner py-12">
-    <div class="countdown-banner__inner max-w-7xl mx-auto px-8 flex flex-wrap items-center justify-center gap-8">
+    <div class="countdown-inner max-w-7xl mx-auto px-8 flex flex-wrap items-center justify-center gap-8">
         
-        <p class="countdown-banner__text">Az élethosszig szóló ajánlat korlátozott ideig elérhető!</p>
-        <div class="countdown-banner__timer flex flex-wrap justify-center gap-5" data-countdown="2026-12-31T23:59:59">
+        <p class="countdown-text">Az élethosszig szóló ajánlat korlátozott ideig elérhető!</p>
+        <div class="countdown-timer flex flex-wrap justify-center gap-5" data-countdown="2026-12-31T23:59:59">
             <span class="flex flex-col items-center" data-countdown-days>--</span><em>nap</em>
             <span class="flex flex-col items-center" data-countdown-hours>--</span><em>óra</em>
             <span class="flex flex-col items-center" data-countdown-minutes>--</span><em>perc</em>
@@ -2632,8 +2731,8 @@ a:hover {
         
 
 <footer class="footer py-16">
-    <div class="footer__inner max-w-7xl mx-auto px-8 grid grid-cols-[auto_1fr_auto] gap-16 items-start">
-        <div class="footer__brand flex flex-col gap-4">
+    <div class="footer-inner max-w-7xl mx-auto px-8 grid grid-cols-[auto_1fr_auto] gap-16 items-start">
+        <div class="footer-brand flex flex-col gap-4">
             
 
 <img
@@ -2646,14 +2745,14 @@ a:hover {
 />
 
 
-            <p class="footer__copyright">© 2026 KönyvSztar AI — PageOneCreative Kft. Minden jog fenntartva.</p>
+            <p class="footer-copyright">© 2026 KönyvSztar AI — PageOneCreative Kft. Minden jog fenntartva.</p>
         </div>
         
-        <nav class="footer__nav flex gap-16" aria-label="Footer navigation">
+        <nav class="footer-nav flex gap-16" aria-label="Footer navigation">
             
-            <div class="footer__group">
-                <strong class="footer__group-title">Termék</strong>
-                <ul class="flex flex-col gap-2 mt-4 list-none p-0">
+            <div class="footer-group">
+                <strong class="footer-group-title">Termék</strong>
+                <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
                     
                     <li>
 
@@ -2676,9 +2775,9 @@ a:hover {
                 </ul>
             </div>
             
-            <div class="footer__group">
-                <strong class="footer__group-title">Cég</strong>
-                <ul class="flex flex-col gap-2 mt-4 list-none p-0">
+            <div class="footer-group">
+                <strong class="footer-group-title">Cég</strong>
+                <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
                     
                     <li>
 
@@ -2701,9 +2800,9 @@ a:hover {
                 </ul>
             </div>
             
-            <div class="footer__group">
-                <strong class="footer__group-title">Jogi</strong>
-                <ul class="flex flex-col gap-2 mt-4 list-none p-0">
+            <div class="footer-group">
+                <strong class="footer-group-title">Jogi</strong>
+                <ul class="footer-links flex flex-col gap-2 mt-4 list-none p-0">
                     
                     <li>
 
@@ -2729,11 +2828,10 @@ a:hover {
         </nav>
         
         
-        <ul class="footer__social flex gap-3 list-none p-0">
+        <ul class="footer-social flex gap-3 list-none p-0">
             
             <li>
-                <a href="https://www.youtube.com/watch?v=dYuWqNMtQaY" aria-label="YouTube"
-                   target="_blank" rel="noopener noreferrer">
+                <a href="https://www.youtube.com/watch?v=dYuWqNMtQaY" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
                     
 
 <span class="icon" aria-hidden="true">
@@ -2745,8 +2843,7 @@ a:hover {
             </li>
             
             <li>
-                <a href="https://facebook.com" aria-label="Facebook"
-                   target="_blank" rel="noopener noreferrer">
+                <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
                     
 
 <span class="icon" aria-hidden="true">
@@ -2758,8 +2855,7 @@ a:hover {
             </li>
             
             <li>
-                <a href="https://linkedin.com" aria-label="LinkedIn"
-                   target="_blank" rel="noopener noreferrer">
+                <a href="https://linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
                     
 
 <span class="icon" aria-hidden="true">
