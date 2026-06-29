@@ -20,13 +20,3 @@
 @import "./components/mint-light/footer.css";
 
 @source "/app/resources/templates";
-
-@theme {
-    --color-brand:   #28cb8b;
-    --color-accent:  #2194f3;
-    --color-surface: #ffffff;
-    --color-bg:      #f5f7fa;
-    --color-border:  #d9dbe1;
-    --color-text:    #18191f;
-    --color-muted:   #717171;
-}

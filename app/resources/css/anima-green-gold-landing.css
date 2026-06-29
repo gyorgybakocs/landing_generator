@@ -20,14 +20,3 @@
 @import "./components/anima-green-gold-landing/footer.css";
 
 @source "/app/resources/templates";
-
-@theme {
-    --color-brand:   #009379;
-    --color-accent:  #f8d57e;
-    --color-surface: #ffffff;
-    --color-bg:      #f7f8ff;
-    --color-border:  #e5edf0;
-    --color-text:    #2d2d2d;
-    --color-muted:   #888888;
-    --color-coral:   #ff6250;
-}

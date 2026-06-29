@@ -18,15 +18,3 @@
 @import "./components/whitepace-productivity-blue/footer.css";
 
 @source "/app/resources/templates";
-
-@theme {
-    --color-brand:   #4F9CF9;
-    --color-accent:  #FFD166;
-    --color-surface: #ffffff;
-    --color-bg:      #F7FAFF;
-    --color-border:  #E7EEF8;
-    --color-text:    #212529;
-    --color-muted:   #5C6673;
-    --color-dark:    #043873;
-}
-

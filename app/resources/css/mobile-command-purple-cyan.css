@@ -18,13 +18,3 @@
 @import "./components/mobile-command-purple-cyan/footer.css";
 
 @source "/app/resources/templates";
-
-@theme {
-    --color-brand: #673AB7;
-    --color-accent: #00BCD4;
-    --color-surface: #ffffff;
-    --color-bg: #F7F7F9;
-    --color-border: #ECECF1;
-    --color-text: #18181C;
-    --color-muted: #75757E;
-}
